@@ -125,6 +125,14 @@ Tabelas `datasus_arquivos` e `datasus_contagens`: ver a seção de ingestão.
   evento); sem resumo, continua a ementa.
 - `lib/api.ts`: cache em memória por URL (vários componentes pedem os mesmos registros).
 
+## Versão e changelog público
+- `apps/web/src/content/changelog.ts` (`RELEASES`, a mais nova no topo) é a única fonte: a página `#/novidades`
+  lista tudo e o rodapé mostra a versão e a data da mais recente. O `package.json` da raiz leva a mesma versão.
+- `scripts/changelog.ts` confere ordem, formato e a versão do `package.json` (`npm run changelog`, dentro do
+  `typecheck`, que roda também no build do servidor). Com `--staged`, roda no `.githooks/pre-commit`: commit que
+  muda código sem versão nova no changelog é barrado. O `npm install` ativa os hooks (`prepare` →
+  `git config core.hooksPath .githooks`).
+
 ## Produção (`monitor.pensebrasil.com.br`)
 - `Dockerfile` (estágios `deps` → `check` → alvos `node` e `web`) e `docker-compose.yml`: `api` + `ingest` (mesma
   imagem, alvo `node`) e `web` (nginx, alvo `web`, porta 8090), sobre o volume `data`. O `ingest` recoleta tudo a cada `INGEST_INTERVAL` s (padrão 6 h).

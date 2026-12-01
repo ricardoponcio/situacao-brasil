@@ -18,6 +18,7 @@ FROM deps AS check
 ENV NODE_OPTIONS=--max-semi-space-size=2 MALLOC_ARENA_MAX=2
 COPY packages packages
 COPY apps apps
+COPY scripts scripts
 RUN npm run typecheck && npm run build -w @sb/web
 
 # Só o que roda em produção (o código roda direto em TypeScript pelo tsx).

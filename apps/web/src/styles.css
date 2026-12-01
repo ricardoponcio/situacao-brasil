@@ -80,6 +80,13 @@ strong, b { font-weight: 600; }
 .nav a[aria-current='page'] { background: var(--flag); color: var(--flag-ink); font-weight: 600; }
 .footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border); font-size: 13px; color: var(--text-muted); }
 .footer a { color: inherit; }
+.footer p { margin: 0 0 6px; }
+
+/* Novidades (changelog público) */
+.releases { list-style: none; margin: 24px 0; padding: 0; display: grid; gap: 28px; }
+.release h2 { margin: 2px 0 8px; font-size: 20px; }
+.release-meta { margin: 0; font-size: 13px; color: var(--text-muted); }
+.release-version { color: var(--accent); font-weight: 600; }
 
 .section { margin-bottom: 40px; }
 .section-head { margin-bottom: 14px; }

@@ -7,6 +7,9 @@ import { DatasetPage } from './pages/DatasetPage.tsx';
 import { TopicPage } from './pages/TopicPage.tsx';
 import { SourcePage, SourcesPage } from './pages/SourcesPage.tsx';
 import { PropostaPage } from './pages/PropostaPage.tsx';
+import { NovidadesPage } from './pages/NovidadesPage.tsx';
+import { CURRENT } from './content/changelog.ts';
+import { formatDate } from './lib/format.ts';
 
 function App() {
   const [section, id, sub] = useRoute();
@@ -16,6 +19,7 @@ function App() {
   else if (section === 'proposta' && id) page = <PropostaPage refKey={id} />;
   else if (section === 'fontes' && id) page = <SourcePage id={id} />;
   else if (section === 'fontes') page = <SourcesPage />;
+  else if (section === 'novidades') page = <NovidadesPage />;
   else page = <HomePage />;
 
   return (
@@ -39,7 +43,13 @@ function App() {
       </header>
       <main>{page}</main>
       <footer className="footer">
-        Um projeto <a href="https://pensebrasil.com.br">Pense Brasil</a>
+        <p>
+          Site em construção, atualizado com frequência. Versão {CURRENT.version}, publicada em {formatDate(CURRENT.date)}.{' '}
+          <a href={href.novidades()}>Ver novidades</a>
+        </p>
+        <p>
+          Um projeto <a href="https://pensebrasil.com.br">Pense Brasil</a>
+        </p>
       </footer>
     </div>
   );

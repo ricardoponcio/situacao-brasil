@@ -7,6 +7,22 @@ Formato de cada entrada: data · o que foi feito · decisões (com o porquê) ·
 
 ---
 
+## 2026-12-01 · Sessão 25: versão, changelog público e regra de versionar
+
+### O que foi feito
+- Changelog público em `apps/web/src/content/changelog.ts`, com a página `#/novidades` e o rodapé ("Site em
+  construção, atualizado com frequência. Versão X, publicada em DD/MM/AAAA. Ver novidades").
+- Marcos retroativos tirados dos commits e do diário: 0.1.0 (27/10) até 0.9.0 (IDH, 01/12), marcados como
+  `retroactive`, com aviso no fim da página. Esta sessão é a 0.10.0.
+- Regra obrigatória (pedido do autor): `scripts/changelog.ts` + `.githooks/pre-commit`. Commit que muda código
+  sem versão nova no topo do changelog (e no `package.json`) é barrado. A conferência de formato também roda no
+  `typecheck`, inclusive no build do servidor (o Dockerfile copia `scripts/`).
+
+### Decisões
+- O changelog fica em TypeScript dentro do front: é tipado, vai no build e não precisa de API.
+- Ficam fora da regra só a documentação e os resumos das propostas (são dados, não mudança no site).
+- Versões 0.y.z: y para novidade visível, z para correção ou melhoria por dentro.
+
 ## 2026-12-01 · Sessão 24: IDH da ONU e IDHM do Atlas Brasil, com ranking
 
 ### O que foi feito

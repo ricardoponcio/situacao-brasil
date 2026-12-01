@@ -21,5 +21,6 @@ export const href = {
   dataset: (id: string) => `#/dados/${encodeURIComponent(id)}`,
   proposta: (ref: string) => `#/proposta/${encodeURIComponent(ref)}`,
   sources: () => '#/fontes',
+  novidades: () => '#/novidades',
   source: (id: string) => `#/fontes/${encodeURIComponent(id)}`,
 };

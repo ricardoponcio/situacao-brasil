@@ -1,0 +1,4 @@
+#!/bin/sh
+# Todo commit que muda código precisa de versão nova no changelog público (ver scripts/changelog.ts).
+# Ativado por `git config core.hooksPath .githooks` (o `npm install` faz isso sozinho, pelo script "prepare").
+exec node --import tsx scripts/changelog.ts --staged
