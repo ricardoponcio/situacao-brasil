@@ -23,6 +23,12 @@ Formato de cada entrada: data · o que foi feito · decisões (com o porquê) ·
 - Ficam fora da regra só a documentação e os resumos das propostas (são dados, não mudança no site).
 - Versões 0.y.z: y para novidade visível, z para correção ou melhoria por dentro.
 
+### Problemas em aberto
+- No servidor, a primeira coleta (01/12, 23:50 UTC) trouxe o `ipeadata` (2.052 registros), mas o `pnud-hdr` deu
+  `FATAL: fetch failed`: erro de conexão, não de formato. Na máquina do autor o download funciona. Suspeitas: o
+  proxy de saída da coleta (`INGEST_HTTPS_PROXY`) não deixa passar `hdr.undp.org`, ou o site da ONU recusa o
+  IP do servidor. Falta testar de dentro do container `ingest`.
+
 ## 2026-12-01 · Sessão 24: IDH da ONU e IDHM do Atlas Brasil, com ranking
 
 ### O que foi feito
