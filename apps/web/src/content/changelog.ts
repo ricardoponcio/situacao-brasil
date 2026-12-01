@@ -22,6 +22,12 @@ export interface Release {
 
 export const RELEASES: Release[] = [
   {
+    version: '0.10.1',
+    date: '2026-12-01',
+    title: 'IDH da ONU no ar',
+    changes: ['O IDH da ONU, com a posição do Brasil entre os países, passa a aparecer no site. A coleta não conseguia baixar o arquivo da ONU.'],
+  },
+  {
     version: '0.10.0',
     date: '2026-12-01',
     title: 'Versão no rodapé e esta página de novidades',

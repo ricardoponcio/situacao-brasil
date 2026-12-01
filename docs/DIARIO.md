@@ -27,7 +27,9 @@ Formato de cada entrada: data · o que foi feito · decisões (com o porquê) ·
 - No servidor, a primeira coleta (01/12, 23:50 UTC) trouxe o `ipeadata` (2.052 registros), mas o `pnud-hdr` deu
   `FATAL: fetch failed`: erro de conexão, não de formato. Na máquina do autor o download funciona. Suspeitas: o
   proxy de saída da coleta (`INGEST_HTTPS_PROXY`) não deixa passar `hdr.undp.org`, ou o site da ONU recusa o
-  IP do servidor. Falta testar de dentro do container `ingest`.
+  IP do servidor. **Resolvido (0.10.1):** testado de dentro do container `ingest` no amd1, pelo proxy a conexão
+  com `hdr.undp.org` expira; direto do servidor, responde 200. O compose ganhou `NO_PROXY` (padrão
+  `hdr.undp.org`, trocável por `INGEST_NO_PROXY`). O IBGE continua pelo proxy.
 
 ## 2026-12-01 · Sessão 24: IDH da ONU e IDHM do Atlas Brasil, com ranking
 

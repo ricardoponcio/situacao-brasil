@@ -42,6 +42,9 @@ services:
       MALLOC_ARENA_MAX: "2"
       HTTPS_PROXY: ${INGEST_HTTPS_PROXY:-}
       NODE_USE_ENV_PROXY: ${INGEST_HTTPS_PROXY:+1}
+      # Sites que o proxy não alcança e que aceitam o servidor direto (testado de dentro do container).
+      # hdr.undp.org: pelo proxy, a conexão expira; direto, responde.
+      NO_PROXY: ${INGEST_NO_PROXY:-hdr.undp.org}
     command: ["sh", "-c", "while true; do nice -n 19 ionice -c 3 node --import tsx apps/ingest/src/cli.ts; sleep $${INGEST_INTERVAL:-21600}; done"]
 
   web:
