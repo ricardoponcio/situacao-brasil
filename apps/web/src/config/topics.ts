@@ -66,6 +66,18 @@ export const TOPICS: Topic[] = [
     groups: [{ title: 'Emprego', datasets: ['desocupacao', 'subutilizacao', 'informalidade'] }],
   },
   {
+    id: 'desenvolvimento-humano',
+    title: 'Desenvolvimento humano',
+    question: 'O Brasil está melhorando no geral?',
+    intro:
+      'Uma nota de 0 a 1 que junta tempo de vida, estudo e renda. A ONU usa uma conta para comparar o Brasil com o mundo; o Atlas Brasil usa outra para comparar regiões e estados. Por isso os dois números aparecem separados.',
+    themes: ['desenvolvimento-humano'],
+    groups: [
+      { title: 'O Brasil no mundo (ONU)', datasets: ['idh-onu'] },
+      { title: 'Dentro do Brasil (Atlas Brasil)', datasets: ['idhm', 'idhm-longevidade', 'idhm-educacao', 'idhm-renda'] },
+    ],
+  },
+  {
     id: 'politica',
     title: 'Política',
     question: 'O que o Congresso decidiu?',

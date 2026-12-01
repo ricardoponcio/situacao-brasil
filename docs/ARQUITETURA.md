@@ -34,6 +34,10 @@
   baixa por no máximo `--opt minutos=40`; a carga inicial (2015 em diante, uns 3,5 GB) se completa ao longo de várias
   coletas, dos anos mais recentes para os mais antigos. Os indicadores (taxas) são recalculados das contagens a
   cada coleta, com a população do IBGE (6579 + Censo 4709, `populacao.ts`).
+- **Ipeadata** (`sources/ipeadata/`): processador configurável por série (`series.ts`), como o SIDRA. Hoje: IDHM e
+  as suas três dimensões.
+- **PNUD** (`sources/pnud-hdr/`): IDH de todos os países. Países com código ISO alfa-3 (o Brasil continua "1"); os
+  grupos da ONU (Mundo, América Latina...) usam o nível `grupo`. A posição oficial vai em `dimensions.posicao`.
 - `framework/Runner.ts`: grava catálogo e registros em lotes, e o log de execução em `runs`.
 - CLI: `npm run ingest [-- <fonte...>] [--list] [--opt chave=valor]`. Antes das fontes, importa os resumos de
   `apps/ingest/dados/resumos-propostas.json`.
@@ -86,7 +90,10 @@ Tabelas `datasus_arquivos` e `datasus_contagens`: ver a seção de ingestão.
   Na página do dado, a `timeseries` tem botões de período (6 meses a 10 anos) e "Comparar com" regiões e estados
   (até 3 linhas além do Brasil), conforme `descriptor.territories`. Quando o recorte está em outro dataset
   (`territories.datasetId`, ex.: desemprego mensal → `desocupacao-trimestral`), a comparação usa esse dataset,
-  inclusive para o Brasil. Lista de regiões e estados com o código do IBGE: `lib/territories.ts`.
+  inclusive para o Brasil. Lista de regiões e estados com o código do IBGE: `lib/territories.ts`. Com os níveis `pais`
+  e `grupo`, a lista vem dos dados (o que a fonte tem no ano mais recente). Período "Tudo" para séries longas.
+  `view.options.ranking = { level, title, intro }` mostra o ranking (`components/series/Ranking.tsx`), um acordeão
+  que só busca quando é aberto: o Brasil com 5 acima e 5 abaixo, mais em cada direção e "+ comparar" em cada linha.
 - **Leitura em camadas** (profundidade progressiva):
   1. Início: "O Brasil hoje, em poucas frases" (uma frase por assunto) + cartões de assunto (pergunta, número, tendência)
   2. Assunto (`#/assunto/:id`, definido em `config/topics.ts`, agrupado por `theme`): frase → número → gráfico → explicação

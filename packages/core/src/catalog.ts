@@ -19,6 +19,8 @@ export const Theme = z.enum([
   'politica',
   'territorio',
   'meio-ambiente',
+  /** Índices que juntam saúde, estudo e renda (IDH) */
+  'desenvolvimento-humano',
   /** Dados de apoio (calendários, listas de referência), fora dos assuntos do site */
   'referencia',
 ]);

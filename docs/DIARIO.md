@@ -7,6 +7,46 @@ Formato de cada entrada: data · o que foi feito · decisões (com o porquê) ·
 
 ---
 
+## 2026-12-01 · Sessão 24: IDH da ONU e IDHM do Atlas Brasil, com ranking
+
+### O que foi feito
+- Fonte nova **`pnud-hdr`** (ONU/PNUD): CSV "Composite indices complete time series" do Relatório de
+  Desenvolvimento Humano, com todos os países de 1990 a 2025. O nome do arquivo muda a cada edição: o link é lido
+  da página de downloads, com o endereço conhecido como reserva. Dataset `idh-onu` (6.761 registros). Nomes dos
+  países em português pela API de países do IBGE, com alguns nomes encurtados à mão (`pnud-hdr/paises.ts`).
+  A posição publicada pela ONU vai em `dimensions.posicao` (só no ano mais recente).
+- Fonte nova **`ipeadata`** (Ipea, OData v4, sem chave), configurável como o SIDRA (`ipeadata/series.ts`):
+  `idhm`, `idhm-longevidade`, `idhm-educacao`, `idhm-renda`. Brasil e estados em 1991, 2000, 2010 e 2012 a 2024;
+  regiões de 2012 a 2024 (513 registros por série). O Ipeadata chama o Brasil de "0"; aqui vira "1".
+- Core: nível territorial **`grupo`** (Mundo, América Latina e Caribe, faixas de IDH...). Países fora o Brasil
+  usam o código ISO alfa-3; o Brasil continua "1". Tema novo `desenvolvimento-humano` e assunto
+  "Desenvolvimento humano" com dois grupos: "O Brasil no mundo (ONU)" e "Dentro do Brasil (Atlas Brasil)".
+- Front:
+  - **Ranking** (`controllers/ranking.ts`, `components/series/Ranking.tsx`), ligado por
+    `view.options.ranking = { level, title, intro }`. É um acordeão que só busca os dados quando é aberto. Mostra o
+    Brasil com 5 linhas acima e 5 abaixo, e botões "Mais 10 acima/abaixo". Cada linha tem "+ comparar", que põe o
+    território no gráfico. Quando o Brasil não é do nível ranqueado (estados), entra como linha "média do país", sem posição.
+  - A lista "Comparar com" é montada com os dados quando o nível é `pais` ou `grupo` (o que a fonte tem no ano
+    mais recente). A consulta é a mesma do ranking, então o cache serve aos dois.
+  - Período **"Tudo"** no gráfico. Só aparece quando mostra mais que 10 anos. Série anual abre nele.
+
+### Decisões
+- **Os dois índices ficam separados, sem linha em comum** (pedido do autor). Usam contas diferentes: em 2024 a ONU
+  deu 0,796 ao Brasil e o IDHM deu 0,805. A ONU compara o Brasil com países; o IDHM compara Brasil, regiões e
+  estados. Um aponta para o outro no "leia junto", e os cuidados de cada um explicam a diferença.
+- Faixas da frase (alto, muito alto) e linhas de 0,700 e 0,800 no gráfico: classificação oficial de cada órgão.
+  O Brasil é "alto" na ONU (0,798) e "muito alto" no IDHM (0,805). Isso é real e está escrito nos cuidados.
+- A posição usada é a oficial da ONU, e não a calculada aqui, porque a ONU ordena pelo valor sem arredondar. Empate
+  aparece com a mesma posição (Brasil, Azerbaijão e Colômbia em 83º).
+- IDHM por município (só nos Censos de 1991, 2000 e 2010, série `ADH_IDHM`) ficou para depois.
+
+### Problemas em aberto
+- Em produção, conferir se `hdr.undp.org` e `www.ipeadata.gov.br` respondem do servidor, com e sem o proxy.
+
+### Próximos passos
+- IDHM por município (anos de Censo), talvez com o mapa.
+- Recortes do IDHM por cor, sexo e rural/urbano (só Censo, séries `ADH_IDHM_*`).
+
 ## 2026-11-17 · Sessão 23: resumos novos, apensados agrupados e front em camadas
 
 ### O que foi feito

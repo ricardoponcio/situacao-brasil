@@ -10,10 +10,14 @@
  */
 import { z } from 'zod';
 
-export const TerritoryLevel = z.enum(['pais', 'regiao', 'uf', 'municipio']);
+/** `grupo` = conjunto de países (Mundo, América Latina e Caribe...), como as médias publicadas pela ONU. */
+export const TerritoryLevel = z.enum(['pais', 'regiao', 'uf', 'municipio', 'grupo']);
 export type TerritoryLevel = z.infer<typeof TerritoryLevel>;
 
-/** Códigos IBGE. Brasil = "1"; UF = 2 dígitos; município = 7 dígitos. */
+/**
+ * Códigos IBGE. Brasil = "1"; UF = 2 dígitos; município = 7 dígitos.
+ * Outros países: ISO 3166-1 alfa-3 ("ARG"); o Brasil continua "1" em todas as fontes.
+ */
 export const Territory = z.object({
   level: TerritoryLevel,
   code: z.string(),

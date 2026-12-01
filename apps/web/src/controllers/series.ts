@@ -64,6 +64,8 @@ export const RANGES: Range[] = [
   { id: '1a', months: 12, label: '1 ano' },
   { id: '5a', months: 60, label: '5 anos' },
   { id: '10a', months: 120, label: '10 anos' },
+  // Séries anuais longas (IDH desde 1990). Só aparece quando mostra mais que 10 anos.
+  { id: 'tudo', months: Infinity, label: 'Tudo' },
 ];
 
 export const DEFAULT_RANGE = '10a';

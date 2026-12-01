@@ -16,7 +16,7 @@ export function TimeSeries({ descriptor, records, mode }: ViewProps) {
       <StatValue descriptor={descriptor} last={last} />
       {change && <ChangeBadge change={change} tone={tone} />}
       {mode === 'full' ? (
-        <ChartExplorer descriptor={descriptor} national={points} />
+        <ChartExplorer descriptor={descriptor} national={points} latest={last} />
       ) : (
         <LineChart
           series={[{ id: 'brasil', label: 'Brasil', color: BRASIL_COLOR, points }]}

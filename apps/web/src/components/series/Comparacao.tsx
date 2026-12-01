@@ -12,7 +12,17 @@ export interface TerritoryGroup {
 }
 
 /** "Comparar com um estado ou região…": some com os já escolhidos; trava quando está cheio. */
-export function ComparePicker({ groups, picked, onPick }: { groups: TerritoryGroup[]; picked: Picked[]; onPick: (t: TerritoryOption) => void }) {
+export function ComparePicker({
+  groups,
+  picked,
+  onPick,
+  placeholder = 'Comparar com um estado ou região…',
+}: {
+  groups: TerritoryGroup[];
+  picked: Picked[];
+  onPick: (t: TerritoryOption) => void;
+  placeholder?: string;
+}) {
   const pickedKeys = new Set(picked.map((p) => territoryKey(p.t)));
   const full = picked.length >= MAX_COMPARE;
   const pick = (k: string) => {
@@ -21,9 +31,9 @@ export function ComparePicker({ groups, picked, onPick }: { groups: TerritoryGro
   };
   return (
     <label className="compare">
-      <span className="visually-hidden">Comparar com uma região ou um estado</span>
+      <span className="visually-hidden">{placeholder}</span>
       <select value="" disabled={full} onChange={(e) => pick(e.currentTarget.value)}>
-        <option value="">{full ? `Até ${MAX_COMPARE} ao mesmo tempo` : 'Comparar com um estado ou região…'}</option>
+        <option value="">{full ? `Até ${MAX_COMPARE} ao mesmo tempo` : placeholder}</option>
         {groups.map((g) => (
           <optgroup key={g.label} label={g.label}>
             {g.items

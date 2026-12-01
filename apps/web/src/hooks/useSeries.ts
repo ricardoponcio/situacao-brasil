@@ -38,3 +38,17 @@ export function useComparedSeries(
   if (state.status === 'ok') lastOk.current = state.data;
   return { series: lastOk.current ?? [{ id: 'brasil', label: 'Brasil', color: colors.brasil, points: national }], state };
 }
+
+/**
+ * Todos os territórios de um nível num período (países, grupos, estados). Mesma consulta para o ranking e
+ * para a lista de comparação: o cliente guarda em cache e a segunda não busca de novo.
+ */
+export function useLevelSnapshot(datasetId: string, level: string | undefined, periodStart: string | undefined) {
+  return useAsync(
+    () =>
+      level && periodStart
+        ? api.records(datasetId, { level, from: periodStart, to: periodStart, order: 'desc', limit: 1000 }).then((r) => r.records)
+        : Promise.resolve([]),
+    [datasetId, level, periodStart],
+  );
+}

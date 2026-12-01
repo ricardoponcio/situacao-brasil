@@ -1,31 +1,54 @@
 import { useState } from 'react';
-import type { DatasetDescriptor } from '@sb/core';
+import type { DatasetDescriptor, Observation } from '@sb/core';
 import { LineChart, type ChartPoint, type ReferenceBand, type ReferenceLine } from '../charts/LineChart.tsx';
 import { Segmented } from '../ui.tsx';
-import { ESTADOS, REGIOES } from '../../lib/territories.ts';
-import { DEFAULT_RANGE, addPicked, applyRange, type Picked } from '../../controllers/series.ts';
-import { useComparedSeries } from '../../hooks/useSeries.ts';
+import { ESTADOS, REGIOES, territoryKey, type TerritoryOption } from '../../lib/territories.ts';
+import { DEFAULT_RANGE, MAX_COMPARE, addPicked, applyRange, type Picked } from '../../controllers/series.ts';
+import { optionOf, type RankingOptions } from '../../controllers/ranking.ts';
+import { useComparedSeries, useLevelSnapshot } from '../../hooks/useSeries.ts';
 import { BRASIL_COLOR, CompareChips, ComparePicker, SLOT_COLORS, type TerritoryGroup } from './Comparacao.tsx';
+import { Ranking } from './Ranking.tsx';
 
 /** Opções do gráfico que o descriptor pode trazer (`view.options`). */
 export interface ChartOptions {
   referenceLines?: ReferenceLine[];
   referenceBand?: ReferenceBand;
+  ranking?: RankingOptions;
+}
+
+/** Territórios que dá para pôr no gráfico: listas fixas (regiões, estados) ou o que a fonte tem no período (países). */
+function useCompareGroups(d: DatasetDescriptor, last: Observation): TerritoryGroup[] {
+  const levels = d.territories?.levels ?? [];
+  const id = d.territories?.datasetId ?? d.id;
+  const paises = useLevelSnapshot(id, levels.includes('pais') ? 'pais' : undefined, last.period.start);
+  const grupos = useLevelSnapshot(id, levels.includes('grupo') ? 'grupo' : undefined, last.period.start);
+  const fromData = (state: typeof paises) =>
+    state.status === 'ok'
+      ? state.data
+          .flatMap((r) => (r.kind === 'observation' && r.territory.code !== '1' ? [optionOf(r)] : []))
+          .sort((a, b) => a.name.localeCompare(b.name, 'pt-BR'))
+      : [];
+  return [
+    ...(levels.includes('regiao') ? [{ label: 'Regiões', items: REGIOES }] : []),
+    ...(levels.includes('uf') ? [{ label: 'Estados', items: ESTADOS }] : []),
+    ...(levels.includes('grupo') ? [{ label: 'Grupos de países', items: fromData(grupos) }] : []),
+    ...(levels.includes('pais') ? [{ label: 'Países', items: fromData(paises) }] : []),
+  ].filter((g) => g.items.length > 0);
 }
 
 /** Gráfico da página do dado: escolha do período e comparação com regiões e estados. */
-export function ChartExplorer({ descriptor, national }: { descriptor: DatasetDescriptor; national: ChartPoint[] }) {
+export function ChartExplorer({ descriptor, national, latest }: { descriptor: DatasetDescriptor; national: ChartPoint[]; latest: Observation }) {
   const opts = descriptor.view.options as ChartOptions;
   const terr = descriptor.territories;
-  const [rangeId, setRangeId] = useState(DEFAULT_RANGE);
+  // Série anual: o histórico inteiro é a história (o IDH desde 1990). Sem "Tudo", vale o maior período disponível.
+  const [rangeId, setRangeId] = useState(descriptor.frequency === 'anual' ? 'tudo' : DEFAULT_RANGE);
   const [picked, setPicked] = useState<Picked[]>([]);
   const { series, state } = useComparedSeries(descriptor, national, picked, { brasil: BRASIL_COLOR, slots: SLOT_COLORS });
   const { ranges, range, shown, first, last } = applyRange(series, rangeId);
 
-  const groups: TerritoryGroup[] = [
-    ...(terr?.levels.includes('regiao') ? [{ label: 'Regiões', items: REGIOES }] : []),
-    ...(terr?.levels.includes('uf') ? [{ label: 'Estados', items: ESTADOS }] : []),
-  ];
+  const groups = useCompareGroups(descriptor, latest);
+  const pick = (t: TerritoryOption) => setPicked(addPicked(picked, t));
+  const placeholder = terr?.levels.includes('pais') ? 'Comparar com outro país…' : 'Comparar com um estado ou região…';
 
   return (
     <>
@@ -34,7 +57,7 @@ export function ChartExplorer({ descriptor, national }: { descriptor: DatasetDes
           {ranges.length > 1 && (
             <Segmented label="Período do gráfico" options={ranges} value={range?.id} onChange={setRangeId} />
           )}
-          {groups.length > 0 && <ComparePicker groups={groups} picked={picked} onPick={(t) => setPicked(addPicked(picked, t))} />}
+          {groups.length > 0 && <ComparePicker groups={groups} picked={picked} onPick={pick} placeholder={placeholder} />}
         </div>
       )}
       {picked.length > 0 && <CompareChips picked={picked} onRemove={(p) => setPicked(picked.filter((x) => x !== p))} />}
@@ -51,6 +74,16 @@ export function ChartExplorer({ descriptor, national }: { descriptor: DatasetDes
           ariaLabel={`${descriptor.title}: ${shown.map((s) => s.label).join(', ')}, de ${first?.label} a ${last?.label}`}
         />
       </div>
+      {opts.ranking && (
+        <Ranking
+          descriptor={descriptor}
+          ranking={opts.ranking}
+          national={latest}
+          pickedKeys={new Set(picked.map((p) => territoryKey(p.t)))}
+          canPick={picked.length < MAX_COMPARE}
+          onPick={pick}
+        />
+      )}
     </>
   );
 }
