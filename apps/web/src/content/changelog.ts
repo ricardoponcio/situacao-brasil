@@ -24,6 +24,15 @@ export interface Release {
 
 export const RELEASES: Release[] = [
   {
+    version: '0.12.0',
+    date: '2026-12-02',
+    title: 'Cartões da página inicial dizem o que é cada número',
+    changes: [
+      'Embaixo de cada número dos cartões, uma frase curta diz o que ele é. Por exemplo: "5,1% de quem procura trabalho não encontra" e "12,2 por mil nascidos: bebês morrem antes de completar 1 ano".',
+      'O cartão de Desenvolvimento humano diz que a nota é do IDH da ONU.',
+    ],
+  },
+  {
     version: '0.11.0',
     date: '2026-12-02',
     title: 'Página inicial: o retrato de hoje',

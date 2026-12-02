@@ -136,6 +136,7 @@ class SenadoProcessor extends BaseProcessor {
         ],
         featured: true,
         summary: {
+          label: 'propostas decididas no Senado nos últimos {days} dias',
           template: 'Nos últimos {days} dias, o Plenário do Senado decidiu sobre {subjects} propostas.',
           windowDays: 30,
         },

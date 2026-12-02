@@ -43,11 +43,14 @@ export function ChartExplorer({ descriptor, national, latest }: { descriptor: Da
   // Série anual: o histórico inteiro é a história (o IDH desde 1990). Sem "Tudo", vale o maior período disponível.
   const [rangeId, setRangeId] = useState(descriptor.frequency === 'anual' ? 'tudo' : DEFAULT_RANGE);
   const [picked, setPicked] = useState<Picked[]>([]);
-  const { series, state } = useComparedSeries(descriptor, national, picked, { brasil: BRASIL_COLOR, slots: SLOT_COLORS });
+  const { series, state, loaded } = useComparedSeries(descriptor, national, picked, { brasil: BRASIL_COLOR, slots: SLOT_COLORS });
   const { ranges, range, shown, first, last } = applyRange(series, rangeId);
 
   const groups = useCompareGroups(descriptor, latest);
   const pick = (t: TerritoryOption) => setPicked(addPicked(picked, t));
+  // Escolhido, mas a linha ainda não chegou: a ficha e o ranking dizem "carregando", e o gráfico avisa.
+  const pending = picked.filter((p) => !loaded.has(territoryKey(p.t)));
+  const pendingKeys = new Set(state.status === 'error' ? [] : pending.map((p) => territoryKey(p.t)));
   const placeholder = terr?.levels.includes('pais') ? 'Comparar com outro país…' : 'Comparar com um estado ou região…';
 
   return (
@@ -60,10 +63,13 @@ export function ChartExplorer({ descriptor, national, latest }: { descriptor: Da
           {groups.length > 0 && <ComparePicker groups={groups} picked={picked} onPick={pick} placeholder={placeholder} />}
         </div>
       )}
-      {picked.length > 0 && <CompareChips picked={picked} onRemove={(p) => setPicked(picked.filter((x) => x !== p))} />}
+      {picked.length > 0 && <CompareChips picked={picked} pending={pendingKeys} onRemove={(p) => setPicked(picked.filter((x) => x !== p))} />}
       {picked.length > 0 && terr?.note && <p className="stat-sub chart-note">{terr.note}</p>}
       {state.status === 'error' && <p className="muted">Não foi possível carregar a comparação: {state.error.message}</p>}
-      <div className={state.status === 'loading' ? 'chart-loading' : undefined}>
+      <p className="stat-sub chart-note chart-status" aria-live="polite">
+        {pendingKeys.size > 0 ? `Carregando ${pending.map((p) => p.t.name).join(', ')}…` : ''}
+      </p>
+      <div>
         <LineChart
           series={shown}
           unit={descriptor.unit}
@@ -80,6 +86,7 @@ export function ChartExplorer({ descriptor, national, latest }: { descriptor: Da
           ranking={opts.ranking}
           national={latest}
           pickedKeys={new Set(picked.map((p) => territoryKey(p.t)))}
+          pendingKeys={pendingKeys}
           canPick={picked.length < MAX_COMPARE}
           onPick={pick}
         />

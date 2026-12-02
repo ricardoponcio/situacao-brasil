@@ -13,14 +13,15 @@ async function loadSeries(datasetId: string, level: string, territory: string): 
 
 /**
  * Linhas do gráfico: Brasil e cada território escolhido, com as cores dadas.
- * Enquanto carrega uma comparação nova, devolve as linhas anteriores (o gráfico não pula).
+ * Enquanto carrega uma comparação nova, devolve as linhas anteriores (o gráfico não pula). `loaded` diz quais
+ * territórios já têm linha no gráfico: o que foi escolhido e não está ali ainda está carregando.
  */
 export function useComparedSeries(
   descriptor: DatasetDescriptor,
   national: ChartPoint[],
   picked: Picked[],
   colors: { brasil: string; slots: string[] },
-): { series: ChartSeries[]; state: AsyncState<ChartSeries[]> } {
+): { series: ChartSeries[]; state: AsyncState<ChartSeries[]>; loaded: Set<string> } {
   const terr = descriptor.territories;
   // Comparando, o Brasil vem do mesmo dataset dos estados (ex.: a série trimestral), para a conta ser a mesma.
   const compareId = terr?.datasetId ?? descriptor.id;
@@ -36,7 +37,8 @@ export function useComparedSeries(
 
   const lastOk = useRef<ChartSeries[] | null>(null);
   if (state.status === 'ok') lastOk.current = state.data;
-  return { series: lastOk.current ?? [{ id: 'brasil', label: 'Brasil', color: colors.brasil, points: national }], state };
+  const series = lastOk.current ?? [{ id: 'brasil', label: 'Brasil', color: colors.brasil, points: national }];
+  return { series, state, loaded: new Set(series.map((s) => s.id)) };
 }
 
 /**

@@ -101,6 +101,7 @@ const DATASETS: Descriptor[] = [
       POPULACAO,
     ],
     summary: {
+      label: 'pessoas assassinadas por ano',
       template: 'Em {period}, foram cerca de {round} assassinatos para cada 100 mil pessoas.',
       brief: 'São cerca de {round} assassinatos por ano para cada 100 mil pessoas.',
     },
@@ -130,6 +131,7 @@ const DATASETS: Descriptor[] = [
       PRELIMINAR,
     ],
     summary: {
+      label: 'bebês morrem antes de completar 1 ano',
       template: 'Em {period}, de cada 1.000 bebês nascidos, cerca de {round} morreram antes de completar 1 ano.',
       brief: 'De cada 1.000 bebês nascidos, cerca de {round} morrem antes de completar 1 ano.',
     },

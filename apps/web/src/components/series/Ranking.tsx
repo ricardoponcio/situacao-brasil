@@ -13,6 +13,8 @@ interface Props {
   national: Observation;
   /** Territórios que já estão no gráfico (o botão vira "no gráfico"). */
   pickedKeys: Set<string>;
+  /** Escolhidos que ainda estão carregando (o gráfico não tem a linha). */
+  pendingKeys: Set<string>;
   canPick: boolean;
   onPick: (t: TerritoryOption) => void;
 }
@@ -25,7 +27,7 @@ export function Ranking(props: Props) {
   );
 }
 
-function RankingBody({ descriptor: d, ranking, national, pickedKeys, canPick, onPick }: Props) {
+function RankingBody({ descriptor: d, ranking, national, pickedKeys, pendingKeys, canPick, onPick }: Props) {
   const state = useLevelSnapshot(d.id, ranking.level, national.period.start);
   const [above, setAbove] = useState(RANK_START);
   const [below, setBelow] = useState(RANK_START);
@@ -53,7 +55,11 @@ function RankingBody({ descriptor: d, ranking, national, pickedKeys, canPick, on
                     <span className="ranking-name">{r.t.name}</span>
                     <span className="ranking-value">{formatNumber(r.value, d.decimals)}</span>
                     {!r.anchor &&
-                      (inChart ? (
+                      (pendingKeys.has(key) ? (
+                        <span className="ranking-pick muted">
+                          …<span className="ranking-pick-word"> carregando</span>
+                        </span>
+                      ) : inChart ? (
                         <span className="ranking-pick muted" title="Já está no gráfico">
                           ✓<span className="ranking-pick-word"> no gráfico</span>
                         </span>

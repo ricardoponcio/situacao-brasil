@@ -89,6 +89,7 @@ export const SERIES: SidraSeries[] = [
       ],
       featured: true,
       summary: {
+        label: 'de inflação nos últimos 12 meses',
         template: 'Em 12 meses, os preços {sign} {abs} em média.',
         signWords: { up: 'subiram', down: 'caíram', flat: 'ficaram praticamente iguais' },
         bands: [
@@ -160,6 +161,7 @@ export const SERIES: SidraSeries[] = [
       ],
       featured: true,
       summary: {
+        label: 'de quem procura trabalho não encontra',
         template: 'De cada 100 pessoas procurando trabalho, cerca de {round} não encontram.',
       },
       readWith: [
@@ -203,6 +205,7 @@ export const SERIES: SidraSeries[] = [
         'Cada ponto é a média de 3 meses (trimestre móvel).',
       ],
       summary: {
+        label: 'de quem trabalha ou quer trabalhar está sem trabalho ou trabalha menos do que gostaria',
         template:
           'Somando quem trabalha menos horas do que gostaria e quem desistiu de procurar, são cerca de {round} em cada 100 pessoas que trabalham ou querem trabalhar.',
       },
@@ -238,6 +241,7 @@ export const SERIES: SidraSeries[] = [
         'Cada ponto é a média de 3 meses (trimestre móvel).',
       ],
       summary: {
+        label: 'de quem trabalha está na informalidade (sem carteira assinada ou sem CNPJ)',
         template: 'De cada 100 pessoas trabalhando, cerca de {round} estão na informalidade.',
       },
       readWith: [{ datasetId: 'desocupacao', why: 'Mostra quantos procuram trabalho e não encontram.' }],
@@ -278,6 +282,7 @@ export const SERIES: SidraSeries[] = [
       ],
       featured: true,
       summary: {
+        label: 'das pessoas moram numa casa onde faltou comida',
         template: 'Cerca de {round} em cada 100 pessoas moram numa casa onde faltou comida.',
         compareHistory: false,
       },
@@ -319,6 +324,7 @@ export const SERIES: SidraSeries[] = [
         'É pesquisa por amostra: diferenças pequenas de um ano para outro podem estar dentro da margem de erro.',
       ],
       summary: {
+        label: 'moram numa casa onde a comida não está garantida',
         template:
           'Somando todos os níveis, cerca de {round} em cada 100 pessoas moram numa casa onde a comida não estava garantida.',
         compareHistory: false,

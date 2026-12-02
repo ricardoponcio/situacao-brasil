@@ -83,6 +83,7 @@ class PnudHdrProcessor extends BaseProcessor {
         ],
         summary: {
           template: 'Numa nota de 0 a 1, que junta tempo de vida, estudo e renda, a ONU dá ao Brasil {value} ({period}).',
+          label: 'é a nota do Brasil no IDH da ONU (de 0 a 1)',
           brief: 'Numa nota de 0 a 1, que junta tempo de vida, estudo e renda, a ONU dá ao Brasil {value}.',
           bands: [
             { min: 0.8, text: 'Na escala da ONU, isso é desenvolvimento humano muito alto (0,800 ou mais).' },

@@ -26,13 +26,21 @@ export function BriefLine({ topic, lead }: { topic: Topic; lead: DatasetDescript
   );
 }
 
-/** "Subutilização: 13,0%", embaixo do número principal do cartão. */
+/** Embaixo do número principal do cartão: "13,0% de quem trabalha ou quer trabalhar..." (ou "Título: 13,0%"). */
 function CompanionFigure({ d }: { d: DatasetDescriptor }) {
   const s = useSummaryData(d);
   if (!s?.value) return null;
   return (
     <span className="tile-pair">
-      {d.title}: <strong>{s.value}</strong>
+      {d.summary?.label ? (
+        <>
+          <strong>{s.value}</strong> {s.caption}
+        </>
+      ) : (
+        <>
+          {d.title}: <strong>{s.value}</strong>
+        </>
+      )}
     </span>
   );
 }

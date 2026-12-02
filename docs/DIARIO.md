@@ -7,6 +7,21 @@ Formato de cada entrada: data · o que foi feito · decisões (com o porquê) ·
 
 ---
 
+## 2026-12-02 · Sessão 28: cartões que se explicam e carregamento da comparação
+
+### O que foi feito
+- Pedido do autor: nos cartões da página inicial, o número aparecia sem dizer o que era ("12,2 por mil nascidos" e
+  embaixo "Brasil · 2025"; no IDH, um número sem dizer que era da ONU e outro maior do IDHM).
+- `summary.label` (core): legenda do número no cartão, lida logo depois dele, sem ano. Escrita para todos os
+  destaques e os seus "leia junto" (desemprego, subutilização, informalidade, fome, insegurança alimentar,
+  inflação, IDH, mortalidade infantil, assassinatos, Câmara, Senado). Os números menores do cartão viram
+  "12,7% de quem trabalha ou quer trabalhar..." em vez de "Título: 12,7%". Sem `label`, o cartão mostra o título.
+- Comparação no gráfico: ao clicar em "+ comparar", a ficha e o ranking diziam "no gráfico" na hora, e o gráfico
+  ficava esmaecido até a linha chegar. Agora, até a linha chegar, a ficha fica tracejada com "carregando…", o
+  ranking mostra "… carregando" e há um aviso "Carregando Peru…" acima do gráfico, que não esmaece mais.
+  `useComparedSeries` devolve `loaded` (quem já tem linha). Testado com atraso artificial de 2 s na busca.
+- Versão 0.12.0.
+
 ## 2026-12-02 · Sessão 27: página inicial sem ano e sem IDH repetido
 
 ### O que foi feito

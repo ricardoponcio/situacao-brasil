@@ -15,7 +15,7 @@ export interface Summary {
   brief?: string;
   /** Valor em destaque (já formatado), quando faz sentido. */
   value?: string;
-  /** Período do valor em destaque, ou descrição da janela. */
+  /** O que o valor em destaque é (`summary.label`, ou o título do dado), para ler logo abaixo dele. */
   caption?: string;
   /** Valores para mini-tendência (ordem cronológica). */
   trend?: number[];
@@ -78,7 +78,7 @@ function summarizeObservations(d: DatasetDescriptor, records: SbRecord[]): Summa
     sentences,
     brief: d.summary?.brief ? fill(d.summary.brief, vars) : undefined,
     value: vars.value,
-    caption: `${last.territory.name ?? 'Brasil'} · ${last.period.label}`,
+    caption: d.summary?.label ? fill(d.summary.label, vars) : d.title,
     trend: rows.slice(-36).map((r) => r.value as number),
   };
 }
@@ -92,9 +92,10 @@ function summarizeEvents(d: DatasetDescriptor, records: SbRecord[]): Summary {
     ? [fill(d.summary.template, { count: String(recent.length), subjects: String(subjects), days: String(days) })]
     : [];
   // Com assuntos, o número em destaque é de propostas (o que importa), não de votações.
+  const label = d.summary?.label ? fill(d.summary.label, { days: String(days) }) : undefined;
   return subjects
-    ? { sentences, value: subjects.toLocaleString('pt-BR'), caption: `propostas votadas nos últimos ${days} dias` }
-    : { sentences, value: recent.length.toLocaleString('pt-BR'), caption: `votações nos últimos ${days} dias` };
+    ? { sentences, value: subjects.toLocaleString('pt-BR'), caption: label ?? `propostas votadas nos últimos ${days} dias` }
+    : { sentences, value: recent.length.toLocaleString('pt-BR'), caption: label ?? `votações nos últimos ${days} dias` };
 }
 
 export function summarize(d: DatasetDescriptor, records: SbRecord[]): Summary {

@@ -42,6 +42,8 @@
   Marque `featured: true` se o dataset deve representar o assunto na página inicial (um por assunto).
   Se o `template` cita o período ("Em {period}, ..."), escreva também o `brief`, a mesma frase sem o período:
   a página inicial é o retrato de hoje, e o ano aparece no assunto e na página do dado.
+  Escreva também o `label`: o que o número é, lido logo depois dele no cartão da página inicial
+  ("5,1%" + "de quem procura trabalho não encontra"). Vale para o destaque e para os seus "leia junto".
 - **Leia junto (`readWith`)**: se o número isolado puder ser usado para contar meia verdade, declare o par e o
   porquê. Exemplo: desemprego → subutilização e informalidade. Pergunte-se: "que número a oposição/o governo
   mostraria para rebater este?". Esse número entra como par.

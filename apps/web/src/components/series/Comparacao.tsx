@@ -50,8 +50,8 @@ export function ComparePicker({
   );
 }
 
-/** Brasil fixo e um botão "×" para cada linha comparada. */
-export function CompareChips({ picked, onRemove }: { picked: Picked[]; onRemove: (p: Picked) => void }) {
+/** Brasil fixo e um botão "×" para cada linha comparada. A que ainda não chegou ao gráfico diz "carregando". */
+export function CompareChips({ picked, pending, onRemove }: { picked: Picked[]; pending: Set<string>; onRemove: (p: Picked) => void }) {
   return (
     <div className="chips" aria-label="Linhas no gráfico">
       <span className="chip static">
@@ -59,9 +59,16 @@ export function CompareChips({ picked, onRemove }: { picked: Picked[]; onRemove:
         Brasil
       </span>
       {picked.map((p) => (
-        <button key={territoryKey(p.t)} type="button" className="chip" onClick={() => onRemove(p)} aria-label={`Tirar ${p.t.name} da comparação`}>
+        <button
+          key={territoryKey(p.t)}
+          type="button"
+          className={pending.has(territoryKey(p.t)) ? 'chip pending' : 'chip'}
+          onClick={() => onRemove(p)}
+          aria-label={`Tirar ${p.t.name} da comparação`}
+        >
           <span className="line-key" style={{ background: SLOT_COLORS[p.slot] }} aria-hidden />
           {p.t.name}
+          {pending.has(territoryKey(p.t)) && <span className="chip-loading">carregando…</span>}
           <span aria-hidden>×</span>
         </button>
       ))}

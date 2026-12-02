@@ -124,6 +124,7 @@ class CamaraVotacoesProcessor extends BaseProcessor {
         ],
         featured: true,
         summary: {
+          label: 'propostas votadas na Câmara nos últimos {days} dias',
           template: 'Nos últimos {days} dias, o Plenário da Câmara votou {subjects} propostas, em {count} votações.',
           windowDays: 30,
         },

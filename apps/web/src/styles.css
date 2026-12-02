@@ -137,7 +137,10 @@ strong, b { font-weight: 600; }
 .tooltip-row strong { display: inline; color: var(--text-primary); font-variant-numeric: tabular-nums; }
 .line-key { display: inline-block; width: 12px; height: 2px; border-radius: 1px; flex: none; align-self: center; }
 .chart .end-label { font-size: 12px; font-weight: 600; fill: var(--text-secondary); }
-.chart-loading { opacity: .5; transition: opacity .15s; }
+.chart-status { min-height: 1.4em; }
+.chip.pending { border-style: dashed; color: var(--text-muted); }
+.chip.pending .line-key { opacity: .4; }
+.chip-loading { font-size: 12px; }
 
 /* Controles do gráfico: período e comparação */
 .chart-controls { display: flex; flex-wrap: wrap; gap: 10px 14px; align-items: center; }
