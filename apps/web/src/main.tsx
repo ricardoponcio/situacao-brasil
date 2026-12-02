@@ -8,7 +8,6 @@ import { TopicPage } from './pages/TopicPage.tsx';
 import { SourcePage, SourcesPage } from './pages/SourcesPage.tsx';
 import { PropostaPage } from './pages/PropostaPage.tsx';
 import { NovidadesPage } from './pages/NovidadesPage.tsx';
-import { CURRENT } from './content/changelog.ts';
 import { formatDate } from './lib/format.ts';
 
 function App() {
@@ -44,7 +43,7 @@ function App() {
       <main>{page}</main>
       <footer className="footer">
         <p>
-          Site em construção, atualizado com frequência. Versão {CURRENT.version}, publicada em {formatDate(CURRENT.date)}.{' '}
+          Site em construção, atualizado com frequência. Versão {__APP_VERSION__}, publicada em {formatDate(__BUILD_DATE__)}.{' '}
           <a href={href.novidades()}>Ver novidades</a>
         </p>
         <p>

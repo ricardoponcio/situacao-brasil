@@ -7,6 +7,22 @@ Formato de cada entrada: data · o que foi feito · decisões (com o porquê) ·
 
 ---
 
+## 2026-12-01 · Sessão 26: changelog só com minor
+
+### O que foi feito
+- Pedido do autor: só mudanças que alteram o que a pessoa lê entram no changelog (minor). Patch (visual,
+  configuração, coleta, build) sobe só o número da versão.
+- A versão do rodapé passa a vir do `package.json` (`__APP_VERSION__`), e a data é a do build no servidor
+  (`__BUILD_DATE__`), ou seja, a da publicação, inclusive de patch.
+- `scripts/changelog.ts` reescrito: commit que muda código precisa subir a versão; minor nova precisa de entrada
+  x.y.0 no changelog; o changelog só aceita x.y.0.
+- Saíram do changelog as duas entradas de patch (0.7.1, site mais estável; 0.10.1, coleta da ONU). Esta mudança é a
+  0.10.2.
+
+### Decisões
+- A versão continua subindo em todo commit de código: o número no rodapé mostra que o site está mudando, mesmo
+  quando a mudança não vira novidade.
+
 ## 2026-12-01 · Sessão 25: versão, changelog público e regra de versionar
 
 ### O que foi feito

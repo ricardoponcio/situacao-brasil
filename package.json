@@ -1,7 +1,7 @@
 {
   "name": "situacao-brasil",
   "private": true,
-  "version": "0.10.1",
+  "version": "0.10.2",
   "description": "Situação do Brasil: dados públicos oficiais, explicados e auditáveis.",
   "type": "module",
   "workspaces": [

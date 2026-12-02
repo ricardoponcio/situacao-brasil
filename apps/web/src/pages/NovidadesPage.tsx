@@ -11,7 +11,7 @@ export function NovidadesPage() {
       <BackLink href={href.home()}>Início</BackLink>
       <h1 className="page-title">Novidades</h1>
       <p className="stat-sub">
-        O site está em construção e muda com frequência. Aqui fica o que mudou, da versão mais nova para a mais antiga.
+        O site está em construção e muda com frequência. Aqui fica o que mudou no que você lê e encontra no site, da versão mais nova para a mais antiga. Ajustes pequenos de aparência e correções por dentro não entram nesta lista, mas também mudam o número da versão no rodapé.
       </p>
       <ol className="releases">
         {RELEASES.map((r) => (

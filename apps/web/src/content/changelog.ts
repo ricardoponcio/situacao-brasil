@@ -1,12 +1,14 @@
 /**
  * Novidades do site (changelog público), da mais nova para a mais antiga.
  *
- * REGRA: toda mudança no código entra aqui, numa versão nova no topo, e a versão do `package.json` da raiz
- * acompanha. O commit é barrado sem isso (`.githooks/pre-commit` → `scripts/changelog.ts`).
- * - Escreva para o público do site: frases simples, dizendo o que a pessoa vê ou ganha, sem termos técnicos.
- * - Versão (x.y.z): y sobe com coisa nova para quem usa o site (dado, tela, assunto); z sobe com correção ou
- *   melhoria por dentro. x fica em 0 até o site ser considerado completo.
- * - A data é a da publicação (o push para a `main`, que vai ao ar em poucos minutos).
+ * REGRA (`.githooks/pre-commit` → `scripts/changelog.ts` barra o commit fora dela):
+ * - Todo commit que muda código sobe a versão do `package.json` da raiz (x.y.z). Ela aparece no rodapé.
+ * - **Minor (y sobe, z volta a 0)**: muda o que a pessoa lê ou encontra no site (dado novo, assunto, número
+ *   calculado de outro jeito, tela nova). Ganha uma entrada aqui, no topo, com a mesma versão x.y.0.
+ * - **Patch (z sobe)**: ajuste de visual, configuração, correção por dentro, coleta, build. Não entra aqui.
+ * - Só versões x.y.0 entram nesta lista. Escreva para o público do site: frases simples, dizendo o que a pessoa
+ *   vê ou ganha, sem termos técnicos.
+ * - x fica em 0 até o site ser considerado completo. A data é a da publicação (o push para a `main`).
  */
 
 export interface Release {
@@ -21,12 +23,6 @@ export interface Release {
 }
 
 export const RELEASES: Release[] = [
-  {
-    version: '0.10.1',
-    date: '2026-12-01',
-    title: 'IDH da ONU no ar',
-    changes: ['O IDH da ONU, com a posição do Brasil entre os países, passa a aparecer no site. A coleta não conseguia baixar o arquivo da ONU.'],
-  },
   {
     version: '0.10.0',
     date: '2026-12-01',
@@ -55,13 +51,6 @@ export const RELEASES: Release[] = [
     changes: [
       'Projetos que andam juntos com outro (apensados) aparecem dentro da proposta principal, e não mais soltos na lista.',
     ],
-    retroactive: true,
-  },
-  {
-    version: '0.7.1',
-    date: '2026-11-16',
-    title: 'Site mais estável',
-    changes: ['A coleta dos dados ficou mais leve. O site parou de sair do ar quando ela rodava.'],
     retroactive: true,
   },
   {
@@ -135,5 +124,3 @@ export const RELEASES: Release[] = [
     retroactive: true,
   },
 ];
-
-export const CURRENT = RELEASES[0]!;

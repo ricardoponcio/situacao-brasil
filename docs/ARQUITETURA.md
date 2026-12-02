@@ -126,12 +126,15 @@ Tabelas `datasus_arquivos` e `datasus_contagens`: ver a seção de ingestão.
 - `lib/api.ts`: cache em memória por URL (vários componentes pedem os mesmos registros).
 
 ## Versão e changelog público
-- `apps/web/src/content/changelog.ts` (`RELEASES`, a mais nova no topo) é a única fonte: a página `#/novidades`
-  lista tudo e o rodapé mostra a versão e a data da mais recente. O `package.json` da raiz leva a mesma versão.
-- `scripts/changelog.ts` confere ordem, formato e a versão do `package.json` (`npm run changelog`, dentro do
-  `typecheck`, que roda também no build do servidor). Com `--staged`, roda no `.githooks/pre-commit`: commit que
-  muda código sem versão nova no changelog é barrado. O `npm install` ativa os hooks (`prepare` →
-  `git config core.hooksPath .githooks`).
+- A versão é a do `package.json` da raiz. O `vite.config.ts` a injeta no front (`__APP_VERSION__`) junto com a hora
+  do build (`__BUILD_DATE__`, que é a da publicação, porque o build roda no servidor a cada push); o rodapé mostra
+  as duas.
+- `apps/web/src/content/changelog.ts` (`RELEASES`, a mais nova no topo) só tem versões minor (x.y.0): o que mudou no
+  que a pessoa lê. A página `#/novidades` lista tudo. Patch (ajuste de visual, configuração, coleta) não entra.
+- `scripts/changelog.ts` confere formato, ordem e que a minor do `package.json` tem entrada no changelog
+  (`npm run changelog`, dentro do `typecheck`, que roda também no build do servidor). Com `--staged`, roda no
+  `.githooks/pre-commit`: commit que muda código sem subir a versão é barrado, e minor nova sem entrada no changelog
+  também. O `npm install` ativa os hooks (`prepare` → `git config core.hooksPath .githooks`).
 
 ## Produção (`monitor.pensebrasil.com.br`)
 - `Dockerfile` (estágios `deps` → `check` → alvos `node` e `web`) e `docker-compose.yml`: `api` + `ingest` (mesma
