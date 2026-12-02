@@ -73,7 +73,6 @@ export const SERIES: IpeadataSeries[] = [
           why: 'A ONU calcula o IDH do Brasil de outro jeito, para comparar com os outros países. Os dois números são parecidos, mas não são iguais e não se misturam.',
         },
       ],
-      featured: true,
       originDocs: ATLAS,
     },
   },

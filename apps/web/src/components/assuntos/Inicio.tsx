@@ -6,15 +6,19 @@ import { useCompanions } from '../../hooks/useDatasets.ts';
 import { useSummaryData } from '../../hooks/useSummary.ts';
 import { Sparkline } from '../charts/Sparkline.tsx';
 
-/** Nível 1: uma frase por assunto. O primeiro "leia junto" entra na mesma frase: o número nunca aparece sozinho. */
+/**
+ * Nível 1: uma frase por assunto. O primeiro "leia junto" entra na mesma frase: o número nunca aparece sozinho.
+ * Aqui é o retrato de hoje: usa a versão da frase sem o ano (`summary.brief`), quando existe.
+ */
 export function BriefLine({ topic, lead }: { topic: Topic; lead: DatasetDescriptor }) {
   const s = useSummaryData(lead);
   const pair = useSummaryData(useCompanions(lead)[0]);
   if (!s) return null;
   const [main, firstContext] = s.sentences;
+  const pairSentence = pair ? (pair.brief ?? pair.sentences[0]) : undefined;
   return (
     <li>
-      <span className="brief-topic">{topic.title}.</span> {main} {firstContext} {pair?.sentences[0]}{' '}
+      <span className="brief-topic">{topic.title}.</span> {s.brief ?? main} {firstContext} {pairSentence}{' '}
       <a href={href.topic(topic.id)} className="brief-more">
         Saber mais
       </a>

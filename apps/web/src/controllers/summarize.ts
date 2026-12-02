@@ -11,6 +11,8 @@ const DAY = 86_400_000;
 export interface Summary {
   /** Frase principal + frases de contexto, em ordem de leitura. */
   sentences: string[];
+  /** Frase principal para a página inicial (sem o período), quando o descriptor traz `summary.brief`. */
+  brief?: string;
   /** Valor em destaque (já formatado), quando faz sentido. */
   value?: string;
   /** Período do valor em destaque, ou descrição da janela. */
@@ -74,6 +76,7 @@ function summarizeObservations(d: DatasetDescriptor, records: SbRecord[]): Summa
 
   return {
     sentences,
+    brief: d.summary?.brief ? fill(d.summary.brief, vars) : undefined,
     value: vars.value,
     caption: `${last.territory.name ?? 'Brasil'} · ${last.period.label}`,
     trend: rows.slice(-36).map((r) => r.value as number),

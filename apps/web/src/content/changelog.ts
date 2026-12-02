@@ -24,6 +24,15 @@ export interface Release {
 
 export const RELEASES: Release[] = [
   {
+    version: '0.11.0',
+    date: '2026-12-02',
+    title: 'Página inicial: o retrato de hoje',
+    changes: [
+      'As frases de "O Brasil hoje" não falam mais do ano de cada número: o ano aparece na página de cada assunto e de cada dado.',
+      'Desenvolvimento humano aparece com uma frase só na página inicial, com o IDH da ONU, que é o mais recente. O IDHM dos estados continua na página do assunto.',
+    ],
+  },
+  {
     version: '0.10.0',
     date: '2026-12-01',
     title: 'Versão no rodapé e esta página de novidades',

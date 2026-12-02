@@ -7,6 +7,21 @@ Formato de cada entrada: data · o que foi feito · decisões (com o porquê) ·
 
 ---
 
+## 2026-12-02 · Sessão 27: página inicial sem ano e sem IDH repetido
+
+### O que foi feito
+- O autor viu, em "O Brasil hoje", a frase do IDH da ONU (2025) seguida da do IDHM (2024): a mesma coisa duas
+  vezes, com anos diferentes. Causa: os dois eram `featured` e a ONU tinha o IDHM como "leia junto".
+- `summary.brief` (core): versão da frase para a página inicial, sem `{period}`. Escrita para IDH da ONU,
+  assassinatos, mortalidade infantil e dengue. O assunto e a página do dado continuam com o ano.
+- IDH: um destaque só (ONU, o mais recente). Saiu o "leia junto" ONU → IDHM; ficou o IDHM → ONU, que avisa que
+  as contas são diferentes. A ligação entre os dois continua na página do assunto e nos cuidados.
+- Versão 0.11.0.
+
+### Decisões
+- Página inicial é o retrato de hoje: nenhuma frase ali diz o ano. "Leia junto" é para número que sozinho conta
+  meia verdade, não para duas medidas da mesma coisa.
+
 ## 2026-12-01 · Sessão 26: changelog só com minor
 
 ### O que foi feito

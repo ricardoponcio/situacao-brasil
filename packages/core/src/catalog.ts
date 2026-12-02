@@ -102,6 +102,11 @@ export const DatasetDescriptor = z.object({
        * na janela · {days} tamanho da janela em dias
        */
       template: z.string(),
+      /**
+       * Versão da frase para "O Brasil hoje", na página inicial: sem o ano ou o mês ({period}), porque ali tudo é
+       * lido como o retrato de agora. O período aparece no assunto e na página do dado. Sem isto, vale `template`.
+       */
+      brief: z.string().optional(),
       /** Contexto factual por faixa de valor (min e max inclusivos; vale a primeira que bater). */
       bands: z
         .array(z.object({ min: z.number().optional(), max: z.number().optional(), text: z.string() }))

@@ -100,7 +100,10 @@ const DATASETS: Descriptor[] = [
       PRELIMINAR,
       POPULACAO,
     ],
-    summary: { template: 'Em {period}, foram cerca de {round} assassinatos para cada 100 mil pessoas.' },
+    summary: {
+      template: 'Em {period}, foram cerca de {round} assassinatos para cada 100 mil pessoas.',
+      brief: 'São cerca de {round} assassinatos por ano para cada 100 mil pessoas.',
+    },
     originDocs: SIM_DOCS,
   },
   {
@@ -128,6 +131,7 @@ const DATASETS: Descriptor[] = [
     ],
     summary: {
       template: 'Em {period}, de cada 1.000 bebês nascidos, cerca de {round} morreram antes de completar 1 ano.',
+      brief: 'De cada 1.000 bebês nascidos, cerca de {round} morrem antes de completar 1 ano.',
     },
     originDocs: SIM_DOCS,
   },
@@ -153,7 +157,11 @@ const DATASETS: Descriptor[] = [
       'Nos arquivos do DATASUS os casos descartados já vêm retirados.',
       POPULACAO,
     ],
-    summary: { template: 'Em {period}, foram cerca de {round} casos de dengue para cada 100 mil pessoas.', compareHistory: false },
+    summary: {
+      template: 'Em {period}, foram cerca de {round} casos de dengue para cada 100 mil pessoas.',
+      brief: 'São cerca de {round} casos de dengue por ano para cada 100 mil pessoas.',
+      compareHistory: false,
+    },
   },
 ];
 

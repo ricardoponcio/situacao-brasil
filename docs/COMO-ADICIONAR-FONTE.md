@@ -39,7 +39,9 @@
 - **Explicação simples obrigatória**, escrita para quem tem pouca instrução. Sem adjetivos de juízo ("ótimo", "desastre").
 - **Frase-resumo (`summary`)**: escreva o `template` como alguém explicando em voz alta ("De cada 100 pessoas…").
   Use `{sign}`/`{abs}` quando o valor puder ser negativo. `bands` só com referência oficial (meta, limite legal).
-  Marque `featured: true` se o dataset deve representar o assunto na página inicial.
+  Marque `featured: true` se o dataset deve representar o assunto na página inicial (um por assunto).
+  Se o `template` cita o período ("Em {period}, ..."), escreva também o `brief`, a mesma frase sem o período:
+  a página inicial é o retrato de hoje, e o ano aparece no assunto e na página do dado.
 - **Leia junto (`readWith`)**: se o número isolado puder ser usado para contar meia verdade, declare o par e o
   porquê. Exemplo: desemprego → subutilização e informalidade. Pergunte-se: "que número a oposição/o governo
   mostraria para rebater este?". Esse número entra como par.

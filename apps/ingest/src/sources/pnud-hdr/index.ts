@@ -83,6 +83,7 @@ class PnudHdrProcessor extends BaseProcessor {
         ],
         summary: {
           template: 'Numa nota de 0 a 1, que junta tempo de vida, estudo e renda, a ONU dá ao Brasil {value} ({period}).',
+          brief: 'Numa nota de 0 a 1, que junta tempo de vida, estudo e renda, a ONU dá ao Brasil {value}.',
           bands: [
             { min: 0.8, text: 'Na escala da ONU, isso é desenvolvimento humano muito alto (0,800 ou mais).' },
             { min: 0.7, max: 0.7999, text: 'Na escala da ONU, isso é desenvolvimento humano alto (de 0,700 a 0,799).' },
@@ -91,12 +92,6 @@ class PnudHdrProcessor extends BaseProcessor {
           ],
           compareHistory: false,
         },
-        readWith: [
-          {
-            datasetId: 'idhm',
-            why: 'Por dentro do Brasil a diferença é grande: o IDHM mostra cada região e cada estado.',
-          },
-        ],
         featured: true,
         originDocs: 'https://hdr.undp.org/data-center/human-development-index',
       }),
