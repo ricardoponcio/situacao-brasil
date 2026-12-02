@@ -49,6 +49,14 @@ if (unknown.length) {
 
 const storage = new Storage();
 console.log(`> resumos das propostas: ${importarResumos(storage)} importados do arquivo`);
+
+// A descrição de cada fonte e dado (frases, legendas, "leia junto") vem do código. Grava a de todas logo no
+// começo: o site muda junto com o deploy, sem esperar a vez de cada fonte na fila (o DATASUS leva até 40 min).
+for (const p of processors) {
+  storage.catalog.upsertSource(p.manifest);
+  for (const d of p.datasets()) storage.catalog.upsertDataset(d);
+}
+console.log(`> catálogo: ${processors.length} fontes atualizadas`);
 const runner = new Runner(storage, options);
 let failed = false;
 for (const p of selected) {

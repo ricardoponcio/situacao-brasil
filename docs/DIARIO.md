@@ -7,6 +7,15 @@ Formato de cada entrada: data · o que foi feito · decisões (com o porquê) ·
 
 ---
 
+## 2026-12-02 · Sessão 29: descrições novas valem no deploy
+
+### O que foi feito
+- Com o site já na 0.12, a página inicial ainda mostrava o IDH repetido e com ano: o front era novo, mas os
+  descriptors no banco eram os antigos. O catálogo de cada fonte só era regravado quando a coleta dela rodava, e a
+  da ONU fica depois do DATASUS (até 40 min) na fila.
+- A CLI da coleta grava o catálogo de todas as fontes logo no começo, antes de coletar. Versão 0.12.1 (patch, sem
+  changelog: não muda o que se lê, só faz a mudança anterior aparecer na hora).
+
 ## 2026-12-02 · Sessão 28: cartões que se explicam e carregamento da comparação
 
 ### O que foi feito

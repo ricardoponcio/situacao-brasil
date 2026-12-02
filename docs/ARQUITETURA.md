@@ -40,7 +40,8 @@
   grupos da ONU (Mundo, América Latina...) usam o nível `grupo`. A posição oficial vai em `dimensions.posicao`.
 - `framework/Runner.ts`: grava catálogo e registros em lotes, e o log de execução em `runs`.
 - CLI: `npm run ingest [-- <fonte...>] [--list] [--opt chave=valor]`. Antes das fontes, importa os resumos de
-  `apps/ingest/dados/resumos-propostas.json`.
+  `apps/ingest/dados/resumos-propostas.json` e grava o catálogo (manifestos e descriptors) de **todas** as fontes:
+  texto, frase e legenda novos valem assim que o deploy sobe, sem esperar a coleta de cada fonte.
 - **Resumos das propostas** (`src/propostas/`), fora da coleta regular, rodados à mão na máquina do autor:
   - `npm run textos [-- --limite N --refs A,B --refazer]`: baixa o PDF oficial de cada proposta citada nos registros
     (Câmara `urlInteiroTeor`, Senado `documento.url`), extrai com `pdftotext` e guarda só os artigos (corta a
