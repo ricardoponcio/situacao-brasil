@@ -605,6 +605,28 @@
   "criadoEm": "2026-11-17T13:58:45.681Z"
  },
  {
+  "ref": "MPV-1377-2026",
+  "casa": "senado",
+  "textoHash": "bfe6fa296d4e240577b0313e0e194993a75e392bb5c048493996cd2d2108605b",
+  "textoUrl": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/9c9b2bc9-443b-484e-bab0-0e43a18c4266",
+  "titulo": "Libera R$ 13,285 bilhões extras para agricultura, estudantes e ciência",
+  "descricao": "A proposta abre R$ 13,285 bilhões extras em crédito extraordinário, sendo R$ 9 bilhões para projetos tecnológicos de produtores rurais. R$ 4 bilhões vão para quem está em dia com o Fies (Fundo de Financiamento Estudantil) e com o Desenrola. R$ 270 milhões vão para produtores de cana-de-açúcar do Nordeste e R$ 15 milhões à Corte Interamericana de Direitos Humanos.",
+  "modelo": "claude-haiku-5-5",
+  "versaoPrompt": "v2",
+  "criadoEm": "2026-12-02T02:05:05.415Z"
+ },
+ {
+  "ref": "MPV-1378-2026",
+  "casa": "senado",
+  "textoHash": "ed87604807a907292123a8b6a777f718278355a3f1b1ab6a62909f1b46208ff0",
+  "textoUrl": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/90a94b42-c426-46ac-b70a-08ff2a1dfe14",
+  "titulo": "Governo libera R$ 547 milhões para devolver descontos indevidos do INSS.",
+  "descricao": "A proposta libera R$ 547 milhões extras para o Ministério da Previdência Social. O valor serve para devolver aos beneficiários do INSS, instituto que paga aposentadorias e pensões, os descontos feitos indevidamente. É um reforço de verba fora do orçamento comum do ano.",
+  "modelo": "claude-haiku-5-5",
+  "versaoPrompt": "v2",
+  "criadoEm": "2026-12-02T02:04:41.810Z"
+ },
+ {
   "ref": "MPV-1379-2026",
   "casa": "camara",
   "textoHash": "4fafa6477f02c2731f8f26e826f9ca5410e474499efbb15a8e791508819c1193",
@@ -614,6 +636,61 @@
   "modelo": "claude-haiku-5-5",
   "versaoPrompt": "v2",
   "criadoEm": "2026-11-17T13:58:43.312Z"
+ },
+ {
+  "ref": "MPV-1380-2026",
+  "casa": "senado",
+  "textoHash": "9a2a1a49ed90a3088b35d3ec4c94671441049371cc4cd71cc26c3de476f58fc6",
+  "textoUrl": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/624d4850-0d07-4e7b-b847-10dfe6c66848",
+  "titulo": "Libera R$ 3,33 bilhões para ajuda a diesel e combustíveis",
+  "descricao": "A proposta libera R$ 3,33 bilhões extras no orçamento para o Ministério de Minas e Energia. O dinheiro é para subvenção econômica, ou seja, ajuda financeira do governo, a quem produz ou importa óleo diesel (R$ 1,23 bilhão) e outros combustíveis derivados de petróleo (R$ 2,1 bilhões). Os valores são destinados às subvenções previstas nas Medidas Provisórias 1.363 e 1.358, de 2026.",
+  "modelo": "claude-haiku-5-5",
+  "versaoPrompt": "v2",
+  "criadoEm": "2026-12-02T02:04:43.656Z"
+ },
+ {
+  "ref": "MPV-1383-2026",
+  "casa": "camara",
+  "textoHash": "6526bc0df656daec329da01f6227a5bf63fae99b775363caa128b84112acf64a",
+  "textoUrl": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3171692",
+  "titulo": "Libera R$ 360 milhões extras para o Ministério da Integração",
+  "descricao": "A proposta abre crédito extraordinário de R$ 360 milhões para o Ministério da Integração e do Desenvolvimento Regional. Crédito extraordinário é dinheiro extra do orçamento federal, liberado para gastos urgentes e imprevistos. O texto recebido não traz de forma legível a finalidade específica desses gastos, que é o ponto principal para entender o efeito.",
+  "modelo": "claude-haiku-5-5",
+  "versaoPrompt": "v2",
+  "criadoEm": "2026-12-02T02:04:49.657Z"
+ },
+ {
+  "ref": "MPV-1389-2026",
+  "casa": "camara",
+  "textoHash": "f51b323fb8c76806394c4efc25afe65604800e29219ef676e8198a690a87b3e9",
+  "textoUrl": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3179188",
+  "titulo": "Dá R$ 6,6 bilhões extras ao Ministério de Minas e Energia",
+  "descricao": "A proposta abre um crédito extraordinário de R$ 6,6 bilhões no Orçamento da União para o Ministério de Minas e Energia. Crédito extraordinário é uma verba extra que o governo libera no orçamento. O texto analisado não diz em quais finalidades esse dinheiro será gasto.",
+  "modelo": "claude-haiku-5-5",
+  "versaoPrompt": "v2",
+  "criadoEm": "2026-12-02T02:04:53.314Z"
+ },
+ {
+  "ref": "MPV-1397-2026",
+  "casa": "camara",
+  "textoHash": "ea2c74bf698cc7d226576470340bc0ade34aed27f6b71651283ebd5380f26e87",
+  "textoUrl": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3185390",
+  "titulo": "Libera R$ 6,49 bilhões para financiar exportadores e seus fornecedores",
+  "descricao": "A proposta abre um crédito extraordinário de R$ 6,49 bilhões no Orçamento da União. O dinheiro é para financiar empresas que exportam bens e serviços e seus fornecedores, dentro do Plano Brasil Soberano. Crédito extraordinário é a liberação de verba para um gasto específico, feita fora da lei orçamentária anual.",
+  "modelo": "claude-haiku-5-5",
+  "versaoPrompt": "v2",
+  "criadoEm": "2026-12-02T02:04:58.768Z"
+ },
+ {
+  "ref": "MPV-1398-2026",
+  "casa": "camara",
+  "textoHash": "4e8cecf8bad943c8aa3b56627d18b17a3a4fc0b3fa32130a6335b4377235b757",
+  "textoUrl": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3185402",
+  "titulo": "Libera R$ 300 milhões extras para defesa civil",
+  "descricao": "A proposta abre um crédito extraordinário de R$ 300 milhões para o Ministério da Integração e do Desenvolvimento Regional. O dinheiro vai para ações de proteção e defesa civil em todo o país. Crédito extraordinário é verba extra, fora do orçamento aprovado para o ano.",
+  "modelo": "claude-haiku-5-5",
+  "versaoPrompt": "v2",
+  "criadoEm": "2026-12-02T02:05:01.386Z"
  },
  {
   "ref": "PDC-1034-2018",
@@ -638,6 +715,17 @@
   "criadoEm": "2026-11-17T13:58:49.680Z"
  },
  {
+  "ref": "PDC-1112-2018",
+  "casa": "senado",
+  "textoHash": "a71e5f120a62e1794849811d16c6b2d60d9d2ff99f3879503fadddf47d06b2d1",
+  "textoUrl": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/d27d1e03-459b-4e4e-bbc7-84fa240dba92",
+  "titulo": "Aprova renovação por 10 anos da rádio comunitária de Baixa Grande (BA)",
+  "descricao": "A proposta aprova a renovação, por 10 anos, da autorização para a Associação Beneficente e Cultural Comunitária de Baixa Grande operar uma rádio comunitária na cidade baiana. O prazo começa em 28 de novembro de 2015. A autorização não dá direito de exclusividade sobre o serviço.",
+  "modelo": "claude-haiku-5-5",
+  "versaoPrompt": "v2",
+  "criadoEm": "2026-12-02T02:05:06.037Z"
+ },
+ {
   "ref": "PDC-1114-2018",
   "casa": "senado",
   "textoHash": "3a4201f0dde72956c3b58ab8ccb0ffbf5b236d4f4f9a9b3fcc0d0e6b5d9d54c6",
@@ -647,6 +735,17 @@
   "modelo": "claude-haiku-5-5",
   "versaoPrompt": "v2",
   "criadoEm": "2026-11-17T13:58:54.021Z"
+ },
+ {
+  "ref": "PDC-1129-2018",
+  "casa": "senado",
+  "textoHash": "2ac19d95257d3d4ad05276c9e64505ad62e031b864de396e9fe81075e2637466",
+  "textoUrl": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/f6be4d6f-aa37-4521-a0fe-5f211ef86b5f",
+  "titulo": "Renova por dez anos a rádio comunitária de Serrolândia, BA",
+  "descricao": "A proposta renova por dez anos a autorização da Associação Serrote Educativa para operar uma rádio comunitária em Serrolândia, na Bahia. A renovação vale a partir de 28 de novembro de 2015. A autorização não dá exclusividade à associação na cidade.",
+  "modelo": "claude-haiku-5-5",
+  "versaoPrompt": "v2",
+  "criadoEm": "2026-12-02T02:05:10.101Z"
  },
  {
   "ref": "PDC-1144-2018",
@@ -715,6 +814,17 @@
   "criadoEm": "2026-11-01T19:44:17.823Z"
  },
  {
+  "ref": "PDL-1002-2025-cd",
+  "casa": "senado",
+  "textoHash": "6f16ad0e91c0f2abcbeda25dcf9e4be303d6a105ee69f28eddccbebd21caa9db",
+  "textoUrl": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/4bac5fda-8008-45da-a1cd-ce7ef81e7496",
+  "titulo": "Renova por 10 anos a rádio comunitária de Centro do Guilherme (MA)",
+  "descricao": "A proposta aprova a renovação, por 10 anos, da autorização da Associação de Desenvolvimento Comunitário de Centro do Guilherme para operar uma rádio comunitária na cidade. A contagem dos 10 anos começa em 26 de outubro de 2019. A autorização é concedida sem direito de exclusividade.",
+  "modelo": "claude-haiku-5-5",
+  "versaoPrompt": "v2",
+  "criadoEm": "2026-12-02T02:05:14.854Z"
+ },
+ {
   "ref": "PDL-1003-2021-cd",
   "casa": "senado",
   "textoHash": "80cdd3f7731cde2a4d3f96fc9c47859a238d6ab0b09c62b01914ba46d7c9e527",
@@ -724,6 +834,17 @@
   "modelo": "claude-haiku-5-5",
   "versaoPrompt": "v2",
   "criadoEm": "2026-11-01T19:44:20.434Z"
+ },
+ {
+  "ref": "PDL-1004-2021-cd",
+  "casa": "senado",
+  "textoHash": "b1af3c84b19bf00983e017c1ea9763ac57ff5fb0d14b904fc4abaff52aa7ae5f",
+  "textoUrl": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/b3091454-cccd-471b-98d2-44f0744e20bc",
+  "titulo": "Renova por 10 anos a rádio comunitária de Conselheiro Pena (MG)",
+  "descricao": "A proposta aprova a renovação, por 10 anos, da autorização da rádio comunitária operada pelo Serviço de Assistência Social (SAS) no município de Conselheiro Pena, em Minas Gerais. A contagem do prazo começa em 3 de fevereiro de 2014. A autorização não dá exclusividade para a emissora.",
+  "modelo": "claude-haiku-5-5",
+  "versaoPrompt": "v2",
+  "criadoEm": "2026-12-02T02:05:08.615Z"
  },
  {
   "ref": "PDL-1006-2025-cd",
@@ -792,6 +913,17 @@
   "criadoEm": "2026-11-01T19:44:36.413Z"
  },
  {
+  "ref": "PDL-1019-2021-cd",
+  "casa": "senado",
+  "textoHash": "65b666c7cbbd2b4ab617c77360a623873b3de32de9558a0d80cd66cc7341b60a",
+  "textoUrl": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/24dd2092-3941-4d19-9988-badef09c7b68",
+  "titulo": "Renova por 10 anos a rádio comunitária de Alvarenga (MG)",
+  "descricao": "A proposta aprova a renovação, por 10 anos, da autorização para a Associação Alvarenguense Cultural Comunitária de Radiodifusão operar uma rádio comunitária em Alvarenga, Minas Gerais. A renovação conta a partir de 18 de maio de 2016. A autorização não dá à associação exclusividade no município.",
+  "modelo": "claude-haiku-5-5",
+  "versaoPrompt": "v2",
+  "criadoEm": "2026-12-02T02:05:16.178Z"
+ },
+ {
   "ref": "PDL-1020-2025-cd",
   "casa": "senado",
   "textoHash": "171a116275e3ae316adb1e804bd1846bb52878d9e03ac9c14f0f0178af03714f",
@@ -823,6 +955,17 @@
   "modelo": "claude-haiku-5-5",
   "versaoPrompt": "v2",
   "criadoEm": "2026-11-01T19:44:47.584Z"
+ },
+ {
+  "ref": "PDL-1028-2021-cd",
+  "casa": "senado",
+  "textoHash": "bcca3633b29287ee8ee07efbaf4b8ad127c9f408a016b2e1e65c9573aa658c18",
+  "textoUrl": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/f515ab02-ce5e-46ad-98a7-9549d5eb562b",
+  "titulo": "Renova por 10 anos a rádio comunitária de Monte Carmelo (MG)",
+  "descricao": "A proposta aprova a renovação, por 10 anos, da autorização para a Associação Comunitária de Comunicação de Monte Carmelo continuar operando uma rádio comunitária na cidade, em Minas Gerais. A renovação conta a partir de 5 de março de 2017. A autorização não dá direito de exclusividade à associação.",
+  "modelo": "claude-haiku-5-5",
+  "versaoPrompt": "v2",
+  "criadoEm": "2026-12-02T02:05:16.712Z"
  },
  {
   "ref": "PDL-1031-2021-cd",
@@ -869,6 +1012,28 @@
   "criadoEm": "2026-11-01T19:44:59.281Z"
  },
  {
+  "ref": "PDL-1045-2021-cd",
+  "casa": "senado",
+  "textoHash": "b6fc847232d47157b3d10c21cb2c9146add4fd8365093c32cf400580b2f51536",
+  "textoUrl": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/254d81dc-359f-4e7d-92aa-7f4cc6675413",
+  "titulo": "Renova por 10 anos a rádio comunitária de Santa Luzia (MG)",
+  "descricao": "A proposta aprova a renovação, por 10 anos, da autorização para a Associação Comunitária de Radiodifusão da Rede Jovem de Cultura e Educação Social operar uma rádio comunitária em Santa Luzia, Minas Gerais. A renovação vale a partir de 6 de outubro de 2015, conforme a Portaria nº 1.825, de 2016, do Ministério das Comunicações. A autorização não tem exclusividade.",
+  "modelo": "claude-haiku-5-5",
+  "versaoPrompt": "v2",
+  "criadoEm": "2026-12-02T02:05:17.667Z"
+ },
+ {
+  "ref": "PDL-1053-2021-cd",
+  "casa": "senado",
+  "textoHash": "5459ebbb6067d1ec0c80cb4175680d5e37467afcf8c61e7e92e5b656353b7946",
+  "textoUrl": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/c8427dc6-b69a-407c-b02a-35e2bb7f38fb",
+  "titulo": "Renova por 10 anos a rádio comunitária de Patu (RN)",
+  "descricao": "A proposta aprova a renovação, por 10 anos, da autorização para a Sociedade Educadora Patuense operar uma rádio comunitária em Patu, no Rio Grande do Norte. Os 10 anos contam a partir de 24 de dezembro de 2012. A renovação foi feita pelo Ministério das Comunicações, na Portaria nº 159, de 2016. A autorização é concedida sem direito de exclusividade.",
+  "modelo": "claude-haiku-5-5",
+  "versaoPrompt": "v2",
+  "criadoEm": "2026-12-02T02:05:25.565Z"
+ },
+ {
   "ref": "PDL-1062-2021-cd",
   "casa": "senado",
   "textoHash": "12b9c059d0f4685bfd1fa533a86516d4cfc320d2a0c5a2fc4d2cefe8ac511448",
@@ -889,6 +1054,17 @@
   "modelo": "claude-haiku-5-5",
   "versaoPrompt": "v2",
   "criadoEm": "2026-11-01T19:44:59.665Z"
+ },
+ {
+  "ref": "PDL-1079-2021-cd",
+  "casa": "senado",
+  "textoHash": "8909fdf8bbe8abad2169ebf1a31c64d7b90a648ef737ff71331f5cd8cb02fa8a",
+  "textoUrl": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/f79723f8-8379-41b8-82d9-9231a6a70cd3",
+  "titulo": "Renova por 10 anos a autorização da rádio comunitária Araçá FM em Mari",
+  "descricao": "A proposta aprova a renovação, feita pelo Ministério das Comunicações em 2015, da rádio comunitária Araçá FM, de Mari, na Paraíba. A renovação vale por 10 anos, a partir de 6 de setembro de 2011. A emissora pode continuar a operar, sem direito de exclusividade.",
+  "modelo": "claude-haiku-5-5",
+  "versaoPrompt": "v2",
+  "criadoEm": "2026-12-02T02:05:27.164Z"
  },
  {
   "ref": "PDL-1080-2021-cd",
@@ -935,6 +1111,17 @@
   "criadoEm": "2026-11-01T19:45:10.018Z"
  },
  {
+  "ref": "PDL-1115-2021-cd",
+  "casa": "senado",
+  "textoHash": "5add9d12e2b6d5bb5b3b51e7590308587714dab87c7d9361c74847b84f1185af",
+  "textoUrl": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/acb0c2b7-bacf-4122-800f-31b926c02162",
+  "titulo": "Congresso aprova renovação de rádio comunitária em Capoeiras (PE)",
+  "descricao": "A proposta aprova a renovação da autorização para a Associação Livre Comunitária de Capoeiras continuar operando uma rádio comunitária na cidade de Capoeiras, em Pernambuco. A renovação vale por 10 anos, a partir de 13 de agosto de 2014. A autorização é concedida sem direito de exclusividade.",
+  "modelo": "claude-haiku-5-5",
+  "versaoPrompt": "v2",
+  "criadoEm": "2026-12-02T02:05:24.384Z"
+ },
+ {
   "ref": "PDL-1120-2025-cd",
   "casa": "senado",
   "textoHash": "fc3b9dbf145bd5a599ed30bdbce53e4f48abddbffe57c087554056ac1ef75b9a",
@@ -955,6 +1142,17 @@
   "modelo": "claude-haiku-5-5",
   "versaoPrompt": "v2",
   "criadoEm": "2026-11-01T19:45:19.599Z"
+ },
+ {
+  "ref": "PDL-1139-2021-cd",
+  "casa": "senado",
+  "textoHash": "a8da315c2865d0d4df15ad2548f72f65be646e64b57f218e4f2c0f725e851863",
+  "textoUrl": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/e36228ff-3a74-4b8b-ae92-35d0d4181686",
+  "titulo": "Renova por 10 anos a rádio comunitária de Tremedal, na Bahia",
+  "descricao": "A proposta aprova a renovação, por 10 anos, da autorização para a Associação Comunitária de Tremedal manter uma rádio comunitária na cidade. A renovação conta a partir de 3 de fevereiro de 2014, sem direito de exclusividade no município.",
+  "modelo": "claude-haiku-5-5",
+  "versaoPrompt": "v2",
+  "criadoEm": "2026-12-02T02:05:32.005Z"
  },
  {
   "ref": "PDL-1140-2021-cd",
@@ -979,6 +1177,28 @@
   "criadoEm": "2026-11-01T19:45:30.026Z"
  },
  {
+  "ref": "PDL-1144-2025-cd",
+  "casa": "senado",
+  "textoHash": "568b9f26a16d2b106490acec5d6ab8df38e999be8d59c24b4af34ff933863031",
+  "textoUrl": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/300673b7-32b9-401e-be62-c1c7cb5c9043",
+  "titulo": "Aprova permissão para rádio comunitária no Rio funcionar por 10 anos",
+  "descricao": "A proposta aprova a autorização dada em 2023 pelo Ministério das Comunicações à Associação Comunitária Cultural e Educacional de Apoio. Essa associação poderá explorar um serviço de rádio comunitária no Município do Rio de Janeiro. A autorização vale por 10 anos.",
+  "modelo": "claude-haiku-5-5",
+  "versaoPrompt": "v2",
+  "criadoEm": "2026-12-02T02:05:33.445Z"
+ },
+ {
+  "ref": "PDL-1145-2025-cd",
+  "casa": "senado",
+  "textoHash": "22a4c5d9641e9d7995c0cdb6b791ffbf031337c70af7a7289b51177fec976535",
+  "textoUrl": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/51e2a318-a69f-4365-aa1c-982707980519",
+  "titulo": "Renova por 10 anos a rádio comunitária A Voz de Grussaí",
+  "descricao": "A proposta aprova a renovação, por 10 anos, da autorização para a Associação Comunitária A Voz de Grussaí operar uma rádio comunitária em São João da Barra (RJ). A renovação vale a partir de 7 de janeiro de 2023. A autorização é dada sem exclusividade.",
+  "modelo": "claude-haiku-5-5",
+  "versaoPrompt": "v2",
+  "criadoEm": "2026-12-02T02:05:34.423Z"
+ },
+ {
   "ref": "PDL-1147-2021-cd",
   "casa": "senado",
   "textoHash": "6b05232ef1c7a16b32672bd2d5af42764ec7b5971f121629ce1b63e41f7a2e42",
@@ -988,6 +1208,17 @@
   "modelo": "claude-haiku-5-5",
   "versaoPrompt": "v2",
   "criadoEm": "2026-11-01T19:45:26.329Z"
+ },
+ {
+  "ref": "PDL-1147-2025-cd",
+  "casa": "senado",
+  "textoHash": "abfa180e508302b4c3bb93343572f3899ce9c00eb704a91184064c55df7aee82",
+  "textoUrl": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/7beaede2-d9e6-4a49-b5bb-de61eae2ab32",
+  "titulo": "Renova por 10 anos a permissão da Rádio Zé para FM em Resende (RJ)",
+  "descricao": "A proposta aprova a renovação, por 10 anos, da permissão da Rádio Zé Ltda. para transmitir rádio FM no município de Resende, no Rio de Janeiro. A renovação vale a partir de 30 de junho de 2016, conforme a Portaria 8.432/2023 do Ministério das Comunicações. A permissão não tem exclusividade, ou seja, outras rádios também podem operar na mesma região.",
+  "modelo": "claude-haiku-5-5",
+  "versaoPrompt": "v2",
+  "criadoEm": "2026-12-02T02:05:34.782Z"
  },
  {
   "ref": "PDL-1149-2021-cd",
@@ -1065,6 +1296,28 @@
   "modelo": "claude-haiku-5-5",
   "versaoPrompt": "v2",
   "criadoEm": "2026-11-01T19:45:46.145Z"
+ },
+ {
+  "ref": "PDL-138-2024-cd",
+  "casa": "senado",
+  "textoHash": "bcecfe0d0d523bd53aa95777ef5c8ff45e7937c8757ce0b112b99545c2392570",
+  "textoUrl": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/cfbe11a5-2886-45fe-bb57-98587543de8e",
+  "titulo": "Renova por 10 anos a rádio comunitária de Moreira Sales (PR)",
+  "descricao": "A proposta aprova a renovação, por 10 anos, contados de 26 de outubro de 2019, da autorização para a Associação Comunitária de Desenvolvimento Cultural e Artístico de Moreira Sales operar uma rádio comunitária na cidade. A autorização não dá exclusividade à associação no município de Moreira Sales, no Paraná.",
+  "modelo": "claude-haiku-5-5",
+  "versaoPrompt": "v2",
+  "criadoEm": "2026-12-02T02:05:41.109Z"
+ },
+ {
+  "ref": "PDL-140-2024-cd",
+  "casa": "senado",
+  "textoHash": "9a835a5c6802146af57cdc355b6881375bbf20e424d660bd3820e0eed8becfe8",
+  "textoUrl": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/aba497cf-2617-45c3-bc1a-37c808891252",
+  "titulo": "Aprova permissão para rádio FM educativa em Serrinha, na Bahia",
+  "descricao": "A proposta aprova a permissão dada ao IRDEB (Instituto de Radiodifusão Educativa da Bahia) para operar uma rádio FM em Serrinha, na Bahia. A permissão vale por 10 anos, sem exclusividade, e só para fins educativos. Ela foi concedida em 2017 pelo Ministério da Ciência, Tecnologia, Inovações e Comunicações, por meio da Portaria 1.415.",
+  "modelo": "claude-haiku-5-5",
+  "versaoPrompt": "v2",
+  "criadoEm": "2026-12-02T02:05:43.506Z"
  },
  {
   "ref": "PDL-142-2022-cd",
@@ -1188,6 +1441,17 @@
   "criadoEm": "2026-11-01T19:46:13.959Z"
  },
  {
+  "ref": "PDL-155-2022-cd",
+  "casa": "senado",
+  "textoHash": "95521da39cc36729596a79a496bc7111e318762d44cf0b2dce3f820449ef5b45",
+  "textoUrl": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/42caa081-400a-4c6f-989d-e320df028597",
+  "titulo": "Renova por 10 anos a rádio comunitária de Taiúva (SP)",
+  "descricao": "A proposta aprova a renovação, por 10 anos, da autorização da Associação de Radiodifusão Comunitária de Taiúva (ARCT) para operar uma rádio comunitária na cidade. A renovação conta a partir de 10 de agosto de 2015. A autorização não dá exclusividade, ou seja, outras emissoras podem funcionar na mesma área.",
+  "modelo": "claude-haiku-5-5",
+  "versaoPrompt": "v2",
+  "criadoEm": "2026-12-02T02:05:37.395Z"
+ },
+ {
   "ref": "PDL-156-2019-cd",
   "casa": "senado",
   "textoHash": "0a08f37f3870417e8acd2aa5f6ff4ce71775de28f490ca2cda01ae3151a7a255",
@@ -1252,6 +1516,17 @@
   "modelo": "claude-haiku-5-5",
   "versaoPrompt": "v2",
   "criadoEm": "2026-11-01T19:46:30.886Z"
+ },
+ {
+  "ref": "PDL-165-2024-cd",
+  "casa": "senado",
+  "textoHash": "c52a5c7ecbc38e6a3ed0a2c28e7751355bbd69becccfa3f25273fdc699c16469",
+  "textoUrl": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/03066935-9b89-49b5-b3e9-b2ed4f68fd15",
+  "titulo": "Renova por 10 anos a rádio comunitária de Otacílio Costa (SC)",
+  "descricao": "A proposta aprova a renovação da autorização para a rádio comunitária de Otacílio Costa, em Santa Catarina. A Associação Comunitária de Comunicação e Cultural da cidade segue autorizada a operar a emissora por 10 anos, contados a partir de 5 de dezembro de 2011. A autorização é dada sem exclusividade.",
+  "modelo": "claude-haiku-5-5",
+  "versaoPrompt": "v2",
+  "criadoEm": "2026-12-02T02:05:44.673Z"
  },
  {
   "ref": "PDL-167-2025-cd",
@@ -1353,6 +1628,17 @@
   "criadoEm": "2026-11-01T19:46:56.686Z"
  },
  {
+  "ref": "PDL-194-2024-cd",
+  "casa": "senado",
+  "textoHash": "ead469262c29686e913f9f3113de7ff4f8c54e929e8f53b6ffda29819f3a665f",
+  "textoUrl": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/52b28699-4443-41d0-b16d-883844c3f348",
+  "titulo": "Autoriza a UFAL a explorar rádio educativa FM em Santana do Ipanema",
+  "descricao": "A proposta faz o Congresso aprovar a permissão concedida pelo governo federal em 2018 à Universidade Federal de Alagoas (UFAL) para explorar uma rádio FM, sigla de frequência modulada, em Santana do Ipanema (AL). A permissão vale por 10 anos, sem exclusividade, e a rádio deve ter fins educativos.",
+  "modelo": "claude-haiku-5-5",
+  "versaoPrompt": "v2",
+  "criadoEm": "2026-12-02T02:05:51.674Z"
+ },
+ {
   "ref": "PDL-195-2022-cd",
   "casa": "senado",
   "textoHash": "13218f9a98a30706b91e8b79c0ac83f286f7d3ecb2b1eab24e3abb42a27ef6b4",
@@ -1397,6 +1683,17 @@
   "criadoEm": "2026-11-01T19:47:11.588Z"
  },
  {
+  "ref": "PDL-207-2022-cd",
+  "casa": "senado",
+  "textoHash": "edcb8f78491f7e96bcee2086b6d146a061302438d07b801d6743ff8e4b443caa",
+  "textoUrl": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/0c99d81a-d7bc-428b-a223-bc30cf395b23",
+  "titulo": "Renova autorização de rádio comunitária da Associação Beneficente de Ouricuri, PE",
+  "descricao": "A proposta renova por 10 anos a autorização da Associação Beneficente de Ouricuri para operar uma rádio comunitária, emissora de rádio local, na cidade. A renovação vale a partir de 24 de dezembro de 2012. A autorização não dá exclusividade à associação.",
+  "modelo": "claude-haiku-5-5",
+  "versaoPrompt": "v2",
+  "criadoEm": "2026-12-02T02:05:51.973Z"
+ },
+ {
   "ref": "PDL-215-2023-cd",
   "casa": "senado",
   "textoHash": "5a6fbca9c602bd7d1c42af9facbb1db16494b1738be7f95ed910adb45c892174",
@@ -1417,6 +1714,28 @@
   "modelo": "claude-haiku-5-5",
   "versaoPrompt": "v2",
   "criadoEm": "2026-11-01T19:47:19.856Z"
+ },
+ {
+  "ref": "PDL-218-2022-cd",
+  "casa": "senado",
+  "textoHash": "10c44d24a87562e6d2a06bc51383f3630742457499ac841367b3418f00db642f",
+  "textoUrl": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/3ca38022-24e6-4a26-97ec-389cdd2f4109",
+  "titulo": "Renova rádio comunitária de São José do Vale do Rio Preto (RJ)",
+  "descricao": "A proposta aprova a renovação, por 10 anos, da autorização para a Associação Comunitária e Escola de Rádio São José do Vale do Rio Preto operar uma rádio comunitária no município. O prazo de 10 anos conta a partir de 22 de novembro de 2012. A autorização não dá direito de exclusividade.",
+  "modelo": "claude-haiku-5-5",
+  "versaoPrompt": "v2",
+  "criadoEm": "2026-12-02T02:05:53.889Z"
+ },
+ {
+  "ref": "PDL-218-2024-cd",
+  "casa": "senado",
+  "textoHash": "6842e2959d9f01d3d1470b017464e48bfdc3bc2fe1dffe7acedcba987e2296aa",
+  "textoUrl": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/bd093f59-f25f-4f7c-a4bb-799eac0cb8f0",
+  "titulo": "Renova por 10 anos a permissão da Rádio Belo Horizonte para transmitir em FM",
+  "descricao": "A proposta aprova a renovação, por 10 anos, da permissão dada à Rádio Belo Horizonte Ltda. para transmitir rádio em FM na cidade de Belo Horizonte (MG). A renovação conta a partir de 5 de dezembro de 2014. A permissão não dá exclusividade à emissora na frequência.",
+  "modelo": "claude-haiku-5-5",
+  "versaoPrompt": "v2",
+  "criadoEm": "2026-12-02T02:05:54.399Z"
  },
  {
   "ref": "PDL-219-2023-cd",
@@ -1450,6 +1769,39 @@
   "modelo": "claude-haiku-5-5",
   "versaoPrompt": "v2",
   "criadoEm": "2026-11-01T19:47:22.898Z"
+ },
+ {
+  "ref": "PDL-231-2022-cd",
+  "casa": "senado",
+  "textoHash": "4a96d5762e74f4fdf8595762f437ceb2d79abfb4890c32e39a12c1a6e53b52c9",
+  "textoUrl": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/16f195a6-616f-4b4d-a6e2-2898e658d747",
+  "titulo": "Renova por 10 anos a rádio comunitária Paixão FM, de Pardinho (SP)",
+  "descricao": "O Congresso aprova a renovação, por 10 anos, da autorização para a Associação Movimento Rádio Comunitária Paixão FM continuar operando sua rádio comunitária em Pardinho, no interior de São Paulo. Rádio comunitária é uma emissora voltada à comunidade local. A autorização é dada sem direito de exclusividade na cidade.",
+  "modelo": "claude-haiku-5-5",
+  "versaoPrompt": "v2",
+  "criadoEm": "2026-12-02T02:06:00.477Z"
+ },
+ {
+  "ref": "PDL-234-2023-cd",
+  "casa": "senado",
+  "textoHash": "88bdad19c9c51dbbb2dd3d296a95fd18542490a42a36973d536c842c8af8796e",
+  "textoUrl": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/4fe0f409-cde9-4c10-bb7d-cc6c6260d1a3",
+  "titulo": "Renova por 10 anos a rádio comunitária de Coxim (MS)",
+  "descricao": "A proposta aprova a renovação, por 10 anos, da autorização para a Associação Comunitária e Cultural Pantaneira operar uma rádio comunitária em Coxim, no Mato Grosso do Sul. A renovação passa a contar a partir de 25 de outubro de 2011. A autorização não dá direito de exclusividade.",
+  "modelo": "claude-haiku-5-5",
+  "versaoPrompt": "v2",
+  "criadoEm": "2026-12-02T02:06:01.136Z"
+ },
+ {
+  "ref": "PDL-235-2025-cd",
+  "casa": "camara",
+  "textoHash": "2d759d4ba675d4183e19178ccaa2d452a8acf2208432ffdd5e04cf9b53e4317f",
+  "textoUrl": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2918125",
+  "titulo": "Acordo com a Guiana para cooperação entre Justiça de Brasil e Guiana em casos civis",
+  "descricao": "A proposta aprova o tratado entre Brasil e Guiana sobre cooperação jurídica em matéria civil, assinado em 2022. O acordo trata de pedidos entre os dois países para realizar atos judiciais, como citações e colheita de provas, em processos civis. Qualquer mudança futura que possa levar à denúncia ou revisão do tratado também dependerá de aprovação do Congresso Nacional.",
+  "modelo": "claude-haiku-5-5",
+  "versaoPrompt": "v2",
+  "criadoEm": "2026-12-02T02:05:57.203Z"
  },
  {
   "ref": "PDL-238-2022-cd",
@@ -1551,6 +1903,39 @@
   "criadoEm": "2026-11-01T19:47:51.210Z"
  },
  {
+  "ref": "PDL-269-2025-cd",
+  "casa": "senado",
+  "textoHash": "251c40c58ef5ee700773502445cdd2d9fe1fb5f4c994b14e153f19c78515a150",
+  "textoUrl": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/1f68a620-4b1a-4f25-8bf0-177a70dba75c",
+  "titulo": "Renova por 10 anos a permissão de rádio FM em Siderópolis (SC)",
+  "descricao": "A proposta aprova a renovação, por 10 anos, da permissão da empresa MS Um Comunicações para explorar uma rádio FM (frequência modulada) em Siderópolis, Santa Catarina. A renovação passa a contar a partir de 5 de novembro de 2019. A permissão é concedida sem direito de exclusividade.",
+  "modelo": "claude-haiku-5-5",
+  "versaoPrompt": "v2",
+  "criadoEm": "2026-12-02T02:06:04.667Z"
+ },
+ {
+  "ref": "PDL-270-2023-cd",
+  "casa": "senado",
+  "textoHash": "a0984951f29651a6f5926dd9c27f9aba1f8a72db8bc9707e471a546fa9424787",
+  "textoUrl": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/ec063d71-9b29-4b6b-b91b-dd4c25f72e83",
+  "titulo": "Congresso aprova renovação de rádio comunitária em Manacapuru (AM)",
+  "descricao": "O Congresso aprova a renovação da autorização da Associação Comunitária Rádio Club FM \"A Voz de Nazaré\" para operar uma rádio comunitária em Manacapuru (AM). A renovação é por 10 anos, sem direito de exclusividade. Ela conta a partir de 27 de setembro de 2011.",
+  "modelo": "claude-haiku-5-5",
+  "versaoPrompt": "v2",
+  "criadoEm": "2026-12-02T02:06:08.651Z"
+ },
+ {
+  "ref": "PDL-270-2025-cd",
+  "casa": "senado",
+  "textoHash": "66c97db13c37cfc935178a09bf698a7a92663fadde75fd7ff5c12834b4cba177",
+  "textoUrl": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/41fa556c-387d-4925-8c78-030fb0ed2189",
+  "titulo": "Congresso aprova renovação de rádio comunitária em Faxinal do Soturno",
+  "descricao": "A proposta aprova a renovação da autorização da Associação Cultural Quarta Colônia para operar uma rádio comunitária em Faxinal do Soturno, no Rio Grande do Sul. A renovação vale por 10 anos, a partir de 21 de dezembro de 2019, e não dá direito de exclusividade.",
+  "modelo": "claude-haiku-5-5",
+  "versaoPrompt": "v2",
+  "criadoEm": "2026-12-02T02:06:12.842Z"
+ },
+ {
   "ref": "PDL-272-2023-cd",
   "casa": "senado",
   "textoHash": "6e51a6f6e3d1532c0bdcd4308b213ec2fe68f7ca21293b18990bc307c2dd21c3",
@@ -1604,6 +1989,17 @@
   "modelo": "claude-haiku-5-5",
   "versaoPrompt": "v2",
   "criadoEm": "2026-11-01T19:47:59.971Z"
+ },
+ {
+  "ref": "PDL-276-2025-cd",
+  "casa": "senado",
+  "textoHash": "0e1f768818ffe3c2d03b879492015a0d95d73358295910f0dafc8430c007f9f1",
+  "textoUrl": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/7c2d145d-9f64-4275-90b0-3dec15f4cc05",
+  "titulo": "Renova autorização da rádio comunitária de Vera Cruz (SP) por 10 anos",
+  "descricao": "A proposta aprova a renovação, por 10 anos, da autorização da Associação Comunitária de Comunicação e Cultura de Vera Cruz para operar uma rádio comunitária na cidade paulista. A renovação segue a Portaria 11.583, de dezembro de 2023, do Ministério das Comunicações. Na prática, a associação continua autorizada a transmitir sua rádio comunitária por mais 10 anos.",
+  "modelo": "claude-haiku-5-5",
+  "versaoPrompt": "v2",
+  "criadoEm": "2026-12-02T02:06:16.309Z"
  },
  {
   "ref": "PDL-278-2022-cd",
@@ -1703,6 +2099,17 @@
   "modelo": "claude-haiku-5-5",
   "versaoPrompt": "v2",
   "criadoEm": "2026-11-01T19:48:26.234Z"
+ },
+ {
+  "ref": "PDL-297-2022-cd",
+  "casa": "senado",
+  "textoHash": "80be53efb1ac5a559a7719f8ce2824add0b2a9a175463cb9d984d0769c5dc692",
+  "textoUrl": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/38ad9718-8b6e-4ad2-8bc2-522a8240ded0",
+  "titulo": "Renova por 10 anos a rádio comunitária Voz Serrana, de Correia Pinto",
+  "descricao": "A proposta aprova a renovação, por 10 anos, da autorização para a Associação Comunitária Voz Serrana operar uma rádio comunitária em Correia Pinto, Santa Catarina. A contagem dos 10 anos começa em 26 de junho de 2011. A autorização não dá exclusividade à associação.",
+  "modelo": "claude-haiku-5-5",
+  "versaoPrompt": "v2",
+  "criadoEm": "2026-12-02T02:06:15.993Z"
  },
  {
   "ref": "PDL-298-2022-cd",
@@ -1835,6 +2242,17 @@
   "modelo": "claude-haiku-5-5",
   "versaoPrompt": "v2",
   "criadoEm": "2026-11-01T19:48:54.744Z"
+ },
+ {
+  "ref": "PDL-318-2019-cd",
+  "casa": "senado",
+  "textoHash": "7a0155130cdb8ba93d483deb5fbffe66442a08e74f945b5880b120fa0eadf9dc",
+  "textoUrl": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/526239d1-fd5e-4949-a06f-5d1588f3b3f5",
+  "titulo": "Renova por 10 anos a rádio comunitária de Maricá (RJ)",
+  "descricao": "A proposta aprova a renovação, por 10 anos, da autorização para a Associação Cultural de Radiodifusão Comunitária de Costa Verde explorar a rádio comunitária de Maricá, no Rio de Janeiro. A renovação vale a partir de 3 de junho de 2015. A autorização não dá direito de exclusividade.",
+  "modelo": "claude-haiku-5-5",
+  "versaoPrompt": "v2",
+  "criadoEm": "2026-12-02T02:06:18.849Z"
  },
  {
   "ref": "PDL-322-2019-cd",
@@ -2035,6 +2453,17 @@
   "criadoEm": "2026-11-01T19:49:28.268Z"
  },
  {
+  "ref": "PDL-366-2025-cd",
+  "casa": "camara",
+  "textoHash": "70341ddde55bae98832bf6baa998b07f4208754861e3fdb62b7c56cb1f449dc5",
+  "textoUrl": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2949443",
+  "titulo": "Aprova acordo entre Brasil e Guiana para ajuda mútua em processos criminais",
+  "descricao": "A proposta aprova o acordo entre Brasil e Guiana para ajuda mútua em processos criminais. O acordo foi assinado em Georgetown, na Guiana, em 6 de maio de 2022. O texto enviado ao Congresso não detalha as regras do acordo.",
+  "modelo": "claude-haiku-5-5",
+  "versaoPrompt": "v2",
+  "criadoEm": "2026-12-02T02:06:25.310Z"
+ },
+ {
   "ref": "PDL-367-2021-cd",
   "casa": "senado",
   "textoHash": "c43bbd2bb01dd5bcbec336afce74520a5cf866b20ca29ec6a1d015bb317190b6",
@@ -2044,6 +2473,17 @@
   "modelo": "claude-haiku-5-5",
   "versaoPrompt": "v2",
   "criadoEm": "2026-11-01T19:49:29.756Z"
+ },
+ {
+  "ref": "PDL-367-2023-cd",
+  "casa": "senado",
+  "textoHash": "52c69707995aa4f91bf689f8c810940608f40429fca9ef7427a546c635aeb069",
+  "textoUrl": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/9e94df85-e8b9-490d-b06a-8b1581bc14c3",
+  "titulo": "Aprova autorização para rádio comunitária de Luzilândia, no Piauí, por 10 anos",
+  "descricao": "A proposta aprova a autorização dada em 2020 pelo Ministério das Comunicações à Associação Comunitária de Radiodifusão e Cultura de Luzilândia. Com ela, a associação pode operar uma rádio comunitária na cidade por 10 anos, com exclusividade no município. Esse tipo de rádio é voltado à comunidade local.",
+  "modelo": "claude-haiku-5-5",
+  "versaoPrompt": "v2",
+  "criadoEm": "2026-12-02T02:06:25.858Z"
  },
  {
   "ref": "PDL-371-2023-cd",
@@ -2101,6 +2541,17 @@
   "criadoEm": "2026-11-01T19:49:45.346Z"
  },
  {
+  "ref": "PDL-379-2022-cd",
+  "casa": "senado",
+  "textoHash": "985b22d9c1b12c58be45d61b11e90906f202320bb2e7e56f14a57653ea803b83",
+  "textoUrl": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/21313789-f6e6-4ee7-8b83-2807b6afd545",
+  "titulo": "Aprova renovação de rádio comunitária em Igarapé (MG) por 10 anos",
+  "descricao": "A proposta aprova a renovação da autorização da Associação Comunitária de Comunicação e Cultura de Igarapé (ACCCI) para executar o serviço de rádio comunitária no município de Igarapé, em Minas Gerais. A renovação vale por 10 anos, contados a partir de 16 de agosto de 2014. A autorização é concedida sem direito de exclusividade.",
+  "modelo": "claude-haiku-5-5",
+  "versaoPrompt": "v2",
+  "criadoEm": "2026-12-02T02:06:26.460Z"
+ },
+ {
   "ref": "PDL-379-2025-cd",
   "casa": "senado",
   "textoHash": "d137a68edef225a63b85ff0f1a3615672f20e81c8ec419ae47c36f13d124cabd",
@@ -2154,6 +2605,17 @@
   "modelo": "claude-haiku-5-5",
   "versaoPrompt": "v2",
   "criadoEm": "2026-11-01T19:49:56.727Z"
+ },
+ {
+  "ref": "PDL-389-2025-cd",
+  "casa": "senado",
+  "textoHash": "b1d6bc9583dbab8a7fbd8591346ad69939b247721a6f225892b11f44b58ebf20",
+  "textoUrl": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/3c1a67b2-a665-4236-91e7-93cf78678a0c",
+  "titulo": "Renova por dez anos a rádio FM Moriá em Quinta do Sol",
+  "descricao": "O Congresso aprova a renovação, por dez anos, da permissão dada à Moriá FM Ltda. para explorar uma rádio FM em Quinta do Sol (PR). A contagem começa em 30 de setembro de 2021, e a permissão não dá direito de exclusividade à empresa. Permissão é a autorização do governo para uma empresa operar a rádio.",
+  "modelo": "claude-haiku-5-5",
+  "versaoPrompt": "v2",
+  "criadoEm": "2026-12-02T02:06:34.441Z"
  },
  {
   "ref": "PDL-391-2022-cd",
@@ -2211,6 +2673,17 @@
   "criadoEm": "2026-11-01T19:50:07.599Z"
  },
  {
+  "ref": "PDL-406-2025-cd",
+  "casa": "senado",
+  "textoHash": "189af793ceecffd84ea8fd6f3eb16fbf38d8013039f39bc5440b67e22458a9a3",
+  "textoUrl": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/fe170245-d9be-429b-827f-da97a08867fd",
+  "titulo": "Renova por 10 anos a permissão da rádio Moriá FM em Ângulo",
+  "descricao": "A proposta aprova a renovação, por 10 anos, da permissão da empresa Moriá FM Ltda. para operar uma rádio FM em Ângulo, no Paraná. O prazo de 10 anos começa em 22 de março de 2022. A permissão não é exclusiva, ou seja, outras emissoras também podem explorar esse serviço na cidade.",
+  "modelo": "claude-haiku-5-5",
+  "versaoPrompt": "v2",
+  "criadoEm": "2026-12-02T02:06:31.789Z"
+ },
+ {
   "ref": "PDL-408-2024-cd",
   "casa": "senado",
   "textoHash": "9744721b304e4acff9c799551e3c376880398703e1fc5ae4a00f107ad6210f67",
@@ -2242,6 +2715,17 @@
   "modelo": "claude-haiku-5-5",
   "versaoPrompt": "v2",
   "criadoEm": "2026-11-01T19:50:11.434Z"
+ },
+ {
+  "ref": "PDL-411-2025-cd",
+  "casa": "senado",
+  "textoHash": "b2568b52c34f26ad1c4f274655e09c492906d08e869ad6e9f3700be69eb987e1",
+  "textoUrl": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/35360212-4469-4ac5-b65c-16b5a8544587",
+  "titulo": "Renova por 10 anos permissão de rádio FM em Sertaneja (PR)",
+  "descricao": "A proposta aprova a renovação, por 10 anos, da permissão dada à empresa Leste Sul Telecomunicações para operar uma rádio FM em Sertaneja, no Paraná. A renovação foi feita pelo Ministério das Comunicações, por portaria, e a permissão é concedida sem direito de exclusividade.",
+  "modelo": "claude-haiku-5-5",
+  "versaoPrompt": "v2",
+  "criadoEm": "2026-12-02T02:06:34.638Z"
  },
  {
   "ref": "PDL-412-2021-cd",
@@ -2286,6 +2770,39 @@
   "modelo": "claude-haiku-5-5",
   "versaoPrompt": "v2",
   "criadoEm": "2026-11-01T19:50:23.965Z"
+ },
+ {
+  "ref": "PDL-413-2025-cd",
+  "casa": "senado",
+  "textoHash": "0c099622488b4747421143ffc16db71bf7c6ccfcc0d55d2543e4192f774c2692",
+  "textoUrl": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/c3ea708a-c095-4827-b5b8-52065a457c75",
+  "titulo": "Renova por 10 anos a permissão da Rádio Igapó FM em Londrina",
+  "descricao": "A proposta aprova a renovação, por 10 anos, da autorização para a Rádio Igapó FM Ltda. explorar uma rádio FM em Londrina (PR). A emissora era antes chamada Rádio Cruzeiro FM. A renovação conta a partir de 29 de abril de 2020, e a autorização não dá exclusividade sobre a frequência.",
+  "modelo": "claude-haiku-5-5",
+  "versaoPrompt": "v2",
+  "criadoEm": "2026-12-02T02:06:41.657Z"
+ },
+ {
+  "ref": "PDL-414-2025-cd",
+  "casa": "senado",
+  "textoHash": "6404d9dcf75a63cec2db3156efa03fa35737d38517eb825f643da708f62c672a",
+  "textoUrl": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/a21d9826-395c-468b-9abf-2f0923321df2",
+  "titulo": "Renova por 10 anos permissão de rádio FM em Terra Boa (PR)",
+  "descricao": "O Congresso aprova a renovação, por 10 anos, da permissão dada à empresa Moriá FM para operar uma rádio FM em Terra Boa, no Paraná. O prazo de 10 anos começa em 6 de dezembro de 2021. A permissão não dá exclusividade à empresa na cidade.",
+  "modelo": "claude-haiku-5-5",
+  "versaoPrompt": "v2",
+  "criadoEm": "2026-12-02T02:06:43.391Z"
+ },
+ {
+  "ref": "PDL-415-2021-cd",
+  "casa": "senado",
+  "textoHash": "fd1b6d8be4a85077c017b4c29a26e776ff2dc5db3902261f9ba0f7c058b3ab0a",
+  "textoUrl": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/08e6c17e-032d-445c-9dec-c5d0ab1262ca",
+  "titulo": "Renova por 10 anos a autorização de rádio comunitária em Feira Nova, PE",
+  "descricao": "A proposta aprova a renovação da autorização para a Associação Comunitária de Comunicação e Cultura de Feira Nova continuar operando uma rádio comunitária na cidade, em Pernambuco. A renovação vale por 10 anos, contados a partir de 21 de maio de 2013. A autorização é dada sem direito de exclusividade.",
+  "modelo": "claude-haiku-5-5",
+  "versaoPrompt": "v2",
+  "criadoEm": "2026-12-02T02:06:43.058Z"
  },
  {
   "ref": "PDL-416-2022-cd",
@@ -2398,6 +2915,17 @@
   "criadoEm": "2026-11-01T19:51:05.087Z"
  },
  {
+  "ref": "PDL-424-2024-cd",
+  "casa": "senado",
+  "textoHash": "43ddbfd9217da5698d081b8b843aecb47895c1da620006d907c42d6d11928f8d",
+  "textoUrl": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/d3419e9b-c560-49bd-8810-c90d8984bfde",
+  "titulo": "Renova por 10 anos a rádio comunitária de Campo Belo (MG)",
+  "descricao": "A proposta aprova a renovação da autorização da Associação de Radiodifusão Comunitária de Campo Belo, em Minas Gerais. A associação continua autorizada a executar o serviço de rádio comunitária na cidade por mais 10 anos, contados a partir de 30 de agosto de 2017. A autorização não dá exclusividade à associação no município.",
+  "modelo": "claude-haiku-5-5",
+  "versaoPrompt": "v2",
+  "criadoEm": "2026-12-02T02:06:48.266Z"
+ },
+ {
   "ref": "PDL-425-2021-cd",
   "casa": "senado",
   "textoHash": "dba53c356ce2ff1aafe5009d2c29c151e7c996d87422b609813aca643ad6e851",
@@ -2418,6 +2946,17 @@
   "modelo": "claude-haiku-5-5",
   "versaoPrompt": "v2",
   "criadoEm": "2026-11-01T19:50:50.984Z"
+ },
+ {
+  "ref": "PDL-426-2024-cd",
+  "casa": "senado",
+  "textoHash": "79a91b99e083764562a54cdc8ae2df4da86013ff4212cd690cea93b4ce6022cd",
+  "textoUrl": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/beed4010-1f73-453e-8c36-115d60015925",
+  "titulo": "Renova por 10 anos a rádio de São João Nepomuceno, Minas Gerais",
+  "descricao": "A proposta renova por 10 anos a concessão da Rádio Difusora de São João Nepomuceno Ltda. para explorar serviço de rádio na cidade. A concessão foi dada para rádio AM (onda média) e pode ser adaptada para FM (frequência modulada). A renovação é feita sem direito de exclusividade.",
+  "modelo": "claude-haiku-5-5",
+  "versaoPrompt": "v2",
+  "criadoEm": "2026-12-02T02:06:54.627Z"
  },
  {
   "ref": "PDL-427-2021-cd",
@@ -2453,6 +2992,17 @@
   "criadoEm": "2026-11-01T19:51:01.201Z"
  },
  {
+  "ref": "PDL-431-2021-cd",
+  "casa": "senado",
+  "textoHash": "bf9b201afb5c0092ad7c52ed6277466866300dcf5de8b886ce3788cdcf201d80",
+  "textoUrl": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/c2063431-7a39-4e25-a3f4-31843be89825",
+  "titulo": "Renova por 10 anos a permissão de uma rádio comunitária em Jaboticabal (SP)",
+  "descricao": "A proposta aprova a renovação da permissão da Associação Cultural A Gazeta de Radiodifusão Comunitária para operar uma rádio comunitária em Jaboticabal (SP). A renovação vale por 10 anos, a partir de 9 de outubro de 2013. A permissão é dada sem exclusividade.",
+  "modelo": "claude-haiku-5-5",
+  "versaoPrompt": "v2",
+  "criadoEm": "2026-12-02T02:06:52.531Z"
+ },
+ {
   "ref": "PDL-431-2024-cd",
   "casa": "senado",
   "textoHash": "1b6919c51bdc74f2bf5c9d9f3424f02667122f7c68cfb9e036248f340f8ec500",
@@ -2475,6 +3025,17 @@
   "criadoEm": "2026-11-01T19:51:12.623Z"
  },
  {
+  "ref": "PDL-434-2025-cd",
+  "casa": "senado",
+  "textoHash": "6d84b4b5e68fa6de897fd0ad503a2039edffc5e727b78846d838bb56ebb2e924",
+  "textoUrl": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/16cad1bd-a2a1-44ba-ad23-4e26e7ef9f2c",
+  "titulo": "Renova por 10 anos a permissão de rádio FM em Divino (MG)",
+  "descricao": "A proposta aprova a renovação, por 10 anos, da permissão para a Rádio Frequência Divinense Ltda. operar uma rádio FM (frequência modulada) em Divino, Minas Gerais. A permissão não tem exclusividade, ou seja, a empresa não tem direito exclusivo sobre esse serviço na cidade.",
+  "modelo": "claude-haiku-5-5",
+  "versaoPrompt": "v2",
+  "criadoEm": "2026-12-02T02:06:58.986Z"
+ },
+ {
   "ref": "PDL-435-2025-cd",
   "casa": "senado",
   "textoHash": "d5565c73825be3bdb1b19621c6505d70a5cb57893ec08cf39d442714aa7adb8a",
@@ -2484,6 +3045,17 @@
   "modelo": "claude-haiku-5-5",
   "versaoPrompt": "v2",
   "criadoEm": "2026-11-01T19:51:13.224Z"
+ },
+ {
+  "ref": "PDL-436-2025-cd",
+  "casa": "senado",
+  "textoHash": "66e300c2a01998b4ef96fcf52eb199825c176bec6d690f3fda3194c9f79e0b39",
+  "textoUrl": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/243c3447-562d-49c0-a050-766d158072dd",
+  "titulo": "Renova por 10 anos a permissão de uma rádio FM em Fama (MG)",
+  "descricao": "O Congresso aprova a renovação, por 10 anos, da permissão para a empresa Rádio e Televisão Libertas explorar uma rádio FM em Fama, Minas Gerais. A permissão não dá exclusividade, ou seja, a cidade não fica reservada só para essa emissora. FM é a sigla para frequência modulada, o tipo de sinal usado pela rádio.",
+  "modelo": "claude-haiku-5-5",
+  "versaoPrompt": "v2",
+  "criadoEm": "2026-12-02T02:07:02.629Z"
  },
  {
   "ref": "PDL-438-2021-cd",
@@ -2629,6 +3201,17 @@
   "criadoEm": "2026-11-01T19:51:48.066Z"
  },
  {
+  "ref": "PDL-454-2025-cd",
+  "casa": "senado",
+  "textoHash": "a5e99c3f0a8fcac0334bf7dd15ebb43d65e1f793c7e21e656cbc8ce5d984583f",
+  "textoUrl": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/e8c8e69d-5b55-4d53-9c25-4b8a43ae05ca",
+  "titulo": "Renova por 10 anos a permissão da Rádio Coração de Jesus em Quilombo (SC)",
+  "descricao": "A proposta aprova a renovação, por 10 anos, da permissão da Rádio Coração de Jesus Ltda. para continuar operando uma rádio FM no município de Quilombo, em Santa Catarina. A renovação vale a partir de 24 de julho de 2018, e a permissão não tem exclusividade. A medida trata de uma concessão específica e não cria novas regras gerais para rádios.",
+  "modelo": "claude-haiku-5-5",
+  "versaoPrompt": "v2",
+  "criadoEm": "2026-12-02T02:06:57.438Z"
+ },
+ {
   "ref": "PDL-455-2023-cd",
   "casa": "senado",
   "textoHash": "e8569d20f200a28c18a05de55ba073a757764dfcd7b19cd19cc0d7879c158454",
@@ -2638,6 +3221,17 @@
   "modelo": "claude-haiku-5-5",
   "versaoPrompt": "v2",
   "criadoEm": "2026-11-01T19:51:48.895Z"
+ },
+ {
+  "ref": "PDL-455-2025-cd",
+  "casa": "senado",
+  "textoHash": "537842d849ae4336272629ae7faf811cbae5504ba41006cf19f36eadcd242d9b",
+  "textoUrl": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/89ed9392-b5c1-45a9-bfe5-a4e11b5780d6",
+  "titulo": "Congresso aprova renovação de rádio em Cambé, no Paraná",
+  "descricao": "O Congresso aprova a renovação por 10 anos da autorização para uma rádio em Cambé, no Paraná. A autorização é da Rádio e Televisão Canal 29 do Paraná Ltda., feita para AM (onda média) e depois adaptada para FM (frequência modulada). A autorização não garante exclusividade.",
+  "modelo": "claude-haiku-5-5",
+  "versaoPrompt": "v2",
+  "criadoEm": "2026-12-02T02:07:08.732Z"
  },
  {
   "ref": "PDL-457-2024-cd",
@@ -2827,6 +3421,17 @@
   "criadoEm": "2026-11-01T19:52:32.682Z"
  },
  {
+  "ref": "PDL-474-2025-cd",
+  "casa": "senado",
+  "textoHash": "ef8e029d6aee9140c4fd68604905f1070a0c1593bc8a49d5bbd1a9c0b56d9456",
+  "textoUrl": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/f0003c99-01dc-49f6-9fac-80a4a0bd4cb9",
+  "titulo": "Renova por 10 anos a concessão de rádio em Buritama (SP)",
+  "descricao": "A proposta aprova a renovação, por 10 anos a partir de 9 de março de 2014, da concessão da Rádio Difusora Torre Forte Ltda. A concessão é a autorização do governo para operar uma emissora de rádio. A rádio foi autorizada em AM (onda média), depois adaptada para FM (frequência modulada), na cidade de Buritama (SP), sem direito de exclusividade.",
+  "modelo": "claude-haiku-5-5",
+  "versaoPrompt": "v2",
+  "criadoEm": "2026-12-02T02:07:11.225Z"
+ },
+ {
   "ref": "PDL-477-2021-cd",
   "casa": "senado",
   "textoHash": "a50af3cd31fca9f26eb64d42d1bee1ab9cc01b45c0adbbd935bd5c029bd52ecb",
@@ -2858,6 +3463,17 @@
   "modelo": "claude-haiku-5-5",
   "versaoPrompt": "v2",
   "criadoEm": "2026-11-01T19:52:41.367Z"
+ },
+ {
+  "ref": "PDL-484-2025-cd",
+  "casa": "senado",
+  "textoHash": "4c71168fd6f38cd048fc97609dc4ca9710110b5e607ce646ed1b093a1c5089c7",
+  "textoUrl": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/564636b1-9d14-4cc3-bde6-5173e7261cfe",
+  "titulo": "Congresso aprova renovação de permissão de rádio FM em Sorocaba (SP)",
+  "descricao": "O Congresso aprova a renovação da permissão da Rádio Emissora Vanguarda Ltda. para explorar uma rádio FM (frequência modulada) em Sorocaba, no Estado de São Paulo. A renovação vale por 10 anos, a partir de 27 de novembro de 2015. A permissão não dá exclusividade à emissora.",
+  "modelo": "claude-haiku-5-5",
+  "versaoPrompt": "v2",
+  "criadoEm": "2026-12-02T02:07:10.396Z"
  },
  {
   "ref": "PDL-486-2025-cd",
@@ -2924,6 +3540,17 @@
   "modelo": "claude-haiku-5-5",
   "versaoPrompt": "v2",
   "criadoEm": "2026-11-01T19:52:57.395Z"
+ },
+ {
+  "ref": "PDL-510-2021-cd",
+  "casa": "senado",
+  "textoHash": "4bf7b108bfea1a944120c6373cf06ef99beaae0eda1440adb2a5047ab5b909f5",
+  "textoUrl": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/18adcf02-07c9-44cb-964f-4c13c2f57948",
+  "titulo": "Renova por 10 anos a rádio comunitária de Contagem (MG)",
+  "descricao": "A proposta aprova a renovação, por 10 anos, da autorização da Associação Rádio Comunitária Vitória de Radiodifusão (ACVR) para operar uma rádio comunitária em Contagem, Minas Gerais. A renovação conta a partir de 24 de dezembro de 2012. A autorização não dá exclusividade para a emissora.",
+  "modelo": "claude-haiku-5-5",
+  "versaoPrompt": "v2",
+  "criadoEm": "2026-12-02T02:07:11.353Z"
  },
  {
   "ref": "PDL-513-2023-cd",
@@ -3124,6 +3751,17 @@
   "criadoEm": "2026-11-01T19:53:41.683Z"
  },
  {
+  "ref": "PDL-550-2024-cd",
+  "casa": "senado",
+  "textoHash": "5bc06923f5e1a4070ecd06b6ba0b99a82a4ba4381dc1eadd5ab14f5423bf10e8",
+  "textoUrl": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/8c4b69ec-748e-45ae-9806-a17704aa0b7c",
+  "titulo": "Autoriza associação a operar rádio comunitária em Blumenau (SC)",
+  "descricao": "O Congresso aprova a autorização dada pelo Ministério das Comunicações à Associação Cultural e Comunitária Amigos de Blumenau. Com ela, a associação pode operar uma rádio comunitária na cidade de Blumenau, em Santa Catarina. A autorização vale por 10 anos e é dada com exclusividade.",
+  "modelo": "claude-haiku-5-5",
+  "versaoPrompt": "v2",
+  "criadoEm": "2026-12-02T02:07:20.022Z"
+ },
+ {
   "ref": "PDL-551-2023-cd",
   "casa": "senado",
   "textoHash": "62aa9fc9adc7757951acd5db5713f113e6b6333b27379568b0519e6d66902eab",
@@ -3311,6 +3949,17 @@
   "criadoEm": "2026-11-01T19:54:21.168Z"
  },
  {
+  "ref": "PDL-571-2021-cd",
+  "casa": "senado",
+  "textoHash": "df0879155c1e6c19b80a7ba092a33d6ce4a5e34c3f4cca8d48aeb5442a78e12e",
+  "textoUrl": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/2a8d4f50-75b2-4f1e-847d-16abba639f5b",
+  "titulo": "Aprova renovação da rádio comunitária Panorama FM em Custódia (PE)",
+  "descricao": "A proposta aprova a renovação da autorização da Associação Movimento Comunitário com Rádio Local – Panorama FM para operar uma rádio comunitária em Custódia, Pernambuco. A renovação vale por 10 anos, a partir de 4 de novembro de 2012. Ela não dá à rádio exclusividade na cidade.",
+  "modelo": "claude-haiku-5-5",
+  "versaoPrompt": "v2",
+  "criadoEm": "2026-12-02T02:07:20.778Z"
+ },
+ {
   "ref": "PDL-571-2026-cd",
   "casa": "senado",
   "textoHash": "b562243f841d9454302446b9314bc7d734ff4c9322a310da2157215e2d193c70",
@@ -3331,6 +3980,17 @@
   "modelo": "claude-haiku-5-5",
   "versaoPrompt": "v2",
   "criadoEm": "2026-11-01T19:54:26.862Z"
+ },
+ {
+  "ref": "PDL-574-2021-cd",
+  "casa": "senado",
+  "textoHash": "96e0ac6dad4e3a57fca9c9fbfe4807417f8d835b3a154deb962b8a0c46c73697",
+  "textoUrl": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/55f1bb05-251f-43ec-affd-40cadda68634",
+  "titulo": "Renova por 10 anos a rádio comunitária Renascer, em Jacaraú (PB)",
+  "descricao": "A proposta aprova a renovação, por 10 anos, da autorização da Associação Comunitária Renascer para operar uma rádio comunitária em Jacaraú, na Paraíba. A contagem dos 10 anos começa em 21 de agosto de 2013. A autorização não dá direito de exclusividade.",
+  "modelo": "claude-haiku-5-5",
+  "versaoPrompt": "v2",
+  "criadoEm": "2026-12-02T02:07:18.746Z"
  },
  {
   "ref": "PDL-575-2021-cd",
@@ -3386,6 +4046,28 @@
   "modelo": "claude-haiku-5-5",
   "versaoPrompt": "v2",
   "criadoEm": "2026-11-01T19:54:47.146Z"
+ },
+ {
+  "ref": "PDL-587-2024-cd",
+  "casa": "senado",
+  "textoHash": "acee9acf9708049b542a5e3c74545c2d1eecb6a1a282e2a5d5de2652f24c6919",
+  "textoUrl": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/f3058726-4b27-4fb6-a352-1402fe19b441",
+  "titulo": "Aprova autorização para rádio comunitária em Sertânia (PE) por 10 anos",
+  "descricao": "A proposta aprova a autorização que o Ministério das Comunicações deu à Associação Estadual de Educação para explorar uma rádio comunitária em Sertânia, Pernambuco. A autorização vale por 10 anos. Ela não dá exclusividade à associação.",
+  "modelo": "claude-haiku-5-5",
+  "versaoPrompt": "v2",
+  "criadoEm": "2026-12-02T02:07:25.214Z"
+ },
+ {
+  "ref": "PDL-589-2021-cd",
+  "casa": "senado",
+  "textoHash": "aaa4e03a6987f9d885bd0e22e8370d2df364d4a7208d3784aee6a26ef311e5e0",
+  "textoUrl": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/5459471a-40c5-4623-8206-f27005d9c5e3",
+  "titulo": "Renova por 10 anos a rádio comunitária de Cesário Lange (SP)",
+  "descricao": "A proposta aprova a renovação, por 10 anos, da autorização para a Associação Cultural e Comunitária de Cesário Lange continuar operando uma rádio comunitária na cidade paulista. O prazo de 10 anos começa em 5 de março de 2017. A autorização não dá exclusividade à associação.",
+  "modelo": "claude-haiku-5-5",
+  "versaoPrompt": "v2",
+  "criadoEm": "2026-12-02T02:07:28.490Z"
  },
  {
   "ref": "PDL-589-2024-cd",
@@ -3498,6 +4180,17 @@
   "criadoEm": "2026-11-01T19:55:10.532Z"
  },
  {
+  "ref": "PDL-606-2024-cd",
+  "casa": "senado",
+  "textoHash": "139509c92ca27b9faadc69924f80f260fc5a880f01d4f1038eff2e18f24494e4",
+  "textoUrl": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/ee206de9-1b35-4b6a-9f74-65475cc2f21a",
+  "titulo": "Renova por 10 anos a permissão da Rádio Universal de Içara (SC)",
+  "descricao": "A proposta aprova a renovação, por 10 anos, da permissão da Rádio Universal Ltda. para continuar operando uma rádio FM em Içara, Santa Catarina. A renovação conta a partir de 28 de julho de 2020. A permissão não dá exclusividade, ou seja, outras rádios também podem operar na mesma área.",
+  "modelo": "claude-haiku-5-5",
+  "versaoPrompt": "v2",
+  "criadoEm": "2026-12-02T02:07:23.914Z"
+ },
+ {
   "ref": "PDL-608-2024-cd",
   "casa": "senado",
   "textoHash": "406c56fd3d8deb71308c3b4e24ed36b361b21049be63b1cc805895ef0c32173f",
@@ -3597,6 +4290,17 @@
   "criadoEm": "2026-11-01T19:55:36.777Z"
  },
  {
+  "ref": "PDL-624-2024-cd",
+  "casa": "senado",
+  "textoHash": "0435af62bf918bdfc9da64f7ce71862fb70ac62235f9655a8ee5d59115e0213c",
+  "textoUrl": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/b7a35def-8701-468b-846d-77f3b08e080c",
+  "titulo": "Renova permissão de rádio FM em Faxinal (PR) por dez anos",
+  "descricao": "A proposta aprova a renovação da permissão para a empresa Rocco Junior & Rocco Ltda. explorar uma rádio FM (frequência modulada) no município de Faxinal, no Paraná. A renovação vale por 10 anos, contados a partir de 28 de junho de 2020. A permissão não tem exclusividade.",
+  "modelo": "claude-haiku-5-5",
+  "versaoPrompt": "v2",
+  "criadoEm": "2026-12-02T02:07:29.552Z"
+ },
+ {
   "ref": "PDL-625-2024-cd",
   "casa": "senado",
   "textoHash": "41f9bcf6a4ef35cff57ed19f96095b33796af0a632cbed9e6d32794489874695",
@@ -3606,6 +4310,17 @@
   "modelo": "claude-haiku-5-5",
   "versaoPrompt": "v2",
   "criadoEm": "2026-11-01T19:55:49.519Z"
+ },
+ {
+  "ref": "PDL-626-2024-cd",
+  "casa": "senado",
+  "textoHash": "3ca9f2e4aebd12c00198403ea18e7236da1ed87709d36fdcb1f581f66829bc47",
+  "textoUrl": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/edd9c782-b595-4322-a18c-65b805f9999a",
+  "titulo": "Renova por 10 anos a rádio comunitária de Palminópolis, em Goiás",
+  "descricao": "A proposta aprova a renovação da autorização para a Associação Comunitária de Comunicação e Cultura de Palminópolis continuar operando uma rádio comunitária, emissora local, em Palminópolis, Goiás. A renovação vale por 10 anos, a partir de 14 de dezembro de 2021. A autorização não dá à associação direito de exclusividade sobre o serviço.",
+  "modelo": "claude-haiku-5-5",
+  "versaoPrompt": "v2",
+  "criadoEm": "2026-12-02T02:07:33.927Z"
  },
  {
   "ref": "PDL-628-2021-cd",
@@ -3661,6 +4376,17 @@
   "modelo": "claude-haiku-5-5",
   "versaoPrompt": "v2",
   "criadoEm": "2026-11-01T19:55:58.126Z"
+ },
+ {
+  "ref": "PDL-634-2024-cd",
+  "casa": "senado",
+  "textoHash": "ba071500e32c2f9c88b3dc01aa2bad8481594422dd52ccde073429ddefef7203",
+  "textoUrl": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/4d850da6-dcb8-4a4e-9e7b-5c1713222a3a",
+  "titulo": "Renova por 10 anos a permissão de uma rádio educativa FM em Palmas (TO)",
+  "descricao": "A proposta aprova a renovação, por 10 anos, da permissão da Fundação João Paulo II para explorar uma rádio FM educativa em Palmas, Tocantins. A renovação conta a partir de 10 de julho de 2022, segundo a Portaria 12.773/2024 do Ministério das Comunicações. A permissão é sem exclusividade e não dá direito de exploração comercial.",
+  "modelo": "claude-haiku-5-5",
+  "versaoPrompt": "v2",
+  "criadoEm": "2026-12-02T02:07:31.291Z"
  },
  {
   "ref": "PDL-637-2024-cd",
@@ -3727,6 +4453,17 @@
   "modelo": "claude-haiku-5-5",
   "versaoPrompt": "v2",
   "criadoEm": "2026-11-01T19:56:09.988Z"
+ },
+ {
+  "ref": "PDL-655-2021-cd",
+  "casa": "senado",
+  "textoHash": "0626cb1cbdbdada7630c305bfd2e01fe924a3af0682a0d44381558534866078f",
+  "textoUrl": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/ccc4b572-a577-4380-b58b-da531fac72e8",
+  "titulo": "Renova por 10 anos a rádio comunitária de Ouro Preto (MG)",
+  "descricao": "A proposta aprova a renovação, por mais 10 anos, da autorização da Associação Comunitária e Ecológica de Ouro Preto para operar uma rádio comunitária na cidade, em Minas Gerais. A autorização é concedida sem exclusividade, ou seja, outras emissoras também podem operar no município. A renovação conta a partir de 17 de novembro de 2013.",
+  "modelo": "claude-haiku-5-5",
+  "versaoPrompt": "v2",
+  "criadoEm": "2026-12-02T02:07:32.417Z"
  },
  {
   "ref": "PDL-656-2024-cd",
@@ -3916,6 +4653,17 @@
   "criadoEm": "2026-11-17T13:59:57.770Z"
  },
  {
+  "ref": "PDL-714-2021-cd",
+  "casa": "senado",
+  "textoHash": "9affb77e272ab6c668b604bee3e1a8433653bdd18e12b5b4b7b525290cdbe184",
+  "textoUrl": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/92b98bf5-9f77-43ab-9329-f5b7eab51fde",
+  "titulo": "Renova por 10 anos a rádio comunitária da Associação Metrópole, em Andradina (SP)",
+  "descricao": "A proposta aprova a renovação, por 10 anos, da autorização para a Associação Metrópole operar uma rádio comunitária em Andradina, interior de São Paulo. A autorização não dá exclusividade, ou seja, outras emissoras podem funcionar na mesma cidade. A renovação vale a partir de 22 de novembro de 2012, conforme a Portaria nº 1.842, de 2016, do Ministério das Comunicações.",
+  "modelo": "claude-haiku-5-5",
+  "versaoPrompt": "v2",
+  "criadoEm": "2026-12-02T02:07:34.121Z"
+ },
+ {
   "ref": "PDL-720-2024-cd",
   "casa": "senado",
   "textoHash": "da7fcb00713cc430e1ec821b3b35b26069ed082b97b0f01bceae36f4eff0ce51",
@@ -4015,6 +4763,28 @@
   "criadoEm": "2026-11-01T19:57:27.550Z"
  },
  {
+  "ref": "PDL-754-2021-cd",
+  "casa": "senado",
+  "textoHash": "3acd2262cadc2abea9888261f816a42712aa52ac685184f3a5ecc3617450ce4c",
+  "textoUrl": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/0f04a135-ed0f-417f-b2d2-f36ab6050711",
+  "titulo": "Renova por 10 anos a autorização da rádio comunitária de Salinas (MG)",
+  "descricao": "O Congresso aprova a renovação, por 10 anos, da autorização para a rádio comunitária de Salinas, em Minas Gerais. A contagem dos 10 anos começa em 20 de junho de 2011. A autorização é dada sem direito a exclusividade, e quem a recebe é a Associação Comunitária de Radiodifusão de Salinas.",
+  "modelo": "claude-haiku-5-5",
+  "versaoPrompt": "v2",
+  "criadoEm": "2026-12-02T02:07:40.935Z"
+ },
+ {
+  "ref": "PDL-756-2025-cd",
+  "casa": "camara",
+  "textoHash": "b566adc5fcf4660762c9c49c8cb8b1310c4eb1c291cb5a1bdc36ba5e0b5b36d3",
+  "textoUrl": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3008880",
+  "titulo": "Aprova acordo com o Japão para ajuda mútua em processos criminais",
+  "descricao": "A proposta aprova o tratado de ajuda mútua com o Japão em processos criminais, assinado em Tóquio em 25 de janeiro de 2024. Qualquer ato futuro que possa acabar com o tratado ou mudá-lo também precisará de aprovação do Congresso. O texto enviado não traz os artigos do acordo, então não detalha quais pedidos poderão ser feitos.",
+  "modelo": "claude-haiku-5-5",
+  "versaoPrompt": "v2",
+  "criadoEm": "2026-12-02T02:07:43.672Z"
+ },
+ {
   "ref": "PDL-760-2021-cd",
   "casa": "senado",
   "textoHash": "6181d419b386bd83d3563272b853cb35b6da03bbcfaf523e52267da9835418c3",
@@ -4081,6 +4851,17 @@
   "criadoEm": "2026-11-01T19:57:38.713Z"
  },
  {
+  "ref": "PDL-793-2021-cd",
+  "casa": "senado",
+  "textoHash": "d2e12d7c2534b8fc2d4fadc6f3e085382e3d911645a4323ba4a3aa26ea97b10a",
+  "textoUrl": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/64a580b5-2283-45e7-9ec6-5f2f2c9cad10",
+  "titulo": "Renova por 10 anos a rádio comunitária da Vila Nova em Macatuba",
+  "descricao": "O Congresso aprova a renovação, por 10 anos, da autorização para a Sociedade Amiga dos Moradores da Vila Nova operar uma rádio comunitária em Macatuba, interior de São Paulo. A renovação passa a contar a partir de 27 de julho de 2015. A autorização não dá exclusividade à associação.",
+  "modelo": "claude-haiku-5-5",
+  "versaoPrompt": "v2",
+  "criadoEm": "2026-12-02T02:07:43.719Z"
+ },
+ {
   "ref": "PDL-796-2025-cd",
   "casa": "senado",
   "textoHash": "8c4dbd5c2000df035dcde4821854f7fb89de452eb7be2d4795611b988ffd1cbf",
@@ -4123,6 +4904,17 @@
   "modelo": "claude-haiku-5-5",
   "versaoPrompt": "v2",
   "criadoEm": "2026-11-01T19:57:45.344Z"
+ },
+ {
+  "ref": "PDL-811-2021-cd",
+  "casa": "senado",
+  "textoHash": "9f90388d8fad91908e9ac98c7bf8c9a4face2f4a2073a9cfc7e79b5f5a6b5ba0",
+  "textoUrl": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/dfb3a19d-3650-4e61-88a0-630dc65f5c4e",
+  "titulo": "Renova por 10 anos a rádio comunitária do bairro da Capela, em Vinhedo (SP)",
+  "descricao": "A proposta aprova a renovação, por 10 anos, da autorização para a Associação Comunitária de Desenvolvimento Cultural e Artístico do Bairro da Capela explorar uma rádio comunitária em Vinhedo, interior de São Paulo. A autorização é concedida sem exclusividade, ou seja, outras emissoras podem atuar na mesma área. A renovação começa a contar em 24 de julho de 2016.",
+  "modelo": "claude-haiku-5-5",
+  "versaoPrompt": "v2",
+  "criadoEm": "2026-12-02T02:07:43.847Z"
  },
  {
   "ref": "PDL-818-2021-cd",
@@ -4191,6 +4983,17 @@
   "criadoEm": "2026-11-01T19:58:03.269Z"
  },
  {
+  "ref": "PDL-850-2021-cd",
+  "casa": "senado",
+  "textoHash": "6a65c0c18c69e3b3f7271710dbc7761c20e932ef8e6191cc196188c047bd05b5",
+  "textoUrl": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/db89d1e7-ed8f-4cc0-93e2-7f13aa22288d",
+  "titulo": "Aprova renovação por 10 anos da rádio comunitária de Bom Repouso (MG)",
+  "descricao": "A proposta aprova a renovação da autorização da Associação Movimento Comunitário Nossa Bom Repouso para operar uma rádio comunitária na cidade de Bom Repouso, em Minas Gerais. A renovação é de 10 anos, contados a partir de 30 de janeiro de 2016. A autorização não dá direito de exclusividade sobre o serviço.",
+  "modelo": "claude-haiku-5-5",
+  "versaoPrompt": "v2",
+  "criadoEm": "2026-12-02T02:07:51.062Z"
+ },
+ {
   "ref": "PDL-853-2021-cd",
   "casa": "senado",
   "textoHash": "68e7fec657534b59265cd11c6c74290ab70e91a796ad79e915b70817aa2361f0",
@@ -4211,6 +5014,39 @@
   "modelo": "claude-haiku-5-5",
   "versaoPrompt": "v2",
   "criadoEm": "2026-11-01T19:58:11.794Z"
+ },
+ {
+  "ref": "PDL-864-2021-cd",
+  "casa": "senado",
+  "textoHash": "5d181fd57b367f17ebd832778d781a0da0477619f6df38c9c61a8d9c4e371be9",
+  "textoUrl": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/dda13570-7b97-488b-ae12-ffea2c1ce303",
+  "titulo": "Renova por dez anos a rádio comunitária de Macajuba, na Bahia",
+  "descricao": "A proposta aprova a renovação, por 10 anos, da autorização para a Associação Beneficente e Cultural Padre Bernardo operar uma rádio comunitária em Macajuba, na Bahia. A contagem começa em 2 de junho de 2015. A autorização é concedida sem exclusividade, ou seja, outras emissoras podem atuar na mesma cidade.",
+  "modelo": "claude-haiku-5-5",
+  "versaoPrompt": "v2",
+  "criadoEm": "2026-12-02T02:07:46.548Z"
+ },
+ {
+  "ref": "PDL-868-2025-cd",
+  "casa": "senado",
+  "textoHash": "7cde4e2c9ca0ab0b10b188070caebade3979c94467216aa06cb7952c9fde13df",
+  "textoUrl": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/4a8e1e38-6ee8-4e82-8c47-38792d875bd9",
+  "titulo": "Congresso aprova permissão para rádio FM em Condeúba, na Bahia",
+  "descricao": "A proposta aprova a permissão para a empresa Total Comunicação, Publicidade e Produções Artísticas Ltda. explorar uma rádio FM (frequência modulada) em Condeúba, na Bahia. A permissão foi dada pelo Ministério das Comunicações em 2013 e vale por 10 anos. Ela não dá exclusividade à empresa.",
+  "modelo": "claude-haiku-5-5",
+  "versaoPrompt": "v2",
+  "criadoEm": "2026-12-02T02:07:50.682Z"
+ },
+ {
+  "ref": "PDL-876-2021-cd",
+  "casa": "senado",
+  "textoHash": "25500a346b0f57b4969e1c1d1fd4e4de938218560307d95a8de26bec44795883",
+  "textoUrl": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/94afd07b-8f05-46ad-b0d2-ee8e2bed1e04",
+  "titulo": "Renova por 10 anos a rádio comunitária FM Rio Neves, em São Raimundo das Mangabeiras (MA)",
+  "descricao": "A proposta aprova a renovação, por 10 anos, da autorização da Associação da Rádio Comunitária FM Rio Neves. A rádio poderá continuar transmitindo no Município de São Raimundo das Mangabeiras, no Maranhão. A autorização não tem exclusividade, ou seja, outras emissoras também podem operar na mesma área.",
+  "modelo": "claude-haiku-5-5",
+  "versaoPrompt": "v2",
+  "criadoEm": "2026-12-02T02:07:49.376Z"
  },
  {
   "ref": "PDL-877-2021-cd",
@@ -4290,6 +5126,17 @@
   "criadoEm": "2026-11-01T19:58:29.563Z"
  },
  {
+  "ref": "PDL-892-2021-cd",
+  "casa": "senado",
+  "textoHash": "252d928cce5911b92c54b730d694ee8db09000a1596b51fb322e03e95dc4f4e2",
+  "textoUrl": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/f812a081-d33c-41d3-a56e-a01b6cbc096c",
+  "titulo": "Renova por 10 anos a rádio comunitária Solidariedade em São Luís (MA)",
+  "descricao": "A proposta aprova a renovação, por 10 anos, da autorização para a Associação Comunitária Solidariedade operar uma rádio comunitária em São Luís (MA). O prazo de 10 anos é contado a partir de 12 de setembro de 2013. A autorização é dada pelo Ministério das Comunicações e não garante exclusividade à associação.",
+  "modelo": "claude-haiku-5-5",
+  "versaoPrompt": "v2",
+  "criadoEm": "2026-12-02T02:07:56.365Z"
+ },
+ {
   "ref": "PDL-894-2021-cd",
   "casa": "senado",
   "textoHash": "71cec61de2eacd46dce71c1b9786f7c3a70c0207880e4881b17c5c873e162f1e",
@@ -4301,6 +5148,17 @@
   "criadoEm": "2026-11-01T19:58:30.350Z"
  },
  {
+  "ref": "PDL-897-2021-cd",
+  "casa": "senado",
+  "textoHash": "efac447f7fa95a94654c7859cc4c0a69e75437708204b4cb7325a6f92fbf6976",
+  "textoUrl": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/f1ecbab9-6dca-4014-97d8-c3f408d3b9fb",
+  "titulo": "Renova por 10 anos a rádio comunitária de Buriti Bravo (MA)",
+  "descricao": "A proposta aprova a renovação, por 10 anos, da autorização da Associação de Radiodifusão Comunitária de Buriti Bravo para operar uma rádio comunitária na cidade, no Maranhão. A renovação vale a partir de 30 de maio de 2013. A autorização não dá exclusividade, ou seja, outras emissoras podem operar na mesma área.",
+  "modelo": "claude-haiku-5-5",
+  "versaoPrompt": "v2",
+  "criadoEm": "2026-12-02T02:07:53.506Z"
+ },
+ {
   "ref": "PDL-90-2026-cd",
   "casa": "senado",
   "textoHash": "ceafc8c4c6ab0945f541457fa9f22c245f669e55883503194317afae4deb6a46",
@@ -4310,6 +5168,17 @@
   "modelo": "claude-haiku-5-5",
   "versaoPrompt": "v2",
   "criadoEm": "2026-11-17T14:00:09.067Z"
+ },
+ {
+  "ref": "PDL-907-2021-cd",
+  "casa": "senado",
+  "textoHash": "ae5e1f0d2c4cd9a8b8d9f8a5f4960bb8ff039bf92eb882d3fcb3642d33e5d072",
+  "textoUrl": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/7341ddf7-1d8b-4bca-babc-b974ca45937a",
+  "titulo": "Renova por 10 anos a rádio comunitária de Anagé, na Bahia",
+  "descricao": "A proposta aprova a renovação da autorização da Rádio Comunitária de Amparo Social para continuar funcionando no Município de Anagé, na Bahia. A renovação vale por 10 anos, contados a partir de 23 de dezembro de 2015. A autorização é para transmitir sem exclusividade, ou seja, outras rádios também podem operar na região.",
+  "modelo": "claude-haiku-5-5",
+  "versaoPrompt": "v2",
+  "criadoEm": "2026-12-02T02:07:53.533Z"
  },
  {
   "ref": "PDL-909-2021-cd",
@@ -4343,6 +5212,17 @@
   "modelo": "claude-haiku-5-5",
   "versaoPrompt": "v2",
   "criadoEm": "2026-11-01T19:58:42.645Z"
+ },
+ {
+  "ref": "PDL-94-2024-cd",
+  "casa": "senado",
+  "textoHash": "dc5eb18c4ea968169c2a297c1877ec6032de4f03ef52dfc878533a6f33ac6dd8",
+  "textoUrl": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/44e4496f-1bb7-41cd-a388-0f9be342397c",
+  "titulo": "Autoriza fundação a operar rádio educativa FM em Brejo Santo (CE)",
+  "descricao": "A proposta autoriza a Fundação Educativa e Cultural Caririense a explorar uma rádio FM em Brejo Santo, no Ceará, por 10 anos. A permissão é só para fins educativos e não dá exclusividade à fundação. Ela vale para a emissora que já tem a permissão concedida pelo Ministério das Comunicações em 2022.",
+  "modelo": "claude-haiku-5-5",
+  "versaoPrompt": "v2",
+  "criadoEm": "2026-12-02T02:08:00.839Z"
  },
  {
   "ref": "PDL-953-2025-cd",
@@ -4389,6 +5269,17 @@
   "criadoEm": "2026-11-01T19:58:49.117Z"
  },
  {
+  "ref": "PDL-980-2025-cd",
+  "casa": "senado",
+  "textoHash": "9a324a0234828ed1b9681829c8f8219d2ab3a19897bf241291651367b96c9f36",
+  "textoUrl": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/d4bc3d4f-a729-4852-a858-29d7f410393c",
+  "titulo": "Renova por 10 anos a rádio FM educativa de Tocantinópolis (TO)",
+  "descricao": "A proposta aprova a renovação, por 10 anos, da permissão para a Fundação Cultural São Judas Tadeu explorar uma rádio FM (frequência modulada) em Tocantinópolis (TO). A permissão vale a partir de 8 de agosto de 2017 e é para fins exclusivamente educativos. A fundação não tem exclusividade sobre a frequência.",
+  "modelo": "claude-haiku-5-5",
+  "versaoPrompt": "v2",
+  "criadoEm": "2026-12-02T02:08:01.696Z"
+ },
+ {
   "ref": "PDL-995-2026-sf",
   "casa": "senado",
   "textoHash": "cf7057323b5c9b7eadcb92e3f97189c69129634937bb4d4a7a519cfab2b71090",
@@ -4409,6 +5300,17 @@
   "modelo": "claude-haiku-5-5",
   "versaoPrompt": "v2",
   "criadoEm": "2026-11-01T19:58:53.725Z"
+ },
+ {
+  "ref": "PDL-997-2021-cd",
+  "casa": "senado",
+  "textoHash": "ffe4113e7ecd2b7bf3975ddeb34d71358448b59c77c88b51b87f6682f8a3aa5e",
+  "textoUrl": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/0dd8e512-7ab0-4f6d-aace-2d3dc98041e3",
+  "titulo": "Renova por 10 anos a rádio comunitária de Bocaiúva (MG)",
+  "descricao": "A proposta aprova a renovação, por 10 anos, da autorização para a Associação Bocaiuvense pela Cidadania (ABC) continuar operando a rádio comunitária de Bocaiúva (MG). A autorização original foi dada em 24 de outubro de 2013 e não dá direito de exclusividade.",
+  "modelo": "claude-haiku-5-5",
+  "versaoPrompt": "v2",
+  "criadoEm": "2026-12-02T02:08:04.536Z"
  },
  {
   "ref": "PDL-997-2025-cd",
@@ -4653,6 +5555,17 @@
   "criadoEm": "2026-11-01T19:59:57.850Z"
  },
  {
+  "ref": "PL-1257-2021",
+  "casa": "senado",
+  "textoHash": "1f89a43d818132b6d523b6603801784900938759ed412d2eb2949c40578da5f5",
+  "textoUrl": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/e975ec7f-3f7a-4c6f-ba16-8280095cadb2",
+  "titulo": "Garante à pessoa idosa acesso a tecnologias para cuidar da saúde mental",
+  "descricao": "A proposta altera o Estatuto da Pessoa Idosa, a lei que protege os direitos dos idosos. Ela inclui, na saúde mental e cognitiva, o acesso e o ensino no uso de tecnologias de informação e comunicação. Essas ações também buscam prevenir e cuidar de transtornos mentais e cognitivos. A regra passa a valer 180 dias após a publicação oficial.",
+  "modelo": "claude-haiku-5-5",
+  "versaoPrompt": "v2",
+  "criadoEm": "2026-12-02T02:08:14.505Z"
+ },
+ {
   "ref": "PL-1261-2022",
   "casa": "senado",
   "textoHash": "5d3984bc57cd1d7bd9e018bad255b712579c99e5ad02de8f8eb95cb387cadf5f",
@@ -4805,6 +5718,17 @@
   "modelo": "claude-haiku-5-5",
   "versaoPrompt": "v2",
   "criadoEm": "2026-11-01T20:00:48.262Z"
+ },
+ {
+  "ref": "PL-1498-2023",
+  "casa": "senado",
+  "textoHash": "12389e44032d9d87b4c6400338d99d44b65de2c8811f20929c594697718c3ef7",
+  "textoUrl": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/4a889944-e25e-46ac-bd81-396cc59ee1fb",
+  "titulo": "Permite que órgãos públicos contratem associações de pessoas com deficiência sem licitação",
+  "descricao": "A proposta permite que órgãos e entidades públicos contratem, sem licitação, associações de pessoas com deficiência. As associações precisam ser sem fins lucrativos, ter idoneidade comprovada (boa reputação) e cobrar preço compatível com o de mercado. Os serviços não precisam ser feitos só por pessoas com deficiência.",
+  "modelo": "claude-haiku-5-5",
+  "versaoPrompt": "v2",
+  "criadoEm": "2026-12-02T02:08:10.795Z"
  },
  {
   "ref": "PL-151-2026",
@@ -5047,6 +5971,17 @@
   "modelo": "claude-haiku-5-5",
   "versaoPrompt": "v2",
   "criadoEm": "2026-11-01T18:57:56.628Z"
+ },
+ {
+  "ref": "PL-1969-2022",
+  "casa": "camara",
+  "textoHash": "b861109902413415845a9573e3a9d72b12c09bb82488e6d89621170aad25dbfe",
+  "textoUrl": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2197137",
+  "titulo": "Reconhece responsabilidade do Estado em desaparecimentos de Acari e cria pensão",
+  "descricao": "A proposta reconhece a responsabilidade do Estado pelo desaparecimento forçado de 11 vítimas da Chacina de Acari, no Rio de Janeiro, em 1990. Parentes de primeiro grau, como pais e filhos, passam a receber pensão mensal vitalícia de um salário mínimo. Mães de Acari são incluídas no Livro dos Heróis e Heroínas da Pátria, em Brasília.",
+  "modelo": "claude-haiku-5-5",
+  "versaoPrompt": "v2",
+  "criadoEm": "2026-12-02T02:08:18.348Z"
  },
  {
   "ref": "PL-1986-2024",
@@ -5401,6 +6336,17 @@
   "criadoEm": "2026-11-01T20:03:08.612Z"
  },
  {
+  "ref": "PL-2559-2022",
+  "casa": "camara",
+  "textoHash": "2d532c2745a41ca0ffa09acddba16a1cf453dc712e8b3989b6ddb397f8cce70e",
+  "textoUrl": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2208478",
+  "titulo": "Proíbe acordos que evitam processo criminal em casos de racismo",
+  "descricao": "A proposta impede acordos que evitam o processo criminal em casos de racismo. Ficam de fora o acordo de não persecução penal, a transação penal e a suspensão condicional do processo. Racismo, aqui, são os crimes da Lei 7.716/1989 e a injúria racial do Código Penal.",
+  "modelo": "claude-haiku-5-5",
+  "versaoPrompt": "v2",
+  "criadoEm": "2026-12-02T02:08:18.791Z"
+ },
+ {
   "ref": "PL-2561-2024",
   "casa": "camara",
   "textoHash": "89390185987da53f9a357c8a4c8c6d8c2b72d746ec9fe14b802b744e787c29ee",
@@ -5643,6 +6589,17 @@
   "criadoEm": "2026-11-17T14:00:42.638Z"
  },
  {
+  "ref": "PL-2819-2020",
+  "casa": "camara",
+  "textoHash": "49818ee2ad2b0fb6a40da607145ec56fa56268924f1005da8ec88f8c2f6193cd",
+  "textoUrl": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1896502",
+  "titulo": "Cria regras para cuidar da saúde da população negra em epidemias",
+  "descricao": "A União, os estados e os municípios devem adotar medidas para garantir o atendimento de saúde da população negra em epidemias, pandemias e calamidades públicas. Os protocolos do SUS, o sistema público de saúde, passam a incluir doenças mais comuns nessa população, como anemia falciforme e hipertensão. Notificações de doenças passam a registrar raça e cor.",
+  "modelo": "claude-haiku-5-5",
+  "versaoPrompt": "v2",
+  "criadoEm": "2026-12-02T02:08:28.229Z"
+ },
+ {
   "ref": "PL-2829-2024",
   "casa": "camara",
   "textoHash": "36909b3c570644980b8dbd8fd3dbdae9efcbd8fa1f8e4d99bdfe59c92f65fd7a",
@@ -5731,6 +6688,17 @@
   "criadoEm": "2026-11-17T14:01:07.488Z"
  },
  {
+  "ref": "PL-294-2015",
+  "casa": "camara",
+  "textoHash": "b3cb58edefb5d32ced9a54a4fdae81ff2315318d26fb3938974ad2553ca9951e",
+  "textoUrl": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1299646",
+  "titulo": "Inclui ministros de religiões de matriz africana como segurados da Previdência",
+  "descricao": "A proposta inclui os ministros de religiões de matriz africana entre os segurados individuais da Previdência Social. Hoje, essa categoria já vale para ministros de outras religiões. O texto apenas deixa explícito que ela também abrange os de matriz africana.",
+  "modelo": "claude-haiku-5-5",
+  "versaoPrompt": "v2",
+  "criadoEm": "2026-12-02T02:08:28.567Z"
+ },
+ {
   "ref": "PL-2942-2024",
   "casa": "senado",
   "textoHash": "6d0ecae85ca8647996eb086ed361aee14fd534da73864d3fd9606f02acc5dee9",
@@ -5817,6 +6785,17 @@
   "modelo": "claude-haiku-5-5",
   "versaoPrompt": "v2",
   "criadoEm": "2026-11-01T20:04:28.987Z"
+ },
+ {
+  "ref": "PL-3020-2024",
+  "casa": "senado",
+  "textoHash": "b5d065265fcf894799e7611058aa64003e97509a2a6838a4d9b5d282ba7b5f1a",
+  "textoUrl": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/9066c4d6-42f9-4077-b462-9522456ef235",
+  "titulo": "Exige plano diretor atualizado para cidades receberem verbas federais de desenvolvimento urbano",
+  "descricao": "A proposta exige plano diretor atualizado para a União liberar verbas de desenvolvimento urbano nas cidades obrigadas a ter esse plano. Verbas para elaborar ou revisar o plano ficam de fora dessa exigência. Também cria ajuda técnica e financeira da União, conforme o orçamento disponível, a municípios que comprovem não ter meios para fazer e manter o plano.",
+  "modelo": "claude-haiku-5-5",
+  "versaoPrompt": "v2",
+  "criadoEm": "2026-12-02T02:08:34.873Z"
  },
  {
   "ref": "PL-3039-2021",
@@ -6028,6 +7007,17 @@
   "criadoEm": "2026-11-01T20:05:44.950Z"
  },
  {
+  "ref": "PL-333-2015",
+  "casa": "camara",
+  "textoHash": "d9d195561400ee022c46563917874ac091d5b28d0bcb064df093416ef04f195a",
+  "textoUrl": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1300042",
+  "titulo": "Inclui ministros de religiões de matriz africana como contribuintes individuais da Previdência",
+  "descricao": "A proposta inclui expressamente os ministros de religiões de matriz africana entre os contribuintes individuais da Previdência Social. Contribuinte individual é quem trabalha por conta própria e contribui sozinho para a Previdência. Na prática, esses ministros passam a ter a mesma regra que já vale para os demais ministros religiosos.",
+  "modelo": "claude-haiku-5-5",
+  "versaoPrompt": "v2",
+  "criadoEm": "2026-12-02T02:08:37.709Z"
+ },
+ {
   "ref": "PL-3347-2025",
   "casa": "senado",
   "textoHash": "7d0349b289a515e02b3174a6018955c2c290c528b99a511ee5b6cc8f73d14db5",
@@ -6138,6 +7128,39 @@
   "criadoEm": "2026-11-01T20:06:13.750Z"
  },
  {
+  "ref": "PL-347-2003",
+  "casa": "senado",
+  "textoHash": "c6927493ab4b09efbf3f0bed34663175424635b3477c7e83aaf75ab028240c13",
+  "textoUrl": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/4cf2adbc-338d-453f-88de-1fd8f1c1c5a5",
+  "titulo": "Torna crime vender ou transportar animais silvestres sem autorização e aumenta penas",
+  "descricao": "A proposta cria o crime de tráfico de animais silvestres: vender, transportar ou guardar animais nativos ou exóticos sem autorização dá pena de prisão de 2 a 5 anos e multa. A pena sobe para 3 a 8 anos em casos como espécie ameaçada, lucro ou morte do animal. Também aumenta penas para maus-tratos a animais.",
+  "modelo": "claude-haiku-5-5",
+  "versaoPrompt": "v2",
+  "criadoEm": "2026-12-02T02:08:43.825Z"
+ },
+ {
+  "ref": "PL-3481-2026",
+  "casa": "senado",
+  "textoHash": "c43eba93a15a447376fd17d884247023ad7858d49707015596a77e84962878a5",
+  "textoUrl": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/8e9fe2f1-bba7-44e2-92c1-fde65b1e3469",
+  "titulo": "Permite ajustar o calendário escolar de 2027 à Copa do Mundo Feminina",
+  "descricao": "A proposta permite ajustar o calendário escolar de 2027 à Copa do Mundo Feminina. Férias e o fim do primeiro semestre poderão cobrir, na medida do possível, o período do torneio, nas escolas públicas e particulares. Os sistemas de ensino decidem como fazer isso, seguindo as regras gerais da educação básica.",
+  "modelo": "claude-haiku-5-5",
+  "versaoPrompt": "v2",
+  "criadoEm": "2026-12-02T02:08:42.591Z"
+ },
+ {
+  "ref": "PL-3483-2015",
+  "casa": "senado",
+  "textoHash": "f179b69f060539ff15c93f16e2ace85d979f97bb895a2a30fae3882cfe35093c",
+  "textoUrl": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/f877de0c-ba69-463d-8144-0257efd23b89",
+  "titulo": "Cria regras de segurança para implantes cirúrgicos e obriga a notificar falhas",
+  "descricao": "A proposta proíbe materiais muito tóxicos, alergênicos ou sem biocompatibilidade comprovada na fabricação de implantes cirúrgicos. Produção, venda e importação desses implantes passam a depender de autorização prévia do órgão sanitário federal. Profissionais e serviços de saúde, públicos ou privados, devem notificar obrigatoriamente às autoridades sanitárias todas as falhas detectadas nos implantes. Descumprir a lei é infração sanitária.",
+  "modelo": "claude-haiku-5-5",
+  "versaoPrompt": "v2",
+  "criadoEm": "2026-12-02T02:08:48.767Z"
+ },
+ {
   "ref": "PL-3507-2026",
   "casa": "camara",
   "textoHash": "24623d71959efab0a8e01b06d20f8e8a9b734b5e296a0d37f96b5801dfbd5cec",
@@ -6147,6 +7170,17 @@
   "modelo": "claude-haiku-5-5",
   "versaoPrompt": "v2",
   "criadoEm": "2026-11-06T15:23:19.654Z"
+ },
+ {
+  "ref": "PL-351-2019",
+  "casa": "senado",
+  "textoHash": "438df653c2f8f1dfa567c2effbf2a4d13edd72fabbcfe8036c17cf5ed47691e2",
+  "textoUrl": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/a82860e8-ad04-4b7c-ac69-28b928a96cbf",
+  "titulo": "Cria equipe nacional de saúde para emergências e desastres",
+  "descricao": "A proposta cria a Força Nacional do SUS (sistema público de saúde), equipe para atuar em epidemias, desastres, acidentes e outras emergências de saúde pública. Participam servidores e empregados públicos de União, estados e municípios, além de voluntários, convocados pelo Ministério da Saúde. Quem é convocado recebe diárias e passagens pagas pelo Ministério.",
+  "modelo": "claude-haiku-5-5",
+  "versaoPrompt": "v2",
+  "criadoEm": "2026-12-02T02:08:53.360Z"
  },
  {
   "ref": "PL-3535-2025",
@@ -6224,6 +7258,17 @@
   "modelo": "claude-haiku-5-5",
   "versaoPrompt": "v2",
   "criadoEm": "2026-11-01T20:06:32.181Z"
+ },
+ {
+  "ref": "PL-3633-2025",
+  "casa": "senado",
+  "textoHash": "442a7daabea25fbc025cc65b2f191dd27671d428b8712b99394df7472893c190",
+  "textoUrl": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/eb8d3868-6ecd-4ef5-9ff2-d8fcf4527042",
+  "titulo": "Cria o Dia Nacional da Parentalidade, comemorado todo dia 1º de junho",
+  "descricao": "A proposta cria o Dia Nacional da Parentalidade, a ser comemorado todo ano no dia 1º de junho. O texto não define atividades nem efeitos práticos além da data comemorativa.",
+  "modelo": "claude-haiku-5-5",
+  "versaoPrompt": "v2",
+  "criadoEm": "2026-12-02T02:08:46.422Z"
  },
  {
   "ref": "PL-3687-2023",
@@ -6435,6 +7480,17 @@
   "criadoEm": "2026-11-01T20:07:42.996Z"
  },
  {
+  "ref": "PL-3944-2023",
+  "casa": "camara",
+  "textoHash": "62672597f91422462d3aa11b871b5b6beddf0d8f3b91f4a9536cfebe22a0ef40",
+  "textoUrl": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2313609",
+  "titulo": "Proposta reconhece impacto maior da crise climática na saúde da população negra",
+  "descricao": "A proposta altera a Lei 12.288 para reconhecer que a crise climática afeta mais a saúde da população negra, sobretudo mulheres e meninas. O poder público deve garantir atendimento básico de saúde em tempo adequado durante eventos climáticos extremos. Também prevê pesquisas com dados por raça e gênero e ações contra a mortalidade materna de mulheres negras.",
+  "modelo": "claude-haiku-5-5",
+  "versaoPrompt": "v2",
+  "criadoEm": "2026-12-02T02:08:59.013Z"
+ },
+ {
   "ref": "PL-3950-2021",
   "casa": "camara",
   "textoHash": "5c0e22362fab6217a0b113913f0e856dace5d5ed45918695ee5dc3a4eeba1915",
@@ -6455,6 +7511,17 @@
   "modelo": "claude-haiku-5-5",
   "versaoPrompt": "v2",
   "criadoEm": "2026-11-01T20:07:52.918Z"
+ },
+ {
+  "ref": "PL-396-2007",
+  "casa": "camara",
+  "textoHash": "cbd62aa28661496dd162e2b8e193091906b8047860334d575e60664b51e2fede",
+  "textoUrl": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=441913",
+  "titulo": "Proposta obriga governo que sai a passar informações e instalações ao eleito",
+  "descricao": "A proposta cria regras para a passagem de governo entre a eleição e a posse. Quem sai deve dar acesso a instalações e informações ao novo governo. Os dois lados formam, em 72 horas, uma equipe de transição com número igual de membros. Descumprir isso é crime, com pena de 3 meses a 1 ano de detenção e multa.",
+  "modelo": "claude-haiku-5-5",
+  "versaoPrompt": "v2",
+  "criadoEm": "2026-12-02T02:08:58.481Z"
  },
  {
   "ref": "PL-3965-2024",
@@ -6490,6 +7557,17 @@
   "criadoEm": "2026-11-01T20:07:54.705Z"
  },
  {
+  "ref": "PL-4035-2023",
+  "casa": "senado",
+  "textoHash": "f9e2b78f2da2da25650664dc9217d20adecea549f4bdc40dc9097b089b69274e",
+  "textoUrl": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/0c81c37f-512c-4979-9d4a-4c747ef89ed6",
+  "titulo": "Cria o mês de agosto para combate à desigualdade e à pobreza",
+  "descricao": "A proposta cria o mês de agosto como o Mês Nacional de Combate à Desigualdade Social e de Enfrentamento à Pobreza. Nesse período, o Congresso Nacional analisa as políticas públicas do governo federal. A análise serve para fiscalizar políticas sociais de alcance nacional, incluindo sua implementação, consolidação e expansão.",
+  "modelo": "claude-haiku-5-5",
+  "versaoPrompt": "v2",
+  "criadoEm": "2026-12-02T02:08:59.616Z"
+ },
+ {
   "ref": "PL-4080-2020",
   "casa": "senado",
   "textoHash": "c0b4a052411b9dc5669a88a9b0c9b3fbb8961f43a52999307ec0c284906e6764",
@@ -6521,6 +7599,17 @@
   "modelo": "claude-haiku-5-5",
   "versaoPrompt": "v2",
   "criadoEm": "2026-11-01T20:08:05.703Z"
+ },
+ {
+  "ref": "PL-4186-2021",
+  "casa": "senado",
+  "textoHash": "bce672857e6f8f5fc8acb1e17f4efd56b334acefb9b5cee2280350c4f9e967bf",
+  "textoUrl": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/78aa8d98-cc8a-4941-92ab-666999e4e1e5",
+  "titulo": "Aumenta para 20 anos o prazo para vítimas de abuso sexual infantil pedirem indenização",
+  "descricao": "A proposta cria prazo de 20 anos para vítimas de crimes sexuais contra crianças e adolescentes pedirem indenização na Justiça civil. A contagem começa quando a vítima completar 18 anos. Vale para crimes previstos no Código Penal ou em leis especiais.",
+  "modelo": "claude-haiku-5-5",
+  "versaoPrompt": "v2",
+  "criadoEm": "2026-12-02T02:09:01.185Z"
  },
  {
   "ref": "PL-4199-2024",
@@ -6655,6 +7744,17 @@
   "criadoEm": "2026-11-01T20:08:47.725Z"
  },
  {
+  "ref": "PL-4366-2024",
+  "casa": "senado",
+  "textoHash": "07621ad7170fffea5e24ab16e667ba583d8128261d5a957827759fdd1d95d0c3",
+  "textoUrl": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/5776b8cb-a611-45a6-ab14-e22b94914c27",
+  "titulo": "Cria cordão com tulipas vermelhas para identificar pessoas com Parkinson",
+  "descricao": "A proposta cria um cordão com desenhos de tulipas vermelhas para identificar, no país, pessoas com doença de Parkinson. O uso é opcional, e quem não usa não perde direitos previstos em lei. O cordão não substitui documento que comprove a doença, se atendente ou autoridade pedir.",
+  "modelo": "claude-haiku-5-5",
+  "versaoPrompt": "v2",
+  "criadoEm": "2026-12-02T02:09:07.482Z"
+ },
+ {
   "ref": "PL-4368-2020",
   "casa": "senado",
   "textoHash": "dcf329e52e93a01a7bfe1c92d51e5601b655d5c8c908bfbfd01bc8cc0d6dbbf6",
@@ -6686,6 +7786,17 @@
   "modelo": "claude-haiku-5-5",
   "versaoPrompt": "v2",
   "criadoEm": "2026-11-17T14:01:29.964Z"
+ },
+ {
+  "ref": "PL-4426-2025",
+  "casa": "senado",
+  "textoHash": "261400ea5cff7b6db31f3cc0735c7bff630c17337eedb938bb0d6ae101bda575",
+  "textoUrl": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/17619f07-afe8-4582-93ef-8762c132fec3",
+  "titulo": "Proposta inclui vacina contra cobreiro grátis na rede pública para idosos",
+  "descricao": "A proposta inclui a vacina contra o herpes-zóster, o cobreiro, no calendário nacional de vacinação do SUS, o sistema público de saúde. Ela vale para pessoas com mais de 60 anos, que poderão tomar a vacina de graça em toda a rede pública. Só poderá ser usada vacina registrada na Anvisa, agência que fiscaliza remédios e vacinas.",
+  "modelo": "claude-haiku-5-5",
+  "versaoPrompt": "v2",
+  "criadoEm": "2026-12-02T02:09:08.371Z"
  },
  {
   "ref": "PL-4437-2021",
@@ -6765,6 +7876,17 @@
   "criadoEm": "2026-11-01T20:09:17.889Z"
  },
  {
+  "ref": "PL-4621-2024",
+  "casa": "senado",
+  "textoHash": "9dcf91ebc02a68282302c38face2d823a03165596fb1c716692f8a589bc887a7",
+  "textoUrl": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/d3979258-d0b8-45e8-84d9-508957269b00",
+  "titulo": "Cria política para incentivar a fabricação de motores no Brasil",
+  "descricao": "A proposta cria a Política Nacional de Incentivo à Fabricação de Motores (PNIFM), para fabricar mais motores no Brasil e importar menos. O governo deverá oferecer crédito facilitado no BNDES (banco público de desenvolvimento) e parcerias com universidades. Também prevê selo nacional de qualidade e revisão anual de benefícios de importação de motores.",
+  "modelo": "claude-haiku-5-5",
+  "versaoPrompt": "v2",
+  "criadoEm": "2026-12-02T02:09:12.670Z"
+ },
+ {
   "ref": "PL-4636-2020",
   "casa": "senado",
   "textoHash": "9359f99bc222c8aa4d56e5de83f3cdeff1df087900df94e2ed2f978e59bd3283",
@@ -6787,6 +7909,17 @@
   "criadoEm": "2026-11-17T14:01:49.176Z"
  },
  {
+  "ref": "PL-4668-2020",
+  "casa": "senado",
+  "textoHash": "b53a00cd15692d4b8e227cfd8ad4d78fafc7ae8c3fe11b4acf0374b57b6af654",
+  "textoUrl": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/ea4f1cf3-b7da-4fda-aef8-3963bcd42f2c",
+  "titulo": "Aumenta penas por morte ou lesão no trânsito causadas por motorista embriagado",
+  "descricao": "A proposta aumenta as penas para quem causa morte ou lesão grave dirigindo sob efeito de álcool ou substância que cause dependência. Por morte, a pena passa a ser de 6 a 10 anos de prisão, além de suspensão ou proibição de dirigir; por lesão grave, de 3 a 6 anos. Também prevê prisão antes do julgamento em casos não detalhados.",
+  "modelo": "claude-haiku-5-5",
+  "versaoPrompt": "v2",
+  "criadoEm": "2026-12-02T02:09:26.948Z"
+ },
+ {
   "ref": "PL-4674-2024",
   "casa": "camara",
   "textoHash": "c834ecd8110ee229fbfab8ccca2d9f295c06dd0577cd66a452dcc6361ad4746e",
@@ -6807,6 +7940,17 @@
   "modelo": "claude-haiku-5-5",
   "versaoPrompt": "v2",
   "criadoEm": "2026-11-17T14:01:47.962Z"
+ },
+ {
+  "ref": "PL-4734-2024",
+  "casa": "camara",
+  "textoHash": "63e6f1f478393331c687ea1a3934b24a37e3b396cd34061d7faa1b4f2765327e",
+  "textoUrl": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2835637",
+  "titulo": "Empresas passam a oferecer cancelamento imediato em contratos com renovação automática",
+  "descricao": "A proposta cria regra que proíbe deixar como única forma de cancelar um meio mais complexo ou caro que o da contratação. O pedido de cancelamento vale na hora e suspende as cobranças futuras. Além disso, a empresa deve avisar o cliente sobre a renovação, pelo mesmo canal, com pelo menos sete dias de antecedência.",
+  "modelo": "claude-haiku-5-5",
+  "versaoPrompt": "v2",
+  "criadoEm": "2026-12-02T02:09:21.048Z"
  },
  {
   "ref": "PL-4740-2025",
@@ -6862,6 +8006,39 @@
   "modelo": "claude-haiku-5-5",
   "versaoPrompt": "v2",
   "criadoEm": "2026-11-01T20:09:32.649Z"
+ },
+ {
+  "ref": "PL-4887-2023",
+  "casa": "camara",
+  "textoHash": "16ac30d0a8df1b71bc873f07aa0b7b6d817a3345b01dafd1ef3a566bc21dafe2",
+  "textoUrl": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2341913",
+  "titulo": "Cria regras para escolas atenderem vítimas de discriminação racial",
+  "descricao": "A proposta cria um protocolo para escolas públicas e particulares agirem quando há discriminação racial. As escolas devem fazer relatório imediato, acionar a polícia e encaminhar o caso ao Ministério Público. Também oferecem apoio psicológico à vítima e, se ela não puder continuar na escola, garantem vaga em outra perto de casa.",
+  "modelo": "claude-haiku-5-5",
+  "versaoPrompt": "v2",
+  "criadoEm": "2026-12-02T02:09:20.086Z"
+ },
+ {
+  "ref": "PL-4906-2025",
+  "casa": "senado",
+  "textoHash": "8d01a5ee4a2d53191066a7d716db75c7bef115a7130016ac2f19e05eab3ae7c0",
+  "textoUrl": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/5749eb42-66c9-4d6f-9846-ae5ca8968227",
+  "titulo": "Cria o Dia Nacional da Música Instrumental Hermeto Pascoal, em 22 de junho",
+  "descricao": "A proposta cria o Dia Nacional da Música Instrumental Hermeto Pascoal. A data será comemorada todo ano, no dia 22 de junho. Hermeto Pascoal foi um músico brasileiro de música instrumental.",
+  "modelo": "claude-haiku-5-5",
+  "versaoPrompt": "v2",
+  "criadoEm": "2026-12-02T02:09:22.453Z"
+ },
+ {
+  "ref": "PL-4921-2026",
+  "casa": "senado",
+  "textoHash": "1def4aa89cd4e9e60a4843eb45b66904418a571e0bafa67c669b6a57c893b9fc",
+  "textoUrl": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/694b7a2d-6657-46a5-9969-7f227990f6c5",
+  "titulo": "Amplia para 18 o número de desembargadores do TRT de Goiás",
+  "descricao": "A proposta aumenta para 18 o número de desembargadores do Tribunal Regional do Trabalho (TRT) da 18ª Região, com sede em Goiânia. Para isso, 7 cargos vagos de juiz do trabalho substituto viram 4 cargos de desembargador. A sobra do orçamento vai para criar cargos de confiança, sem aumento de despesas.",
+  "modelo": "claude-haiku-5-5",
+  "versaoPrompt": "v2",
+  "criadoEm": "2026-12-02T02:09:32.144Z"
  },
  {
   "ref": "PL-4940-2024",
@@ -7095,6 +8272,17 @@
   "criadoEm": "2026-11-01T20:10:24.791Z"
  },
  {
+  "ref": "PL-5389-2019",
+  "casa": "camara",
+  "textoHash": "4834118881b76936fe21d56a1144ff41b2ff0471813925c2787d7a82339035ec",
+  "textoUrl": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1817521",
+  "titulo": "Estados passam a fiscalizar pesos, medidas e produtos com avaliação obrigatória",
+  "descricao": "A proposta transfere para os estados e o Distrito Federal a fiscalização de pesos, medidas e de produtos que precisam de avaliação obrigatória. A taxa cobrada por esses serviços é dividida todo mês entre os estados e o Distrito Federal, conforme as fiscalizações feitas nos 12 meses anteriores. O dinheiro deve ser usado só em atividades de metrologia.",
+  "modelo": "claude-haiku-5-5",
+  "versaoPrompt": "v2",
+  "criadoEm": "2026-12-02T02:09:35.064Z"
+ },
+ {
   "ref": "PL-539-2024",
   "casa": "senado",
   "textoHash": "0276afc09b20e3ec45d4da7947ab622ec6da63e12ead23ab8fd36892edde256c",
@@ -7326,6 +8514,17 @@
   "criadoEm": "2026-11-01T20:11:16.617Z"
  },
  {
+  "ref": "PL-5756-2026",
+  "casa": "senado",
+  "textoHash": "8727ce21329d4f76d10964fd134bd075f9e27c2d51a17ab166eabe91c5b5f795",
+  "textoUrl": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/3ffc696d-35bf-4e47-a36f-827e59860499",
+  "titulo": "Estende até 2028 prazo para usar verba de internet nas escolas públicas",
+  "descricao": "A proposta dá até 31 de dezembro de 2028 para Estados e Distrito Federal gastarem verbas de internet nas escolas públicas. Servem para internet com fins educacionais em escolas, alunos e professores da rede pública. Verba não usada até lá, ou usada de forma irregular, volta à União até 31 de março de 2029.",
+  "modelo": "claude-haiku-5-5",
+  "versaoPrompt": "v2",
+  "criadoEm": "2026-12-02T02:09:37.523Z"
+ },
+ {
   "ref": "PL-5760-2023",
   "casa": "senado",
   "textoHash": "c973b5204c65a466c3380b8e643dd9e9beec8682306080a0f02f9b7f8cc52fa6",
@@ -7357,6 +8556,17 @@
   "modelo": "claude-haiku-5-5",
   "versaoPrompt": "v2",
   "criadoEm": "2026-11-01T20:11:30.431Z"
+ },
+ {
+  "ref": "PL-5772-2025",
+  "casa": "senado",
+  "textoHash": "95adc6b48746e38ae324e8571cfeb9326e5164dcebafc9b6e28e03176bbf0f51",
+  "textoUrl": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/1a2bc6e8-9195-492e-999e-6f603e887c99",
+  "titulo": "Cria Dia Nacional de Conscientização sobre a Síndrome do Nariz Vazio",
+  "descricao": "A proposta cria o Dia Nacional de Conscientização sobre a Síndrome do Nariz Vazio, celebrado todo 4 de novembro. No mês desse dia, o poder público deve promover campanhas educativas para a população e os profissionais de saúde, sobre prevenção, diagnóstico precoce e tratamento. Também prevê eventos e parcerias com entidades da sociedade civil para pesquisas sobre tratamento.",
+  "modelo": "claude-haiku-5-5",
+  "versaoPrompt": "v2",
+  "criadoEm": "2026-12-02T02:09:42.367Z"
  },
  {
   "ref": "PL-5782-2023",
@@ -7423,6 +8633,17 @@
   "modelo": "claude-haiku-5-5",
   "versaoPrompt": "v2",
   "criadoEm": "2026-11-01T20:11:43.091Z"
+ },
+ {
+  "ref": "PL-5894-2025",
+  "casa": "senado",
+  "textoHash": "ce114485ab8ba43d07e1fc9530ff68bd7c020cc426335798114f23a45cad5b3f",
+  "textoUrl": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/40ff22b6-7421-49bf-aa86-d515cb40b410",
+  "titulo": "Cria o Plano Nacional de Cultura para 2026 a 2036",
+  "descricao": "A proposta cria o Plano Nacional de Cultura para 2026 a 2036, com princípios, diretrizes e oito eixos. O Ministério da Cultura deve publicar as metas em até 90 dias da publicação da lei. A partir de 2028, só recebem recursos previstos na Lei 14.399/2022 os entes federativos que aderirem ao Sistema Nacional de Cultura (SNC).",
+  "modelo": "claude-haiku-5-5",
+  "versaoPrompt": "v2",
+  "criadoEm": "2026-12-02T02:09:45.295Z"
  },
  {
   "ref": "PL-5900-2016",
@@ -7568,6 +8789,17 @@
   "criadoEm": "2026-11-01T20:12:39.396Z"
  },
  {
+  "ref": "PL-6222-2025",
+  "casa": "senado",
+  "textoHash": "0e25632ee590723cf80123d12aae3b59f9cbff1d8a9cab8b8068ee289e20e162",
+  "textoUrl": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/9ca3e18b-b745-496f-bc09-8794b62c0951",
+  "titulo": "Cria mobilização nacional anual contra violência e racismo contra mulheres",
+  "descricao": "A proposta cria a Mobilização Nacional dos 21 Dias de Ativismo pelo Fim da Violência e do Racismo contra as Mulheres, realizada todo ano de 20 de novembro a 10 de dezembro. Durante esse período, órgãos públicos, estados, municípios e entidades da sociedade civil podem somar ações de prevenção, proteção e informação. Também inclui no calendário nacional de datas comemorativas os dias 25 de novembro e 10 de dezembro.",
+  "modelo": "claude-haiku-5-5",
+  "versaoPrompt": "v2",
+  "criadoEm": "2026-12-02T02:09:40.804Z"
+ },
+ {
   "ref": "PL-6223-2023",
   "casa": "senado",
   "textoHash": "7805cf92048b6228d6ae2aa2280e86197c123b5a7c787ca214cd2a76f7fb1b32",
@@ -7698,6 +8930,17 @@
   "modelo": "claude-haiku-5-5",
   "versaoPrompt": "v2",
   "criadoEm": "2026-11-01T20:13:15.323Z"
+ },
+ {
+  "ref": "PL-7103-2014",
+  "casa": "camara",
+  "textoHash": "a420f88075af957dfb25baa0a4de0ea1f1128e091628fc61829de49b615e3387",
+  "textoUrl": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1225472",
+  "titulo": "Proposta inclui cor ou raça em prontuários e cadastros da saúde pública",
+  "descricao": "A proposta obriga o SUS, o sistema público de saúde, a registrar a cor ou raça de cada pessoa cadastrada. Essa informação deve constar nos prontuários, registros e cadastros individuais do Sistema de Informação em Saúde do SUS. A mudança é feita no Estatuto da Igualdade Racial, que trata da política de saúde da população negra.",
+  "modelo": "claude-haiku-5-5",
+  "versaoPrompt": "v2",
+  "criadoEm": "2026-12-02T02:09:49.922Z"
  },
  {
   "ref": "PL-715-2019",
@@ -7876,6 +9119,17 @@
   "criadoEm": "2026-11-17T14:03:06.530Z"
  },
  {
+  "ref": "PL-8332-2015",
+  "casa": "camara",
+  "textoHash": "6cccea59699b1fb3a4576b48ee8d6440d8c47996e23ff7326a39c8c9e2e19632",
+  "textoUrl": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1296311",
+  "titulo": "Cria cargos de juiz e de servidores no Tribunal Regional do Trabalho do Ceará",
+  "descricao": "A proposta cria 5 cargos de Juiz do Trabalho Substituto e 46 cargos efetivos de servidores no Tribunal Regional do Trabalho da 7ª Região, com sede em Fortaleza (CE). São 31 cargos de Analista Judiciário e 15 de Técnico Judiciário. As despesas correrão pelo orçamento já destinado ao tribunal.",
+  "modelo": "claude-haiku-5-5",
+  "versaoPrompt": "v2",
+  "criadoEm": "2026-12-02T02:09:45.140Z"
+ },
+ {
   "ref": "PL-888-2025",
   "casa": "camara",
   "textoHash": "9673cb7f0ef2b52171038a36428aec953bbdee746f8085e2832200c54bee624b",
@@ -7885,6 +9139,17 @@
   "modelo": "claude-haiku-5-5",
   "versaoPrompt": "v2",
   "criadoEm": "2026-11-01T20:14:01.975Z"
+ },
+ {
+  "ref": "PL-892-2026",
+  "casa": "senado",
+  "textoHash": "a2ec7aa37d2c6773d1f387c7159e647a68b0275bc18038096f75517af93880d2",
+  "textoUrl": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/5120b7bb-0ad6-49d2-8759-9d3eeb4fd8cf",
+  "titulo": "Exame de HPV em casa vira método preferencial para câncer de colo",
+  "descricao": "A proposta faz da autocoleta para o exame de HPV (DNA-HPV) o método preferencial para rastrear o câncer de colo do útero. A autocoleta é feita pela própria mulher; o exame é para mulheres a partir de 25 anos. A regra muda uma lei de 2008 sobre ações contra o câncer no SUS, o sistema público de saúde.",
+  "modelo": "claude-haiku-5-5",
+  "versaoPrompt": "v2",
+  "criadoEm": "2026-12-02T02:09:59.011Z"
  },
  {
   "ref": "PL-896-2023",
@@ -7940,6 +9205,17 @@
   "modelo": "claude-haiku-5-5",
   "versaoPrompt": "v2",
   "criadoEm": "2026-11-01T20:14:24.330Z"
+ },
+ {
+  "ref": "PL-956-2015",
+  "casa": "camara",
+  "textoHash": "97c1f5c063f7575f5068978cb2aa7508b412ad23c9ece174d944909471b4bcd1",
+  "textoUrl": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1315063",
+  "titulo": "Cria sete varas da Justiça do Trabalho no Rio Grande do Sul",
+  "descricao": "A proposta cria sete varas da Justiça do Trabalho, que julgam causas trabalhistas, no Rio Grande do Sul. Cinco ficam em cidades do interior; duas, em Porto Alegre, tratarão de acidentes de trabalho. A proposta também cria cargos de juiz e de servidor e transforma 48 cargos de chefe de gabinete em cargos de assessor.",
+  "modelo": "claude-haiku-5-5",
+  "versaoPrompt": "v2",
+  "criadoEm": "2026-12-02T02:09:55.120Z"
  },
  {
   "ref": "PL-958-2025",
@@ -8382,6 +9658,17 @@
   "criadoEm": "2026-11-01T20:15:02.715Z"
  },
  {
+  "ref": "PLP-150-2022",
+  "casa": "camara",
+  "textoHash": "eee6922ff74099107f25f18db639aa990e6043ba4db2e0002d4f07fbddf95e89",
+  "textoUrl": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2221184",
+  "titulo": "Cria a Política Nacional de Bioeconomia, com incentivos para produtos e serviços sustentáveis",
+  "descricao": "A proposta cria a Política Nacional de Bioeconomia, para produzir e usar recursos biológicos de forma sustentável. Ela cria o Conselho Setorial de Bioeconomia (CNBIO) e prevê incentivos fiscais, de crédito e em compras públicas. Ao menos 30% dos Fundos Constitucionais regionais de financiamento passam a ser fontes de recursos.",
+  "modelo": "claude-haiku-5-5",
+  "versaoPrompt": "v2",
+  "criadoEm": "2026-12-02T02:10:01.232Z"
+ },
+ {
   "ref": "PLP-18-2021",
   "casa": "senado",
   "textoHash": "fa75d408faf78e2b02d0cbe106c2731a97e8c78a61c10d4876b8106878227eb0",
@@ -8446,6 +9733,17 @@
   "modelo": "claude-haiku-5-5",
   "versaoPrompt": "v2",
   "criadoEm": "2026-11-01T18:58:28.454Z"
+ },
+ {
+  "ref": "PLP-299-2026",
+  "casa": "camara",
+  "textoHash": "1de3209a0fa16a341d71f4f3d557db32b65053e2b984154a7aefded8da9d1e00",
+  "textoUrl": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3199234",
+  "titulo": "Dá ao governo novas regras para limitar gastos e compensações de impostos",
+  "descricao": "Se as contas do governo ficarem no piso da meta fiscal, o governo federal pode bloquear gastos e reduzir a compensação de tributos feita por contribuintes. A partir de 2027, o crescimento real das despesas fica limitado a 2% ao ano. Até 2030, também há tetos para algumas áreas, como R$ 1 bilhão por ano para financiar exportações.",
+  "modelo": "claude-haiku-5-5",
+  "versaoPrompt": "v2",
+  "criadoEm": "2026-12-02T02:10:09.099Z"
  },
  {
   "ref": "PLP-299-2026",
