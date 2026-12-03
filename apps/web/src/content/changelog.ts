@@ -24,6 +24,15 @@ export interface Release {
 
 export const RELEASES: Release[] = [
   {
+    version: '0.13.0',
+    date: '2026-12-03',
+    title: 'PIB, PIB por pessoa e população',
+    changes: [
+      'Novo assunto: "A economia está crescendo?". Mostra quanto o PIB, a soma de tudo o que o país produz, cresceu ou caiu, já sem a inflação.',
+      'O PIB por pessoa e a população do Brasil aparecem ao lado: a população aumenta todo ano, e só sobra mais para cada um quando o PIB cresce mais rápido que ela.',
+    ],
+  },
+  {
     version: '0.12.0',
     date: '2026-12-02',
     title: 'Cartões da página inicial dizem o que é cada número',

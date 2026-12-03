@@ -7,6 +7,34 @@ Formato de cada entrada: data · o que foi feito · decisões (com o porquê) ·
 
 ---
 
+## 2026-12-03 · Sessão 30: PIB, PIB por pessoa e população
+
+### O que foi feito
+- Pedido do autor: PIB e PIB per capita, mostrando que o PIB cresce junto com a população e só é ganho para cada
+  pessoa quando cresce acima dela.
+- Assunto novo "Crescimento da economia" ("A economia está crescendo?"), com tema novo `atividade-economica` (o
+  `economia` continua sendo o custo de vida). Cinco séries do SIDRA, sem código novo:
+  - `pib-crescimento` (destaque): tabela 5932, var. 6562, PIB a preços de mercado, acumulado em 4 trimestres.
+    Próxima divulgação pelo calendário do IBGE (produto 9300).
+  - `pib-per-capita-crescimento`, `pib-per-capita` (R$ correntes) e `populacao`: tabela 6784 (variáveis 9814,
+    9812 e 93), anual desde 1996.
+- "Leia junto": PIB → PIB por pessoa; PIB por pessoa → população.
+- Versão 0.13.0.
+
+### Decisões
+- Destaque é o PIB trimestral (chega até o 3º tri/2026); o per capita só sai por ano (último: 2024). Como os dois
+  aparecem lado a lado no cartão, a legenda do per capita diz "no último ano já calculado, que sai com atraso",
+  para ninguém ler os 3,0% de 2024 contra os 2,0% de 2026 como se fossem do mesmo período.
+- PIB por pessoa em reais fica com polaridade neutra e aviso de que os valores não descontam a inflação; o
+  número que diz se melhorou é o crescimento real por pessoa.
+
+- Saiu o "PIB no ano" (6784, var. 9810): o autor achou que confundia com o PIB de 12 meses, que no 4º trimestre
+  dá o mesmo número. Se voltar, que seja no mesmo gráfico do trimestral, em linha tracejada ("fechamento do ano").
+
+### Próximos passos
+- PIB por pessoa trimestral (dividir o índice de volume pela população) só se houver série oficial; não calcular
+  por conta própria.
+
 ## 2026-12-02 · Sessão 29: descrições novas valem no deploy
 
 ### O que foi feito

@@ -66,6 +66,18 @@ export const TOPICS: Topic[] = [
     groups: [{ title: 'Emprego', datasets: ['desocupacao', 'subutilizacao', 'informalidade'] }],
   },
   {
+    id: 'crescimento',
+    title: 'Crescimento da economia',
+    question: 'A economia está crescendo?',
+    intro:
+      'Quanto o país produz (o PIB) e se isso cresce mais rápido que a população. A população aumenta todo ano: se o PIB cresce menos que ela, cada pessoa fica, em média, com uma fatia menor.',
+    themes: ['atividade-economica'],
+    groups: [
+      { title: 'O país inteiro', datasets: ['pib-crescimento'] },
+      { title: 'Por pessoa', datasets: ['pib-per-capita-crescimento', 'pib-per-capita', 'populacao'] },
+    ],
+  },
+  {
     id: 'desenvolvimento-humano',
     title: 'Desenvolvimento humano',
     question: 'O Brasil está melhorando no geral?',

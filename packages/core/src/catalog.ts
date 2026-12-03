@@ -10,6 +10,8 @@ import { TerritoryLevel } from './records.ts';
 
 export const Theme = z.enum([
   'economia',
+  /** PIB, PIB por pessoa e população: se o país produz mais (o custo de vida fica em `economia`) */
+  'atividade-economica',
   'trabalho',
   'condicoes-de-vida',
   'saude',

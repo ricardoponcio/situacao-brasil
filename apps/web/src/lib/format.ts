@@ -53,6 +53,7 @@ export const FREQUENCY_LABEL: Record<string, string> = {
 
 export const THEME_LABEL: Record<string, string> = {
   economia: 'Economia',
+  'atividade-economica': 'Crescimento da economia',
   trabalho: 'Trabalho e renda',
   'condicoes-de-vida': 'Comida, água e esgoto',
   saude: 'Saúde',

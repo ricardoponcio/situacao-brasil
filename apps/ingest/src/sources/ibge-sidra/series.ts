@@ -474,4 +474,158 @@ export const SERIES: SidraSeries[] = [
     'de cada 100 pessoas trabalhando, cerca de {round} estão na informalidade.',
     'Taxa de informalidade das pessoas de 14 anos ou mais ocupadas, PNAD Contínua trimestral. Tabela SIDRA 8529, variável 12466.',
   ),
+  // --- PIB (Contas Nacionais) ---
+  {
+    agregado: 5932,
+    variavel: 6562,
+    classificacao: '11255[90707]',
+    periodos: '-80',
+    niveis: ['N1'],
+    periodType: 'trimestre',
+    descriptor: {
+      id: 'pib-crescimento',
+      nextRelease: { datasetId: 'ibge-divulgacoes', key: '9300' },
+      title: 'Crescimento da economia (PIB)',
+      theme: 'atividade-economica',
+      unit: '%',
+      decimals: 1,
+      frequency: 'trimestral',
+      polarity: 'maior-melhor',
+      explanation: {
+        simple:
+          'O PIB é a soma de tudo o que o país produz: comida, carros, casas, serviços. Este número mostra quanto essa produção cresceu ou caiu nos últimos 12 meses, comparada aos 12 meses antes, já sem o efeito da inflação.',
+        technical:
+          'Taxa acumulada em quatro trimestres do índice de volume do PIB a preços de mercado, em relação aos quatro trimestres anteriores (variação real). Sistema de Contas Nacionais Trimestrais, tabela SIDRA 5932, variável 6562, setor = PIB a preços de mercado. No 4º trimestre, é igual ao crescimento do ano.',
+      },
+      view: { type: 'timeseries', options: { headline: true, referenceLines: [{ value: 0, label: 'Zero' }] } },
+      caveats: [
+        'A população também cresce. Um PIB que cresce menos que a população quer dizer que, em média, cada pessoa ficou com uma fatia menor. Veja o PIB por pessoa.',
+        'PIB mede produção, não como ela é dividida: pode crescer sem que a renda da maioria melhore.',
+        'O IBGE revisa os trimestres já publicados quando chegam dados mais completos; o número de um trimestre pode mudar depois.',
+      ],
+      featured: true,
+      summary: {
+        label: 'de crescimento da economia em 12 meses, já sem a inflação',
+        template: 'Nos 12 meses até o {period}, a economia do país {sign} {abs}, já descontada a inflação.',
+        brief: 'Em 12 meses, a economia do país {sign} {abs}, já descontada a inflação.',
+        signWords: { up: 'cresceu', down: 'encolheu', flat: 'ficou praticamente parada' },
+      },
+      readWith: [
+        {
+          datasetId: 'pib-per-capita-crescimento',
+          why: 'O PIB também cresce porque a população cresce. Só sobra mais para cada pessoa quando ele cresce mais rápido que a população.',
+        },
+      ],
+      originDocs: 'https://www.ibge.gov.br/estatisticas/economicas/contas-nacionais/9300-contas-nacionais-trimestrais.html',
+    },
+  },
+  {
+    agregado: 6784,
+    variavel: 9814,
+    periodos: 'all',
+    niveis: ['N1'],
+    periodType: 'ano',
+    descriptor: {
+      id: 'pib-per-capita-crescimento',
+      title: 'PIB por pessoa: quanto cresceu, em % (já sem a inflação)',
+      theme: 'atividade-economica',
+      unit: '%',
+      decimals: 1,
+      frequency: 'anual',
+      polarity: 'maior-melhor',
+      explanation: {
+        simple:
+          'Divide tudo o que o país produziu pelo número de moradores e mostra quanto isso cresceu ou caiu no ano, sem o efeito da inflação. Como a população aumenta todo ano, o PIB precisa crescer mais que ela para cada pessoa ter, em média, uma fatia maior. Quando o PIB cresce menos que a população, este número fica negativo.',
+        technical:
+          'Variação em volume do PIB per capita (PIB a preços do ano anterior dividido pela população residente, comparado ao PIB per capita do ano anterior). Sistema de Contas Nacionais, tabela SIDRA 6784, variável 9814. É, aproximadamente, o crescimento do PIB menos o crescimento da população.',
+      },
+      view: { type: 'timeseries', options: { referenceLines: [{ value: 0, label: 'Zero' }] } },
+      caveats: [
+        'É uma média: não diz como a riqueza é dividida. Pode subir mesmo que a renda da maioria fique parada.',
+        'PIB por pessoa não é renda por pessoa: inclui, por exemplo, o lucro de empresas e o que vai para o governo.',
+        'Sai uma vez por ano, com quase um ano de atraso. Para o ano em curso, veja o crescimento da economia por trimestre.',
+      ],
+      summary: {
+        label: 'de crescimento do PIB por pessoa no último ano já calculado, que sai com atraso',
+        template: 'Em {period}, o PIB dividido por cada morador {sign} {abs}, já descontada a inflação.',
+        brief: 'No último ano medido, o PIB dividido por cada morador {sign} {abs}, já descontada a inflação.',
+        signWords: { up: 'cresceu', down: 'caiu', flat: 'ficou praticamente igual' },
+      },
+      readWith: [
+        { datasetId: 'populacao', why: 'Mostra quanto a população cresce: o PIB precisa crescer mais que isso.' },
+      ],
+      originDocs: 'https://www.ibge.gov.br/estatisticas/economicas/contas-nacionais/9052-sistema-de-contas-nacionais-brasil.html',
+    },
+  },
+  {
+    agregado: 6784,
+    variavel: 9812,
+    periodos: 'all',
+    niveis: ['N1'],
+    periodType: 'ano',
+    descriptor: {
+      id: 'pib-per-capita',
+      title: 'PIB por pessoa: valor em reais (sem descontar a inflação)',
+      theme: 'atividade-economica',
+      unit: 'reais',
+      decimals: 0,
+      frequency: 'anual',
+      polarity: 'neutro',
+      explanation: {
+        simple:
+          'Tudo o que o país produziu no ano, em reais, dividido pelo número de moradores. Os valores são os da época: como os preços sobem todo ano, este número quase sempre aumenta, mesmo em ano ruim. Para saber se melhorou de verdade, veja o crescimento do PIB por pessoa.',
+        technical:
+          'PIB per capita a valores correntes (PIB nominal dividido pela população residente estimada pelo IBGE). Sistema de Contas Nacionais, tabela SIDRA 6784, variável 9812.',
+      },
+      view: { type: 'timeseries', options: {} },
+      caveats: [
+        'Valores sem correção pela inflação: R$ 10 mil em 2005 compravam muito mais do que R$ 10 mil hoje. Não compare anos distantes por este gráfico.',
+        'Por isso a linha quase nunca cai, nem em ano de crise. Em 2015, por exemplo, o valor em reais subiu 2,9%, mas os preços subiram mais que isso: descontada a inflação, o PIB por pessoa caiu 4,3%.',
+        'É uma média, não a renda de uma pessoa comum.',
+      ],
+      summary: {
+        template: 'Em {period}, o país produziu o equivalente a {value} para cada morador.',
+        brief: 'O país produz por ano o equivalente a {value} para cada morador.',
+        compareHistory: false,
+      },
+      readWith: [
+        { datasetId: 'pib-per-capita-crescimento', why: 'Mostra se o PIB por pessoa cresceu de verdade, já sem a inflação.' },
+      ],
+      originDocs: 'https://www.ibge.gov.br/estatisticas/economicas/contas-nacionais/9300-contas-nacionais-trimestrais.html',
+    },
+  },
+  {
+    agregado: 6784,
+    variavel: 93,
+    periodos: 'all',
+    niveis: ['N1'],
+    periodType: 'ano',
+    descriptor: {
+      id: 'populacao',
+      title: 'População do Brasil',
+      theme: 'atividade-economica',
+      unit: 'mil pessoas',
+      decimals: 0,
+      frequency: 'anual',
+      polarity: 'neutro',
+      explanation: {
+        simple:
+          'Quantas pessoas moram no Brasil, em milhares (213.000 mil pessoas são 213 milhões). A população ainda cresce, cada vez mais devagar. Por isso o PIB precisa crescer mais que ela para que, em média, sobre mais para cada um.',
+        technical:
+          'População residente usada pelas Contas Nacionais no cálculo do PIB per capita (estimativas do IBGE para 1º de julho de cada ano). Tabela SIDRA 6784, variável 93.',
+      },
+      view: { type: 'timeseries', options: {} },
+      caveats: [
+        'São estimativas. O Censo de 2022 contou menos gente do que as estimativas anteriores previam; o IBGE pode revisar a série.',
+      ],
+      summary: {
+        template: 'Em {period}, o Brasil tinha cerca de {value} morando no país.',
+        compareHistory: false,
+      },
+      readWith: [
+        { datasetId: 'pib-per-capita-crescimento', why: 'Mostra se o PIB cresceu mais rápido que a população.' },
+      ],
+      originDocs: 'https://www.ibge.gov.br/estatisticas/sociais/populacao/9109-projecao-da-populacao.html',
+    },
+  },
 ];
