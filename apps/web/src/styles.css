@@ -137,6 +137,11 @@ strong, b { font-weight: 600; }
 .tooltip-row strong { display: inline; color: var(--text-primary); font-variant-numeric: tabular-nums; }
 .line-key { display: inline-block; width: 12px; height: 2px; border-radius: 1px; flex: none; align-self: center; }
 .chart .end-label { font-size: 12px; font-weight: 600; fill: var(--text-secondary); }
+.chart .period-band { fill: var(--text-primary); opacity: .045; }
+.chart .period-line { stroke: var(--text-muted); stroke-width: 1; stroke-dasharray: 3 3; }
+.chart .period-label { font-size: 11px; font-weight: 600; fill: var(--text-muted); }
+.gov-toggle { display: inline-flex; align-items: center; gap: 6px; font-size: 14px; color: var(--text-secondary); cursor: pointer; }
+.gov-toggle input { width: 16px; height: 16px; margin: 0; accent-color: var(--accent); }
 .chart-status { min-height: 1.4em; }
 .chip.pending { border-style: dashed; color: var(--text-muted); }
 .chip.pending .line-key { opacity: .4; }

@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useMemo, useState } from 'react';
 import type { DatasetDescriptor, Observation } from '@sb/core';
 import { LineChart, type ChartPoint, type ReferenceBand, type ReferenceLine } from '../charts/LineChart.tsx';
 import { Segmented } from '../ui.tsx';
@@ -8,6 +8,8 @@ import { optionOf, type RankingOptions } from '../../controllers/ranking.ts';
 import { useComparedSeries, useLevelSnapshot } from '../../hooks/useSeries.ts';
 import { BRASIL_COLOR, CompareChips, ComparePicker, SLOT_COLORS, type TerritoryGroup } from './Comparacao.tsx';
 import { Ranking } from './Ranking.tsx';
+import { governosNoPeriodo } from '../../controllers/presidentes.ts';
+import { FONTE_PRESIDENTES } from '../../content/presidentes.ts';
 
 /** Opções do gráfico que o descriptor pode trazer (`view.options`). */
 export interface ChartOptions {
@@ -43,8 +45,14 @@ export function ChartExplorer({ descriptor, national, latest }: { descriptor: Da
   // Série anual: o histórico inteiro é a história (o IDH desde 1990). Sem "Tudo", vale o maior período disponível.
   const [rangeId, setRangeId] = useState(descriptor.frequency === 'anual' ? 'tudo' : DEFAULT_RANGE);
   const [picked, setPicked] = useState<Picked[]>([]);
+  const [showGov, setShowGov] = useState(true);
   const { series, state, loaded } = useComparedSeries(descriptor, national, picked, { brasil: BRASIL_COLOR, slots: SLOT_COLORS });
   const { ranges, range, shown, first, last } = applyRange(series, rangeId);
+
+  const periods = useMemo(() => {
+    const xs = shown.flatMap((s) => s.points.map((p) => p.x));
+    return xs.length > 0 ? governosNoPeriodo(Math.min(...xs), Math.max(...xs)) : [];
+  }, [shown]);
 
   const groups = useCompareGroups(descriptor, latest);
   const pick = (t: TerritoryOption) => setPicked(addPicked(picked, t));
@@ -55,12 +63,18 @@ export function ChartExplorer({ descriptor, national, latest }: { descriptor: Da
 
   return (
     <>
-      {(ranges.length > 1 || groups.length > 0) && (
+      {(ranges.length > 1 || groups.length > 0 || periods.length > 0) && (
         <div className="chart-controls">
           {ranges.length > 1 && (
             <Segmented label="Período do gráfico" options={ranges} value={range?.id} onChange={setRangeId} />
           )}
           {groups.length > 0 && <ComparePicker groups={groups} picked={picked} onPick={pick} placeholder={placeholder} />}
+          {periods.length > 0 && (
+            <label className="gov-toggle">
+              <input type="checkbox" checked={showGov} onChange={(e) => setShowGov(e.target.checked)} />
+              Mostrar presidentes
+            </label>
+          )}
         </div>
       )}
       {picked.length > 0 && <CompareChips picked={picked} pending={pendingKeys} onRemove={(p) => setPicked(picked.filter((x) => x !== p))} />}
@@ -77,9 +91,20 @@ export function ChartExplorer({ descriptor, national, latest }: { descriptor: Da
           height={280}
           referenceLines={opts.referenceLines}
           referenceBand={opts.referenceBand}
+          periods={showGov ? periods : []}
           ariaLabel={`${descriptor.title}: ${shown.map((s) => s.label).join(', ')}, de ${first?.label} a ${last?.label}`}
         />
       </div>
+      {showGov && periods.length > 0 && (
+        <p className="stat-sub chart-note">
+          As faixas mostram quem era o presidente em cada período (
+          <a href={FONTE_PRESIDENTES.url} target="_blank" rel="noreferrer">
+            {FONTE_PRESIDENTES.nome}
+          </a>
+          ). O presidente não decide tudo sozinho: o Congresso, os estados, a economia do mundo e decisões de governos
+          anteriores também pesam, e muitos números só mudam anos depois de uma decisão.
+        </p>
+      )}
       {opts.ranking && (
         <Ranking
           descriptor={descriptor}

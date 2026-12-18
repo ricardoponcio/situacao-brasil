@@ -7,7 +7,36 @@ Formato de cada entrada: data · o que foi feito · decisões (com o porquê) ·
 
 ---
 
-## 2026-12-03 · Sessão 30: PIB, PIB por pessoa e população
+## 2026-12-17 · Sessão 31: resumos novos e presidentes nos gráficos
+
+### O que foi feito
+- Rodada da skill `resumos-propostas`: coleta Câmara (parcial, 59 votações com 404 no detalhe) e Senado, 400 textos
+  novos (17 PDFs só de imagem, 3 em `.doc`), **393 resumos novos** (1338 no arquivo), US$ 0,69 equivalentes.
+  O Haiku recusou o PL-1707-2024 (Senado): fica sem resumo. Publicado em `16ab95c`.
+- Pedido do autor: ver nos gráficos quem era o presidente em cada período. Na página do dado, o gráfico ganha
+  faixas alternadas por governo, linha tracejada em cada troca e o nome curto no alto, com o botão "Mostrar
+  presidentes" (ligado por padrão) e um aviso abaixo do gráfico. Versão 0.14.0.
+  - Dados: `apps/web/src/content/presidentes.ts` (Sarney em diante; os números do site começam em 1990).
+  - Regra: `controllers/presidentes.ts` (`governosNoPeriodo`, recorta os governos ao trecho do gráfico).
+  - Desenho: `LineChart` aceita `periods`; reserva uma fileira no alto para os nomes.
+
+### Decisões
+- Lista fixa no front, não uma fonte coletada: são poucos dados, mudam a cada 4 anos e não há API oficial com as
+  datas. Conferidas na página de cada ex-presidente da Biblioteca da Presidência, que é o link mostrado no site.
+- Troca na data em que o vice passou a governar (Itamar 02/10/1992, Temer 12/05/2016), não na efetivação; a
+  efetivação vai no texto da faixa. Fim do mandato = posse do seguinte (o Planalto escreve 31/12 no de Temer).
+- Sem partido e sem cor por presidente: faixas neutras alternadas, para não virar placar de time.
+- O aviso diz que o presidente não decide tudo sozinho e que muitos números mudam anos depois. Sem ele o gráfico
+  convidaria a atribuir cada subida ou queda a quem estava lá.
+- Só na página do dado: nos cartões pequenos (150 px) as faixas poluiriam.
+- Nada de leitura do presidente no tooltip: o ponto de uma série anual fica em 1º de janeiro, e em 1990, 1992 e
+  2016 o ano teve dois presidentes. As faixas mostram a troca no lugar certo.
+
+### Próximos passos
+- Quando o mandato que começa em 2027 tiver posse (5 de janeiro, pela EC 111/2021), fechar o `fim` do atual e
+  acrescentar o novo.
+
+: PIB, PIB por pessoa e população
 
 ### O que foi feito
 - Pedido do autor: PIB e PIB per capita, mostrando que o PIB cresce junto com a população e só é ganho para cada

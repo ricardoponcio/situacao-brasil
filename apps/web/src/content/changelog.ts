@@ -24,6 +24,15 @@ export interface Release {
 
 export const RELEASES: Release[] = [
   {
+    version: '0.14.0',
+    date: '2026-12-17',
+    title: 'Quem era o presidente em cada parte do gráfico',
+    changes: [
+      'Na página de cada dado, o gráfico mostra faixas com o nome de quem era o presidente em cada período, de Sarney até hoje. Dá para esconder no botão "Mostrar presidentes".',
+      'Junto vem um aviso: o presidente não decide tudo sozinho, e muitos números só mudam anos depois de uma decisão.',
+    ],
+  },
+  {
     version: '0.13.0',
     date: '2026-12-03',
     title: 'PIB, PIB por pessoa e população',

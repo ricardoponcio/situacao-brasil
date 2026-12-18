@@ -28,6 +28,18 @@ export interface ReferenceBand {
   label: string;
 }
 
+/** Trecho do eixo x com nome (ex.: quem governava). Faixas alternadas, linha na troca e o nome no alto. */
+export interface ChartPeriod {
+  /** epoch ms, já dentro do trecho do gráfico */
+  from: number;
+  to: number;
+  label: string;
+  /** Texto completo, para leitores de tela */
+  title: string;
+  /** Começou dentro do gráfico: desenha a linha da troca */
+  startsInside: boolean;
+}
+
 interface Props {
   series: ChartSeries[];
   unit?: string;
@@ -35,11 +47,14 @@ interface Props {
   height?: number;
   referenceLines?: ReferenceLine[];
   referenceBand?: ReferenceBand;
+  periods?: ChartPeriod[];
   ariaLabel: string;
 }
 
 const M = { top: 12, right: 12, bottom: 26, left: 44 };
 const MESES = ['jan', 'fev', 'mar', 'abr', 'mai', 'jun', 'jul', 'ago', 'set', 'out', 'nov', 'dez'];
+/** Altura reservada no alto para os nomes dos períodos (cabe o nome de uma linha de referência colada no topo) */
+const PERIOD_ROW = 26;
 /** Espaço mínimo entre os nomes no fim das linhas */
 const LABEL_GAP = 15;
 
@@ -54,11 +69,12 @@ function niceStep(range: number, count: number): number {
  * Linhas de 2px, grade discreta, cruz + leitura de todas as linhas ao passar o mouse.
  * Com mais de uma linha, cada uma leva o nome no fim (a cor nunca é a única pista).
  */
-export function LineChart({ series, unit, decimals = 1, height = 220, referenceLines = [], referenceBand, ariaLabel }: Props) {
+export function LineChart({ series, unit, decimals = 1, height = 220, referenceLines = [], referenceBand, periods = [], ariaLabel }: Props) {
   const wrap = useRef<HTMLDivElement>(null);
   const [width, setWidth] = useState(600);
   const [hoverX, setHoverX] = useState<number | null>(null);
   const multi = series.length > 1;
+  const top = M.top + (periods.length > 0 ? PERIOD_ROW : 0);
 
   useLayoutEffect(() => {
     const el = wrap.current;
@@ -94,9 +110,9 @@ export function LineChart({ series, unit, decimals = 1, height = 220, referenceL
     const x0 = Math.min(...xs);
     const x1 = Math.max(...xs);
     const iw = width - M.left - right;
-    const ih = height - M.top - M.bottom;
+    const ih = height - top - M.bottom;
     const sx = (x: number) => M.left + ((x - x0) / Math.max(x1 - x0, 1)) * iw;
-    const sy = (y: number) => M.top + (1 - (y - y0) / (y1 - y0)) * ih;
+    const sy = (y: number) => top + (1 - (y - y0) / (y1 - y0)) * ih;
 
     // Quebra a linha onde não há valor
     const paths = series.map((s) => {
@@ -146,7 +162,7 @@ export function LineChart({ series, unit, decimals = 1, height = 220, referenceL
 
     const allX = [...new Set(all.filter((p) => p.y !== null).map((p) => p.x))].sort((a, b) => a - b);
     return { paths, ends, sx, sy, yTicks, tickDecimals, xTicks, iw, ih, right, allX };
-  }, [series, width, height, referenceLines, referenceBand, multi, decimals]);
+  }, [series, width, height, referenceLines, referenceBand, multi, decimals, top]);
 
   const onMove = (e: PointerEvent<SVGRectElement>) => {
     const rect = e.currentTarget.getBoundingClientRect();
@@ -168,11 +184,29 @@ export function LineChart({ series, unit, decimals = 1, height = 220, referenceL
           .map((s) => ({ s, p: s.points.find((p) => p.x === hoverX && p.y !== null) }))
           .filter((r): r is { s: ChartSeries; p: ChartPoint & { y: number } } => r.p !== undefined)
           .sort((a, b) => b.p.y - a.p.y);
-  const top = readout[0];
+  const first = readout[0];
 
   return (
     <div className="chart" ref={wrap}>
       <svg width={width} height={height} role="img" aria-label={ariaLabel}>
+        {periods.map((p, i) => {
+          const x0 = geo.sx(p.from);
+          const x1 = geo.sx(p.to);
+          // O nome só aparece se couber no trecho
+          const fits = x1 - x0 >= p.label.length * 6.5 + 6;
+          return (
+            <g key={`${p.label}-${p.from}`} className="period">
+              <title>{p.title}</title>
+              {i % 2 === 1 && <rect className="period-band" x={x0} width={Math.max(0, x1 - x0)} y={top} height={geo.ih} />}
+              {p.startsInside && <line className="period-line" x1={x0} x2={x0} y1={M.top} y2={top + geo.ih} />}
+              {fits && (
+                <text className="period-label" x={(x0 + x1) / 2} y={M.top + 4} dy="0.32em" textAnchor="middle">
+                  {p.label}
+                </text>
+              )}
+            </g>
+          );
+        })}
         {referenceBand && (
           <g>
             <rect
@@ -222,9 +256,9 @@ export function LineChart({ series, unit, decimals = 1, height = 220, referenceL
               {e.label}
             </text>
           ))}
-        {hoverX !== null && top && (
+        {hoverX !== null && first && (
           <g pointerEvents="none">
-            <line x1={geo.sx(hoverX)} x2={geo.sx(hoverX)} y1={M.top} y2={height - M.bottom} stroke="var(--text-muted)" strokeWidth={1} />
+            <line x1={geo.sx(hoverX)} x2={geo.sx(hoverX)} y1={top} y2={height - M.bottom} stroke="var(--text-muted)" strokeWidth={1} />
             {readout.map(({ s, p }) => (
               <circle key={s.id} cx={geo.sx(p.x)} cy={geo.sy(p.y)} r={4.5} fill={s.color} stroke="var(--surface-1)" strokeWidth={2} />
             ))}
@@ -232,7 +266,7 @@ export function LineChart({ series, unit, decimals = 1, height = 220, referenceL
         )}
         <rect
           x={M.left}
-          y={M.top}
+          y={top}
           width={geo.iw}
           height={geo.ih}
           fill="transparent"
@@ -240,21 +274,21 @@ export function LineChart({ series, unit, decimals = 1, height = 220, referenceL
           onPointerLeave={() => setHoverX(null)}
         />
       </svg>
-      {hoverX !== null && top && (
+      {hoverX !== null && first && (
         <div
           className={`tooltip${multi ? ' multi' : ''}`}
           style={
             multi
               ? // Várias linhas: a leitura fica no alto, ao lado da cruz, para não cobrir os pontos
                 geo.sx(hoverX) > width * 0.6
-                ? { right: width - geo.sx(hoverX) + 12, top: M.top }
-                : { left: geo.sx(hoverX) + 12, top: M.top }
-              : { left: Math.min(Math.max(geo.sx(hoverX), 70), width - 70), top: geo.sy(top.p.y) }
+                ? { right: width - geo.sx(hoverX) + 12, top }
+                : { left: geo.sx(hoverX) + 12, top }
+              : { left: Math.min(Math.max(geo.sx(hoverX), 70), width - 70), top: geo.sy(first.p.y) }
           }
         >
           {multi ? (
             <>
-              <span className="tooltip-period">{top.p.label}</span>
+              <span className="tooltip-period">{first.p.label}</span>
               {readout.map(({ s, p }) => (
                 <span key={s.id} className="tooltip-row">
                   <span className="line-key" style={{ background: s.color }} aria-hidden />
@@ -265,8 +299,8 @@ export function LineChart({ series, unit, decimals = 1, height = 220, referenceL
             </>
           ) : (
             <>
-              <strong>{formatValue(top.p.y, unit, decimals)}</strong>
-              {top.p.label}
+              <strong>{formatValue(first.p.y, unit, decimals)}</strong>
+              {first.p.label}
             </>
           )}
         </div>

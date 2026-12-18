@@ -124,6 +124,9 @@ Tabelas `datasus_arquivos` e `datasus_contagens`: ver a seção de ingestão.
 - Resumos (`components/Resumo.tsx`): o card e a página da proposta usam o título simples no lugar da ementa e mostram
   a descrição com o aviso de IA e o link do PDF. Escolhe a versão da Casa do card (na página, da Casa do último
   evento); sem resumo, continua a ementa.
+- Presidentes nos gráficos: `content/presidentes.ts` (lista com datas e fonte) → `controllers/presidentes.ts`
+  (`governosNoPeriodo`) → `LineChart` `periods` (faixas, linha na troca, nome no alto). Só na página do dado
+  (`ChartExplorer`), com o botão "Mostrar presidentes". Novo mandato: atualizar a lista à mão.
 - `lib/api.ts`: cache em memória por URL (vários componentes pedem os mesmos registros).
 
 ## Versão e changelog público
