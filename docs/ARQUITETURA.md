@@ -34,6 +34,12 @@
   baixa por no máximo `--opt minutos=40`; a carga inicial (2015 em diante, uns 3,5 GB) se completa ao longo de várias
   coletas, dos anos mais recentes para os mais antigos. Os indicadores (taxas) são recalculados das contagens a
   cada coleta, com a população do IBGE (6579 + Censo 4709, `populacao.ts`).
+- **INEP, IDEB** (`sources/inep-ideb/`): lê o link da edição mais recente na aba de resultados do Ideb e baixa as
+  planilhas do Brasil e de regiões e estados (`.xlsx` dentro de `.zip`, lidos por `framework/xlsx.ts`). Lugar pelo
+  nome (`territorios.ts`, com os apelidos da planilha: "M. G. do Sul"...). Rede Total.
+- **Certificados intermediários** (`framework/certificados/`): servidores oficiais que não enviam o intermediário
+  (hoje o `download.inep.gov.br`). O `HttpClient` acrescenta esses certificados públicos às autoridades do Node
+  ao ser criado; a verificação continua ligada.
 - **Ipeadata** (`sources/ipeadata/`): processador configurável por série (`series.ts`), como o SIDRA. Hoje: IDHM e
   as suas três dimensões.
 - **PNUD** (`sources/pnud-hdr/`): IDH de todos os países. Países com código ISO alfa-3 (o Brasil continua "1"); os
@@ -124,6 +130,7 @@ Tabelas `datasus_arquivos` e `datasus_contagens`: ver a seção de ingestão.
 - Resumos (`components/Resumo.tsx`): o card e a página da proposta usam o título simples no lugar da ementa e mostram
   a descrição com o aviso de IA e o link do PDF. Escolhe a versão da Casa do card (na página, da Casa do último
   evento); sem resumo, continua a ementa.
+- Recortes: só Brasil, regiões, estados e países. Município fica de fora até a coleta garantir cobertura completa.
 - Presidentes nos gráficos: `content/presidentes.ts` (lista com datas e fonte) → `controllers/presidentes.ts`
   (`governosNoPeriodo`) → `LineChart` `periods` (faixas, linha na troca, nome no alto). Só na página do dado
   (`ChartExplorer`), com o botão "Mostrar presidentes". Novo mandato: atualizar a lista à mão.

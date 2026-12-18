@@ -136,6 +136,8 @@ Ler `.dbc` em Node: testado com `node-pkware` (`explode`): Acre 2024, 4.267 regi
 2. ~~**Senado**: situação e votações~~. Feito na sessão 10 (API nova `/processo` e `/votacao`; a antiga `/materia` e `/plenario/lista` está descontinuada).
 3. ~~**Banco Central**: Selic, dólar e Focus~~. Feito na sessão 11 (SGS 432 e 1; Focus 12 meses pela Olinda).
 4. ~~**Calendário do IBGE**~~. Feito na sessão 12 (IPCA e PNAD mensal; as pesquisas anuais ainda não).
-5. **Ipeadata** como processador parametrizável.
+5. ~~**Ipeadata** como processador parametrizável~~. Feito (IDHM).
+5b. ~~Educação, renda e contas públicas~~. Feito na sessão 32: IDEB (INEP, planilhas), SIDRA 7113, 7138, 7435,
+    7527, 7530, 7533 e Banco Central SGS 13762, 5793, 5760, 5727. **Município fica de fora** por decisão do autor.
 6. **SICONFI**: contas de estados e municípios (primeiro passo para olhar além do país inteiro).
 7. Depois: DATASUS (homicídios e mortalidade infantil), chaves de API e o resto.

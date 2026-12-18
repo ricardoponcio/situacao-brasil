@@ -125,7 +125,151 @@ const DATASETS: Descriptor[] = [
   },
 ];
 
-/** Juros, dólar e expectativas de inflação do Banco Central do Brasil. */
+/**
+ * Contas públicas: séries mensais do SGS (o dia 01 marca o mês), coletadas inteiras.
+ * Convenção do Banco Central para NFSP: positivo = déficit (faltou dinheiro), negativo = superávit.
+ */
+const NFSP_DOCS = 'https://www.bcb.gov.br/estatisticas/estatisticasfiscais';
+const NFSP_CAVEATS = [
+  'Pela convenção do Banco Central, número positivo é déficit (o governo gastou mais do que arrecadou) e negativo é superávit (sobrou).',
+  'Soma governo federal, INSS, estados, municípios e estatais (sem Petrobras e Eletrobras) e o Banco Central.',
+  'É a soma dos últimos 12 meses, dividida pelo PIB do mesmo período. Assim um mês com gasto ou receita fora do comum não distorce tanto.',
+];
+
+const FISCAL: (Descriptor & { sgs: number })[] = [
+  {
+    sgs: 13762,
+    id: 'divida-bruta',
+    title: 'Dívida do governo (% do PIB)',
+    theme: 'contas-publicas',
+    unit: '%',
+    decimals: 1,
+    frequency: 'mensal',
+    polarity: 'menor-melhor',
+    explanation: {
+      simple:
+        'Quanto o governo deve, somando governo federal, INSS, estados e municípios, comparado com tudo o que o país produz em um ano (o PIB). Uma dívida de 80% do PIB equivale a quase 10 meses de toda a produção do país.',
+      technical:
+        'Dívida Bruta do Governo Geral (DBGG), metodologia utilizada a partir de 2008, em % do PIB. Governo federal, INSS e governos estaduais e municipais; não inclui o Banco Central nem as estatais. Série 13762 do SGS do Banco Central.',
+    },
+    view: { type: 'timeseries', options: {} },
+    caveats: [
+      'É a dívida bruta: não desconta o que o governo tem a receber nem as reservas em dólar. A dívida líquida, que desconta, é menor.',
+      'O que pesa não é só o tamanho: importa também quanto se paga de juros sobre ela e se ela continua subindo.',
+      'Quando o PIB cresce, a dívida em % do PIB pode cair mesmo sem o governo pagar nada.',
+    ],
+    featured: true,
+    summary: {
+      label: 'do PIB é o tamanho da dívida do governo',
+      template: 'Em {period}, a dívida do governo equivalia a {value} de tudo o que o país produz em um ano.',
+      brief: 'A dívida do governo equivale a {value} de tudo o que o país produz em um ano.',
+      compareHistory: false,
+    },
+    readWith: [
+      { datasetId: 'juros-divida', why: 'O peso da dívida depende também dos juros pagos sobre ela.' },
+    ],
+    originDocs: NFSP_DOCS,
+  },
+  {
+    sgs: 5793,
+    id: 'deficit-primario',
+    title: 'Déficit do governo sem contar os juros (% do PIB)',
+    theme: 'contas-publicas',
+    unit: '%',
+    decimals: 2,
+    frequency: 'mensal',
+    polarity: 'menor-melhor',
+    explanation: {
+      simple:
+        'Mostra se o governo gastou mais do que arrecadou nos últimos 12 meses, deixando de fora os juros da dívida. Número positivo é déficit: faltou dinheiro. Número negativo é superávit: sobrou. O valor é comparado com tudo o que o país produz.',
+      technical:
+        'Necessidade de Financiamento do Setor Público (NFSP) sem desvalorização cambial, resultado primário, setor público consolidado, fluxo acumulado em 12 meses, em % do PIB. Série 5793 do SGS do Banco Central.',
+    },
+    view: { type: 'timeseries', options: { referenceLines: [{ value: 0, label: 'Zero: gastou o que arrecadou' }] } },
+    caveats: NFSP_CAVEATS,
+    summary: {
+      label: 'do PIB: resultado das contas do governo em 12 meses, sem os juros (positivo = déficit)',
+      template: 'Nos 12 meses até {period}, sem contar os juros da dívida, o governo {sign} o equivalente a {abs} do PIB.',
+      brief: 'Em 12 meses, sem contar os juros da dívida, o governo {sign} o equivalente a {abs} do PIB.',
+      signWords: {
+        up: 'gastou mais do que arrecadou',
+        down: 'arrecadou mais do que gastou',
+        flat: 'gastou quase o mesmo que arrecadou',
+      },
+      compareHistory: false,
+    },
+    readWith: [
+      { datasetId: 'deficit-nominal', why: 'Sem os juros a conta parece menor. Com os juros, é o que de fato faz a dívida crescer.' },
+    ],
+    originDocs: NFSP_DOCS,
+  },
+  {
+    sgs: 5760,
+    id: 'juros-divida',
+    title: 'Juros pagos pela dívida pública (% do PIB)',
+    theme: 'contas-publicas',
+    unit: '%',
+    decimals: 2,
+    frequency: 'mensal',
+    polarity: 'menor-melhor',
+    explanation: {
+      simple:
+        'Quanto o governo pagou de juros sobre a dívida nos últimos 12 meses, comparado com tudo o que o país produz. Os juros sobem quando a dívida cresce e quando a Selic sobe.',
+      technical:
+        'Necessidade de Financiamento do Setor Público (NFSP) sem desvalorização cambial, juros nominais, setor público consolidado, fluxo acumulado em 12 meses, em % do PIB. Série 5760 do SGS do Banco Central.',
+    },
+    view: { type: 'timeseries', options: {} },
+    caveats: NFSP_CAVEATS.slice(1),
+    summary: {
+      label: 'do PIB foram gastos com juros da dívida em 12 meses',
+      template: 'Nos 12 meses até {period}, o governo pagou de juros o equivalente a {value} de tudo o que o país produz.',
+      brief: 'Em 12 meses, o governo pagou de juros o equivalente a {value} de tudo o que o país produz.',
+      compareHistory: false,
+    },
+    readWith: [
+      { datasetId: 'selic', why: 'Boa parte da dívida paga juros que acompanham a Selic: quando ela sobe, esta conta sobe junto.' },
+    ],
+    originDocs: NFSP_DOCS,
+  },
+  {
+    sgs: 5727,
+    id: 'deficit-nominal',
+    title: 'Déficit do governo com os juros (% do PIB)',
+    theme: 'contas-publicas',
+    unit: '%',
+    decimals: 2,
+    frequency: 'mensal',
+    polarity: 'menor-melhor',
+    explanation: {
+      simple:
+        'A conta completa: tudo o que o governo gastou, incluindo os juros da dívida, menos tudo o que arrecadou, nos últimos 12 meses. É o que falta e precisa ser pego emprestado, e por isso faz a dívida crescer. Número positivo é déficit; negativo, superávit.',
+      technical:
+        'Necessidade de Financiamento do Setor Público (NFSP) sem desvalorização cambial, resultado nominal (primário mais juros nominais), setor público consolidado, fluxo acumulado em 12 meses, em % do PIB. Série 5727 do SGS do Banco Central.',
+    },
+    view: { type: 'timeseries', options: { referenceLines: [{ value: 0, label: 'Zero' }] } },
+    caveats: NFSP_CAVEATS,
+    summary: {
+      label: 'do PIB: resultado das contas do governo em 12 meses, com os juros (positivo = déficit)',
+      template: 'Nos 12 meses até {period}, contando os juros da dívida, o governo {sign} o equivalente a {abs} do PIB.',
+      brief: 'Em 12 meses, contando os juros da dívida, o governo {sign} o equivalente a {abs} do PIB.',
+      signWords: {
+        up: 'gastou mais do que arrecadou',
+        down: 'arrecadou mais do que gastou',
+        flat: 'gastou quase o mesmo que arrecadou',
+      },
+      compareHistory: false,
+    },
+    readWith: [
+      { datasetId: 'deficit-primario', why: 'Separa o que é gasto do dia a dia do governo do que é juros da dívida.' },
+    ],
+    originDocs: NFSP_DOCS,
+  },
+];
+
+const MESES = ['jan', 'fev', 'mar', 'abr', 'mai', 'jun', 'jul', 'ago', 'set', 'out', 'nov', 'dez'];
+const ultimoDia = (y: number, m: number) => new Date(Date.UTC(y, m, 0)).getUTCDate();
+
+/** Juros, dólar, expectativas de inflação e contas públicas do Banco Central do Brasil. */
 class BcbProcessor extends BaseProcessor {
   private readonly descriptors: DatasetDescriptor[];
 
@@ -144,15 +288,21 @@ class BcbProcessor extends BaseProcessor {
           notes: 'Séries diárias do SGS aceitam no máximo 10 anos por consulta.',
         },
         publishFrequency: 'diaria',
-        coverage: { territorial: ['pais'], temporal: 'Últimos 10 anos (Selic, dólar e expectativas).' },
+        coverage: {
+          territorial: ['pais'],
+          temporal: 'Últimos 10 anos (Selic, dólar e expectativas); contas públicas desde o início de cada série (2002 a 2006).',
+        },
         limitations: [
-          'Os dados são diários, mas a coleta guarda um ponto por mês (o último dia com dado).',
-          'Só o país inteiro: juros e dólar são os mesmos em todos os estados.',
+          'Selic, dólar e expectativas são diários, mas a coleta guarda um ponto por mês (o último dia com dado).',
+          'Só o país inteiro: juros e dólar são os mesmos em todos os estados, e as contas públicas são as do setor público todo.',
+          'As contas públicas saem com cerca de um mês de atraso, e os meses recentes podem ser revisados.',
         ],
       },
-      '0.1.0',
+      '0.2.0',
     );
-    this.descriptors = DATASETS.map((d) => this.describe({ ...d, kind: 'observation' }));
+    this.descriptors = [...DATASETS, ...FISCAL.map(({ sgs: _sgs, ...d }) => d)].map((d) =>
+      this.describe({ ...d, kind: 'observation' }),
+    );
   }
 
   datasets(): DatasetDescriptor[] {
@@ -196,6 +346,33 @@ class BcbProcessor extends BaseProcessor {
       yield* this.mensal('inflacao-esperada', ultimoDeCadaMes(diarios), res.origin, { pesquisa: 'Focus' });
     } catch (err) {
       ctx.issue(`inflacao-esperada: ${(err as Error).message}`);
+    }
+
+    yield* this.fiscal(ctx);
+  }
+
+  /** Séries mensais (contas públicas): o SGS manda o dia 01 de cada mês; vem a série inteira. */
+  private async *fiscal(ctx: RunContext): AsyncIterable<Emission> {
+    for (const { sgs, id } of FISCAL) {
+      try {
+        const res = await ctx.http.getJson<{ data: string; valor: string }[]>(`${SGS}.${sgs}/dados?formato=json`);
+        for (const p of res.data) {
+          const value = Number(p.valor);
+          if (p.valor.trim() === '' || !Number.isFinite(value)) continue;
+          const [, m, y] = p.data.split('/').map(Number) as [number, number, number];
+          const mes = `${y}-${String(m).padStart(2, '0')}`;
+          yield this.emit(id, res.origin, {
+            kind: 'observation',
+            id: `${id}:pais:1:${mes}`,
+            period: { start: `${mes}-01`, end: `${mes}-${ultimoDia(y, m)}`, label: `${MESES[m - 1]}/${y}` },
+            territory: { level: 'pais', code: '1', name: 'Brasil' },
+            value,
+            dimensions: { serieSgs: String(sgs) },
+          });
+        }
+      } catch (err) {
+        ctx.issue(`${id}: ${(err as Error).message}`);
+      }
     }
   }
 

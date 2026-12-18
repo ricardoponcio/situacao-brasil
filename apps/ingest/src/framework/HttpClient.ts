@@ -1,4 +1,5 @@
 import type { RawStore } from '@sb/storage';
+import { confiarIntermediarios } from './certificados/index.ts';
 
 /** Metadados de origem de uma resposta: viram a `provenance` dos registros. */
 export interface Origin {
@@ -31,7 +32,10 @@ export class HttpClient {
     private readonly raw: RawStore,
     private readonly minIntervalMs = 300,
     private readonly userAgent = 'situacao-brasil/0.1 (projeto aberto de dados publicos)',
-  ) {}
+  ) {
+    // Servidores oficiais que não mandam o certificado intermediário (ver certificados/index.ts).
+    confiarIntermediarios();
+  }
 
   async getJson<T = unknown>(url: string, opts: HttpOptions = {}): Promise<FetchResult<T>> {
     const res = await this.request(url, 'application/json', opts);

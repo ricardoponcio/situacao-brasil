@@ -98,6 +98,12 @@ export const SERIES: SidraSeries[] = [
           { min: 4.5, text: 'Está acima do teto da meta oficial (4,5%).' },
         ],
       },
+      readWith: [
+        {
+          datasetId: 'renda-por-pessoa',
+          why: 'A inflação pesa menos quando a renda sobe mais que os preços. A renda por pessoa já vem descontada da inflação.',
+        },
+      ],
       originDocs: 'https://www.ibge.gov.br/estatisticas/economicas/precos-e-custos/9256-indice-nacional-de-precos-ao-consumidor-amplo.html',
     },
   },
@@ -626,6 +632,294 @@ export const SERIES: SidraSeries[] = [
         { datasetId: 'pib-per-capita-crescimento', why: 'Mostra se o PIB cresceu mais rápido que a população.' },
       ],
       originDocs: 'https://www.ibge.gov.br/estatisticas/sociais/populacao/9109-projecao-da-populacao.html',
+    },
+  },
+
+  // --- Educação (PNAD Contínua anual, módulo Educação) ---
+  {
+    agregado: 7113,
+    variavel: 10267,
+    classificacao: '2[6794]|58[2795]',
+    periodos: 'all',
+    niveis: ['N1', 'N2', 'N3'],
+    periodType: 'ano',
+    descriptor: {
+      id: 'analfabetismo',
+      title: 'Analfabetismo (15 anos ou mais)',
+      theme: 'educacao',
+      layer: 'fundamentos-bem-estar',
+      territories: { levels: ['regiao', 'uf'] },
+      unit: '%',
+      decimals: 1,
+      frequency: 'anual',
+      polarity: 'menor-melhor',
+      explanation: {
+        simple:
+          'De cada 100 pessoas com 15 anos ou mais, quantas não sabem ler e escrever um bilhete simples. A maioria delas é de pessoas mais velhas, que não puderam estudar quando eram crianças.',
+        technical:
+          'Taxa de analfabetismo das pessoas de 15 anos ou mais de idade. O IBGE considera alfabetizada a pessoa capaz de ler e escrever um bilhete simples no idioma que conhece. PNAD Contínua anual, tabela SIDRA 7113, variável 10267, sexo = Total, grupo de idade = 15 anos ou mais.',
+      },
+      view: { type: 'timeseries', options: {} },
+      caveats: [
+        'Não é uma prova: a própria pessoa, ou alguém da casa, responde se ela sabe ler e escrever.',
+        'Quem sabe ler um bilhete pode ainda ter dificuldade para entender um texto mais longo. Este número não mede isso.',
+        'O analfabetismo é muito maior entre os idosos. Ele cai devagar, à medida que as gerações mais novas, que foram à escola, ficam mais velhas.',
+        'É pesquisa por amostra: diferenças pequenas de um ano para outro podem estar dentro da margem de erro.',
+        'Não há dado de 2020 e 2021: na pandemia, a coleta foi feita por telefone e o IBGE não divulgou este tema.',
+      ],
+      summary: {
+        label: 'das pessoas com 15 anos ou mais não sabem ler e escrever',
+        template: 'Em {period}, cerca de {value} das pessoas com 15 anos ou mais não sabiam ler e escrever.',
+        brief: 'Cerca de {value} das pessoas com 15 anos ou mais não sabem ler e escrever.',
+        compareHistory: false,
+      },
+      originDocs: PNAD_ANUAL,
+    },
+  },
+  {
+    agregado: 7138,
+    variavel: 10276,
+    classificacao: '2[6794]|58[2792]',
+    periodos: 'all',
+    niveis: ['N1', 'N2', 'N3'],
+    periodType: 'ano',
+    descriptor: {
+      id: 'escola-15-17',
+      title: 'Jovens de 15 a 17 anos na escola',
+      theme: 'educacao',
+      layer: 'fundamentos-bem-estar',
+      territories: { levels: ['regiao', 'uf'] },
+      unit: '%',
+      decimals: 1,
+      frequency: 'anual',
+      polarity: 'maior-melhor',
+      explanation: {
+        simple:
+          'De cada 100 jovens de 15 a 17 anos, quantos estão estudando, em escola ou faculdade. É a idade de fazer o ensino médio, quando muitos largam os estudos para trabalhar.',
+        technical:
+          'Taxa de escolarização: percentual das pessoas do grupo de idade que frequentam escola, em qualquer etapa. PNAD Contínua anual, tabela SIDRA 7138, variável 10276, sexo = Total, grupo de idade = 15 a 17 anos.',
+      },
+      view: { type: 'timeseries', options: {} },
+      caveats: [
+        'Estar na escola não quer dizer estar na série certa: muitos jovens de 15 a 17 anos ainda estão no ensino fundamental, porque repetiram de ano.',
+        'Mostra quem frequenta a escola, não o que aprende. Para o aprendizado, veja o IDEB do ensino médio.',
+        'É pesquisa por amostra: diferenças pequenas de um ano para outro podem estar dentro da margem de erro.',
+        'Não há dado de 2020 e 2021: na pandemia, a coleta foi feita por telefone e o IBGE não divulgou este tema.',
+      ],
+      summary: {
+        label: 'dos jovens de 15 a 17 anos estão na escola',
+        template: 'Em {period}, {round} em cada 100 jovens de 15 a 17 anos estavam na escola.',
+        brief: 'Cerca de {round} em cada 100 jovens de 15 a 17 anos estão na escola.',
+        compareHistory: false,
+      },
+      readWith: [
+        {
+          datasetId: 'ideb-ensino-medio',
+          why: 'Estar matriculado não garante aprender. O IDEB mostra como vai o aprendizado no ensino médio.',
+        },
+      ],
+      originDocs: PNAD_ANUAL,
+    },
+  },
+  {
+    agregado: 7138,
+    variavel: 10276,
+    classificacao: '2[6794]|58[99749]',
+    periodos: 'all',
+    niveis: ['N1', 'N2', 'N3'],
+    periodType: 'ano',
+    descriptor: {
+      id: 'creche-0-3',
+      title: 'Crianças de até 3 anos na creche',
+      theme: 'educacao',
+      layer: 'fundamentos-bem-estar',
+      territories: { levels: ['regiao', 'uf'] },
+      unit: '%',
+      decimals: 1,
+      frequency: 'anual',
+      polarity: 'maior-melhor',
+      explanation: {
+        simple:
+          'De cada 100 crianças de 0 a 3 anos, quantas vão à creche. A creche ajuda no desenvolvimento da criança e deixa os pais livres para trabalhar. O Plano Nacional de Educação de 2014 tinha a meta de atender pelo menos metade das crianças dessa idade.',
+        technical:
+          'Taxa de escolarização das crianças de 0 a 3 anos (frequência a creche ou escola). PNAD Contínua anual, tabela SIDRA 7138, variável 10276, sexo = Total, grupo de idade = 0 a 3 anos. Meta 1 do Plano Nacional de Educação (Lei 13.005/2014): atender no mínimo 50% das crianças de até 3 anos.',
+      },
+      view: { type: 'timeseries', options: { referenceLines: [{ value: 50, label: 'Meta do PNE: 50%' }] } },
+      caveats: [
+        'A creche não é obrigatória: muitas famílias preferem cuidar dos filhos em casa. Por isso o número não precisa chegar a 100.',
+        'Não diz se falta vaga: parte das crianças fora da creche é porque a família não quis, parte porque não conseguiu vaga.',
+        'É pesquisa por amostra: diferenças pequenas de um ano para outro podem estar dentro da margem de erro.',
+        'Não há dado de 2020 e 2021: na pandemia, a coleta foi feita por telefone e o IBGE não divulgou este tema.',
+      ],
+      summary: {
+        label: 'das crianças de até 3 anos vão à creche',
+        template: 'Em {period}, {round} em cada 100 crianças de até 3 anos iam à creche.',
+        brief: 'Cerca de {round} em cada 100 crianças de até 3 anos vão à creche.',
+        compareHistory: false,
+      },
+      originDocs: PNAD_ANUAL,
+    },
+  },
+  // --- Renda e desigualdade (PNAD Contínua anual, rendimento de todas as fontes) ---
+  {
+    agregado: 7533,
+    variavel: 10816,
+    classificacao: '1019[49243]',
+    periodos: 'all',
+    niveis: ['N1', 'N2', 'N3'],
+    periodType: 'ano',
+    descriptor: {
+      id: 'renda-por-pessoa',
+      title: 'Renda por pessoa (já descontada a inflação)',
+      theme: 'renda',
+      layer: 'oportunidades',
+      territories: { levels: ['regiao', 'uf'] },
+      unit: 'reais',
+      decimals: 0,
+      frequency: 'anual',
+      polarity: 'maior-melhor',
+      explanation: {
+        simple:
+          'Soma tudo o que as pessoas de uma casa recebem por mês (salário, aposentadoria, programas sociais, aluguel...) e divide pelo número de moradores, contando as crianças. Os valores de todos os anos estão corrigidos para os preços do último ano, então dá para comparar um ano com outro.',
+        technical:
+          'Rendimento médio mensal real domiciliar per capita, a preços médios do último ano (rendimento de todas as fontes). PNAD Contínua anual, tabela SIDRA 7533, variável 10816, classe de percentual = Total.',
+      },
+      view: { type: 'timeseries', options: {} },
+      caveats: [
+        'É uma média: poucas pessoas de renda muito alta puxam o número para cima. A maioria vive com menos do que isso.',
+        'A cada ano novo, o IBGE corrige a série inteira para os preços desse ano. Por isso os valores dos anos antigos mudam um pouco a cada divulgação.',
+        'Quem tem renda muito alta costuma declarar menos do que ganha em pesquisas como esta.',
+      ],
+      featured: true,
+      summary: {
+        label: 'por mês é a renda média de cada pessoa, contando as crianças',
+        template: 'Em {period}, a renda média era de {value} por mês para cada pessoa, em valores corrigidos pela inflação.',
+        brief: 'A renda média é de {value} por mês para cada pessoa, contando as crianças.',
+        compareHistory: false,
+      },
+      readWith: [
+        {
+          datasetId: 'gini',
+          why: 'A média pode subir só porque quem já ganha muito passou a ganhar mais. O índice de Gini mostra se a renda ficou mais bem dividida.',
+        },
+      ],
+      originDocs: PNAD_ANUAL,
+    },
+  },
+  {
+    agregado: 7435,
+    variavel: 10681,
+    periodos: 'all',
+    niveis: ['N1', 'N2', 'N3'],
+    periodType: 'ano',
+    descriptor: {
+      id: 'gini',
+      title: 'Desigualdade de renda (índice de Gini)',
+      theme: 'renda',
+      layer: 'oportunidades',
+      territories: { levels: ['regiao', 'uf'] },
+      decimals: 3,
+      frequency: 'anual',
+      polarity: 'menor-melhor',
+      explanation: {
+        simple:
+          'Uma nota de 0 a 1 que mede como a renda está dividida entre as pessoas. Zero seria todo mundo com a mesma renda; 1 seria uma só pessoa com toda a renda do país. Quanto mais perto de zero, menos desigual.',
+        technical:
+          'Índice de Gini do rendimento domiciliar per capita, a preços médios do ano. PNAD Contínua anual, tabela SIDRA 7435, variável 10681.',
+      },
+      view: { type: 'timeseries', options: {} },
+      caveats: [
+        'Mede a divisão, não o tamanho da renda: o Gini pode cair mesmo num ano em que todos ficam mais pobres.',
+        'Quem tem renda muito alta costuma declarar menos do que ganha em pesquisas como esta, então a desigualdade real tende a ser maior.',
+        'É pesquisa por amostra: diferenças pequenas de um ano para outro podem estar dentro da margem de erro.',
+      ],
+      summary: {
+        label: 'de 0 a 1 é a desigualdade de renda (quanto menor, menos desigual)',
+        template: 'Em {period}, o índice de desigualdade de renda (Gini) foi {value}, numa escala em que 0 é todos com a mesma renda e 1 é uma pessoa com tudo.',
+        brief: 'O índice de desigualdade de renda (Gini) está em {value}, numa escala de 0 a 1.',
+        compareHistory: false,
+      },
+      readWith: [
+        { datasetId: 'renda-por-pessoa', why: 'O Gini diz como a renda está dividida, não se ela aumentou.' },
+        { datasetId: 'renda-10-mais-ricos', why: 'Mostra a mesma desigualdade de um jeito mais concreto: quanto fica com o topo.' },
+      ],
+      originDocs: PNAD_ANUAL,
+    },
+  },
+  {
+    agregado: 7527,
+    variavel: 10826,
+    classificacao: '1019[49255]',
+    periodos: 'all',
+    niveis: ['N1', 'N2', 'N3'],
+    periodType: 'ano',
+    descriptor: {
+      id: 'renda-10-mais-ricos',
+      title: 'Parte da renda que fica com os 10% mais ricos',
+      theme: 'renda',
+      layer: 'oportunidades',
+      territories: { levels: ['regiao', 'uf'] },
+      unit: '%',
+      decimals: 1,
+      frequency: 'anual',
+      polarity: 'menor-melhor',
+      explanation: {
+        simple:
+          'Imagine toda a renda das pessoas do país numa pilha só. Este número mostra quanto dessa pilha fica com os 10% de pessoas de renda mais alta. Se a renda fosse igual para todos, eles ficariam com 10%.',
+        technical:
+          'Distribuição da massa de rendimento mensal real domiciliar per capita, classe "maior que o P90" (os 10% de pessoas com maior rendimento domiciliar per capita). PNAD Contínua anual, tabela SIDRA 7527, variável 10826.',
+      },
+      view: { type: 'timeseries', options: { referenceLines: [{ value: 10, label: 'Se fosse igual para todos' }] } },
+      caveats: [
+        'Quem tem renda muito alta costuma declarar menos do que ganha em pesquisas como esta, então a parte do topo tende a ser maior do que aparece aqui.',
+        'É pesquisa por amostra: diferenças pequenas de um ano para outro podem estar dentro da margem de erro.',
+      ],
+      summary: {
+        label: 'de toda a renda fica com os 10% mais ricos',
+        template: 'Em {period}, os 10% mais ricos ficavam com {value} de toda a renda das pessoas.',
+        brief: 'Os 10% mais ricos ficam com {value} de toda a renda das pessoas.',
+        compareHistory: false,
+      },
+      readWith: [{ datasetId: 'renda-40-mais-pobres', why: 'É o outro lado da mesma pilha: quanto fica com quem ganha menos.' }],
+      originDocs: PNAD_ANUAL,
+    },
+  },
+  {
+    agregado: 7530,
+    variavel: 10826,
+    classificacao: '1042[49275]',
+    periodos: 'all',
+    niveis: ['N1', 'N2', 'N3'],
+    periodType: 'ano',
+    descriptor: {
+      id: 'renda-40-mais-pobres',
+      title: 'Parte da renda que fica com os 40% mais pobres',
+      theme: 'renda',
+      layer: 'oportunidades',
+      territories: { levels: ['regiao', 'uf'] },
+      unit: '%',
+      decimals: 1,
+      frequency: 'anual',
+      polarity: 'maior-melhor',
+      explanation: {
+        simple:
+          'Da pilha com toda a renda das pessoas do país, quanto fica com os 40% de pessoas de renda mais baixa. Se a renda fosse igual para todos, eles ficariam com 40%.',
+        technical:
+          'Distribuição da massa de rendimento mensal real domiciliar per capita, classe acumulada "até o P40" (os 40% de pessoas com menor rendimento domiciliar per capita). PNAD Contínua anual, tabela SIDRA 7530, variável 10826.',
+      },
+      view: { type: 'timeseries', options: {} },
+      caveats: [
+        'Inclui o que vem de programas sociais, como o Bolsa Família, que pesa muito na renda dos mais pobres.',
+        'É pesquisa por amostra: diferenças pequenas de um ano para outro podem estar dentro da margem de erro.',
+      ],
+      summary: {
+        label: 'de toda a renda fica com os 40% mais pobres',
+        template: 'Em {period}, os 40% mais pobres ficavam com {value} de toda a renda das pessoas.',
+        brief: 'Os 40% mais pobres ficam com {value} de toda a renda das pessoas.',
+        compareHistory: false,
+      },
+      readWith: [{ datasetId: 'renda-10-mais-ricos', why: 'É o outro lado da mesma pilha: quanto fica com quem ganha mais.' }],
+      originDocs: PNAD_ANUAL,
     },
   },
 ];

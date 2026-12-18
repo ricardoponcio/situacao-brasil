@@ -66,6 +66,18 @@ export const TOPICS: Topic[] = [
     groups: [{ title: 'Emprego', datasets: ['desocupacao', 'subutilizacao', 'informalidade'] }],
   },
   {
+    id: 'renda',
+    title: 'Renda e desigualdade',
+    question: 'O dinheiro está chegando a todos?',
+    intro:
+      'Quanto as pessoas recebem por mês, já descontada a inflação, e como essa renda se divide entre quem ganha mais e quem ganha menos.',
+    themes: ['renda'],
+    groups: [
+      { title: 'Quanto cada um recebe', datasets: ['renda-por-pessoa'] },
+      { title: 'Como a renda se divide', datasets: ['gini', 'renda-10-mais-ricos', 'renda-40-mais-pobres'] },
+    ],
+  },
+  {
     id: 'crescimento',
     title: 'Crescimento da economia',
     question: 'A economia está crescendo?',
@@ -111,8 +123,14 @@ export const TOPICS: Topic[] = [
     id: 'educacao',
     title: 'Educação',
     question: 'As crianças estão aprendendo?',
-    intro: '',
+    intro:
+      'A nota que o governo dá a cada etapa da escola (o IDEB), quantas crianças e jovens estão estudando e quantos adultos ainda não sabem ler.',
     themes: ['educacao'],
+    groups: [
+      { title: 'O que os alunos aprendem (IDEB)', datasets: ['ideb-anos-iniciais', 'ideb-anos-finais', 'ideb-ensino-medio'] },
+      { title: 'Quem está na escola', datasets: ['creche-0-3', 'escola-15-17'] },
+      { title: 'Ler e escrever', datasets: ['analfabetismo'] },
+    ],
   },
   {
     id: 'seguranca',
@@ -125,9 +143,14 @@ export const TOPICS: Topic[] = [
   {
     id: 'contas-publicas',
     title: 'Contas públicas',
-    question: 'Para onde vai o dinheiro dos impostos?',
-    intro: '',
+    question: 'As contas do governo fecham?',
+    intro:
+      'Quanto o governo deve, se ele gasta mais do que arrecada e quanto paga de juros, sempre comparado com tudo o que o país produz (o PIB).',
     themes: ['contas-publicas'],
+    groups: [
+      { title: 'A dívida', datasets: ['divida-bruta', 'juros-divida'] },
+      { title: 'Gastos e arrecadação', datasets: ['deficit-primario', 'deficit-nominal'] },
+    ],
   },
 ];
 

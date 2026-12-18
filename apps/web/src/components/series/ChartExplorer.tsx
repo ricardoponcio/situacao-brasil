@@ -42,8 +42,9 @@ function useCompareGroups(d: DatasetDescriptor, last: Observation): TerritoryGro
 export function ChartExplorer({ descriptor, national, latest }: { descriptor: DatasetDescriptor; national: ChartPoint[]; latest: Observation }) {
   const opts = descriptor.view.options as ChartOptions;
   const terr = descriptor.territories;
-  // Série anual: o histórico inteiro é a história (o IDH desde 1990). Sem "Tudo", vale o maior período disponível.
-  const [rangeId, setRangeId] = useState(descriptor.frequency === 'anual' ? 'tudo' : DEFAULT_RANGE);
+  // Série anual ou bienal: o histórico inteiro é a história (o IDH desde 1990). Sem "Tudo", vale o maior período disponível.
+  const longa = descriptor.frequency === 'anual' || descriptor.frequency === 'bienal';
+  const [rangeId, setRangeId] = useState(longa ? 'tudo' : DEFAULT_RANGE);
   const [picked, setPicked] = useState<Picked[]>([]);
   const [showGov, setShowGov] = useState(true);
   const { series, state, loaded } = useComparedSeries(descriptor, national, picked, { brasil: BRASIL_COLOR, slots: SLOT_COLORS });

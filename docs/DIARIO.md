@@ -7,6 +7,51 @@ Formato de cada entrada: data · o que foi feito · decisões (com o porquê) ·
 
 ---
 
+## 2026-12-18 · Sessão 32: educação, renda e contas públicas
+
+### O que foi feito
+- Pedido do autor: itens 1, 2 e 3 do levantamento (educação, contas públicas, renda e desigualdade). Versão 0.15.0.
+- **Educação** (assunto já existia, vazio):
+  - Fonte nova `inep-ideb`: IDEB dos anos iniciais, anos finais e ensino médio, rede Total, Brasil, regiões e
+    estados, 2005–2025 (11 edições). O link de cada edição é lido da aba de resultados (`.../ideb/resultados`, que
+    carrega por script a aba com endereço em `data-url`). Planilhas `.xlsx` dentro de `.zip`.
+  - SIDRA: analfabetismo 15+ (7113), jovens de 15 a 17 na escola e crianças de até 3 anos na creche (7138), com a
+    meta do PNE (50%) como linha de referência. Sem 2020 e 2021 (pandemia).
+- **Renda e desigualdade** (assunto e tema novos, `renda`): renda por pessoa a preços do último ano (7533), Gini
+  (7435), parte da renda dos 10% mais ricos (7527, "maior que o P90") e dos 40% mais pobres (7530, "até o P40").
+  O "leia junto" inflação → renda por pessoa, previsto desde a sessão 3, entrou.
+- **Contas públicas** (assunto já existia, vazio): no processador `bcb`, dívida bruta do governo geral (SGS 13762),
+  resultado primário (5793), juros nominais (5760) e resultado nominal (5727) do setor público consolidado, em %
+  do PIB acumulado em 12 meses, a série inteira (desde 2002/2006).
+- Frequência nova `bienal` ("a cada 2 anos") para o IDEB; o gráfico abre em "Tudo" para séries anuais e bienais.
+- Pergunta de Contas públicas trocada de "Para onde vai o dinheiro dos impostos?" para "As contas do governo
+  fecham?": estes números não dizem para onde vai o dinheiro.
+
+### Decisões
+- **Nada por município, por enquanto** (decisão do autor): o site só tem Brasil, regiões, estados e países. Por
+  município seria muito dado, e a coleta precisaria garantir cobertura completa (no mínimo capitais e cidades
+  importantes) antes de aparecer.
+- O certificado do `download.inep.gov.br` vem sem o intermediário (RNP ICPEdu GR46, da GlobalSign) e o Node recusa
+  a conexão. Em vez de desligar a verificação, o intermediário público fica em
+  `framework/certificados/` e é acrescentado às autoridades do Node com `tls.setDefaultCACertificates` quando o
+  `HttpClient` é criado. Testado: sem ele, `UNABLE_TO_VERIFY_LEAF_SIGNATURE`; com ele, baixa. Funciona também com o
+  proxy (é configuração do TLS, não da conexão). Não é contornar bloqueio: o INEP não bloqueia, só configurou mal.
+- Leitor de `.xlsx` próprio e mínimo (`framework/xlsx.ts`, com `fflate` para o zip), em vez de uma biblioteca de
+  planilhas inteira: só precisamos dos valores das células.
+- Colunas do IDEB pelo código técnico (`VL_OBSERVADO_AAAA`) e, se faltar, pelo título "IDEB AAAA (N x P)". Na
+  edição 2025, a aba de anos finais do Brasil não tem o código de 2023 (erro da planilha); o valor (5,0) existe e
+  entra pelo título.
+- IDEB arredondado a 1 casa (a planilha guarda 4.5999…; o INEP publica com 1 casa).
+- Parte dos 40% mais pobres pela tabela de classes acumuladas (7530), não somando classes arredondadas da 7527.
+- Polaridade: dívida, déficits e juros `menor-melhor`; Gini e parte dos 10% mais ricos `menor-melhor`; parte dos
+  40% mais pobres `maior-melhor`. Convenção do BC mantida (positivo = déficit), sem inverter o sinal; o texto
+  diz o que o sinal significa.
+
+### Próximos passos
+- Ver a primeira coleta do `inep-ideb` no servidor (certificado + proxy).
+- SICONFI (contas de cada estado), se o autor quiser ir além do setor público inteiro.
+- IDEB por rede (pública e particular) já vem na mesma planilha, se fizer sentido mostrar.
+
 ## 2026-12-17 · Sessão 31: resumos novos e presidentes nos gráficos
 
 ### O que foi feito

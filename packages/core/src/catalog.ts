@@ -13,6 +13,8 @@ export const Theme = z.enum([
   /** PIB, PIB por pessoa e população: se o país produz mais (o custo de vida fica em `economia`) */
   'atividade-economica',
   'trabalho',
+  /** Quanto as pessoas ganham e como a renda é dividida */
+  'renda',
   'condicoes-de-vida',
   'saude',
   'educacao',
@@ -35,7 +37,7 @@ export type Theme = z.infer<typeof Theme>;
 export const Layer = z.enum(['necessidades-basicas', 'fundamentos-bem-estar', 'oportunidades']);
 export type Layer = z.infer<typeof Layer>;
 
-export const Frequency = z.enum(['tempo-real', 'diaria', 'semanal', 'mensal', 'trimestral', 'anual', 'irregular']);
+export const Frequency = z.enum(['tempo-real', 'diaria', 'semanal', 'mensal', 'trimestral', 'anual', 'bienal', 'irregular']);
 export type Frequency = z.infer<typeof Frequency>;
 
 export const SourceManifest = z.object({

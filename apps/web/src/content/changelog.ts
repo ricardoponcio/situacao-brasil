@@ -24,6 +24,17 @@ export interface Release {
 
 export const RELEASES: Release[] = [
   {
+    version: '0.15.0',
+    date: '2026-12-18',
+    title: 'Educação, renda e contas do governo',
+    changes: [
+      'Educação ganhou dados: a nota do IDEB do 1º ao 5º ano, do 6º ao 9º ano e do ensino médio, desde 2005; quantas crianças vão à creche; quantos jovens de 15 a 17 anos estão na escola; e quantos adultos não sabem ler e escrever. Tudo também por região e estado.',
+      'Assunto novo: "Renda e desigualdade". Mostra quanto cada pessoa recebe por mês, já sem a inflação, e como a renda se divide: o índice de Gini e quanto fica com os 10% mais ricos e com os 40% mais pobres.',
+      'Contas públicas ganhou dados do Banco Central: a dívida do governo, os juros que ele paga e se ele gasta mais do que arrecada, com e sem os juros.',
+      'A inflação agora aparece junto com a renda por pessoa: preço subindo pesa menos quando a renda sobe mais.',
+    ],
+  },
+  {
     version: '0.14.0',
     date: '2026-12-17',
     title: 'Quem era o presidente em cada parte do gráfico',

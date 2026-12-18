@@ -48,13 +48,15 @@ export const FREQUENCY_LABEL: Record<string, string> = {
   mensal: 'todo mês',
   trimestral: 'a cada 3 meses',
   anual: 'todo ano',
+  bienal: 'a cada 2 anos',
   irregular: 'sem data fixa',
 };
 
 export const THEME_LABEL: Record<string, string> = {
   economia: 'Economia',
   'atividade-economica': 'Crescimento da economia',
-  trabalho: 'Trabalho e renda',
+  trabalho: 'Trabalho',
+  renda: 'Renda e desigualdade',
   'condicoes-de-vida': 'Comida, água e esgoto',
   saude: 'Saúde',
   educacao: 'Educação',
