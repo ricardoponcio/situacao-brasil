@@ -47,8 +47,22 @@ Formato de cada entrada: data · o que foi feito · decisões (com o porquê) ·
   40% mais pobres `maior-melhor`. Convenção do BC mantida (positivo = déficit), sem inverter o sinal; o texto
   diz o que o sinal significa.
 
+### Verificação antes de publicar
+- **Memória** (com os limites do contêiner `ingest`: heap 192 MB, `--max-semi-space-size=2`, `MALLOC_ARENA_MAX=2`,
+  teto 320 MB): pico de 148 MB no `inep-ideb`, 112 MB no `bcb` e no `ibge-sidra`, 168 MB com todas as fontes leves
+  num processo só. O DATASUS (~190 MB) continua sendo o maior.
+- **Proxy** (`saida-br` no dmag-infra: tinyproxy, só `*.gov.br`/`*.leg.br` na 443, por CONNECT): `www.gov.br`,
+  `download.inep.gov.br`, `api.bcb.gov.br` e `olinda.bcb.gov.br` passam no filtro; nada a mudar no dmag-infra.
+  O proxy só aceita a mesh, então foi simulado localmente com um proxy CONNECT com o mesmo filtro e a coleta rodou
+  com `HTTPS_PROXY` + `NODE_USE_ENV_PROXY=1`: ok. Contraprova pelo mesmo proxy: sem o certificado intermediário,
+  `UNABLE_TO_VERIFY_LEAF_SIGNATURE`; com ele, baixa. Pelo túnel, o TLS é de ponta a ponta, então a correção vale.
+- **Sem acesso ao servidor nesta sessão**: o SSH da VPS e da amd1 (pela VPS) parava na troca de saudação
+  ("timed out during banner exchange"), embora o site respondesse. Conferir a primeira coleta pelo log quando o
+  SSH voltar.
+
 ### Próximos passos
-- Ver a primeira coleta do `inep-ideb` no servidor (certificado + proxy).
+- Ver a primeira coleta do `inep-ideb` no servidor pelo log (`dmag logs situacao-brasil`), e por que o SSH da VPS
+  parou de responder em 18/12/2026.
 - SICONFI (contas de cada estado), se o autor quiser ir além do setor público inteiro.
 - IDEB por rede (pública e particular) já vem na mesma planilha, se fizer sentido mostrar.
 
