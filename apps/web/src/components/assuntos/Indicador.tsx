@@ -1,5 +1,8 @@
+import { useState } from 'react';
 import type { DatasetDescriptor } from '@sb/core';
-import type { TopicLayout } from '../../controllers/assuntos.ts';
+import type { Topic } from '../../config/topics.ts';
+import { groupAnchor, type TopicLayout, type TopicSection } from '../../controllers/assuntos.ts';
+import { GroupChart } from './Juntos.tsx';
 import { href } from '../../lib/router.ts';
 import { DatasetView } from '../../views/registry.tsx';
 import { DatasetSummary } from '../summary.tsx';
@@ -24,8 +27,44 @@ export function Indicator({ d }: { d: DatasetDescriptor }) {
   );
 }
 
+/**
+ * Um grupo do assunto: um gráfico só com todas as linhas (`juntos`, com o botão para ver um por vez, que traz a
+ * comparação com estados), dois gráficos lado a lado (`lado-a-lado`) ou um embaixo do outro.
+ */
+function GroupSection({ topic, g, titled }: { topic: Topic; g: TopicSection; titled: boolean }) {
+  const together = g.mode === 'juntos' && g.list.length > 1;
+  const [separate, setSeparate] = useState(false);
+  const side = g.mode === 'lado-a-lado' && g.list.length > 1;
+  return (
+    <section className="topic-group" id={groupAnchor(g.title)}>
+      {titled && <h2 className="topic-group-title">{g.title}</h2>}
+      {together && (
+        <Segmented
+          className="group-mode"
+          label="Como mostrar"
+          options={[
+            { id: 'juntos', label: 'Tudo no mesmo gráfico' },
+            { id: 'separados', label: 'Um por vez' },
+          ]}
+          value={separate ? 'separados' : 'juntos'}
+          onChange={(v) => setSeparate(v === 'separados')}
+        />
+      )}
+      {together && !separate ? (
+        <GroupChart topic={topic} list={g.list} title={g.title} />
+      ) : (
+        <div className={side ? 'side-by-side' : undefined}>
+          {g.list.map((d) => (
+            <Indicator key={d.id} d={d} />
+          ))}
+        </div>
+      )}
+    </section>
+  );
+}
+
 /** Os indicadores do assunto, organizados como o controller decidiu (abas, grupos ou lista). */
-export function TopicIndicators({ layout, onChoose }: { layout: TopicLayout; onChoose: (datasetId: string) => void }) {
+export function TopicIndicators({ topic, layout, onChoose }: { topic: Topic; layout: TopicLayout; onChoose: (datasetId: string) => void }) {
   switch (layout.kind) {
     case 'vazio':
       return <p className="muted">Ainda não há dados sobre este assunto. Em construção.</p>;
@@ -46,12 +85,7 @@ export function TopicIndicators({ layout, onChoose }: { layout: TopicLayout; onC
       return (
         <>
           {layout.sections.map((g) => (
-            <section key={g.title} className="topic-group">
-              {layout.titled && <h2 className="topic-group-title">{g.title}</h2>}
-              {g.list.map((d) => (
-                <Indicator key={d.id} d={d} />
-              ))}
-            </section>
+            <GroupSection key={g.title} topic={topic} g={g} titled={layout.titled} />
           ))}
         </>
       );

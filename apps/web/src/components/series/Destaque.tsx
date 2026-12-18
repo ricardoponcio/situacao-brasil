@@ -2,7 +2,7 @@
 import type { DatasetDescriptor, Observation } from '@sb/core';
 import type { ReferenceBand } from '../charts/LineChart.tsx';
 import { formatValue } from '../../lib/format.ts';
-import type { Change } from '../../controllers/series.ts';
+import type { Change, YearChange } from '../../controllers/series.ts';
 import type { Tone } from '../ui.tsx';
 import { NextRelease } from '../NextRelease.tsx';
 
@@ -31,6 +31,25 @@ export function ChangeBadge({ change, tone }: { change: Change; tone: Tone }) {
         {tone === 'bad' && ' (piorou)'}
       </span>
     </div>
+  );
+}
+
+/** "▲ 0,3 ponto desde 2023", verde se melhorou e vermelho se piorou. A palavra fica escrita para leitor de tela. */
+export function YearChip({ year }: { year: YearChange }) {
+  const word = year.tone === 'good' ? 'melhorou' : year.tone === 'bad' ? 'piorou' : undefined;
+  return (
+    <span className={`delta delta-sm ${year.tone === 'neutral' ? '' : year.tone}`} title={`Em relação a ${year.since}${word ? ` (${word})` : ''}`}>
+      {year.dir !== 0 && (
+        <span className="delta-icon" aria-hidden>
+          {year.dir > 0 ? '▲' : '▼'}
+        </span>
+      )}
+      <span>
+        {year.dir > 0 ? <span className="visually-hidden">subiu </span> : year.dir < 0 ? <span className="visually-hidden">caiu </span> : null}
+        {year.dir === 0 ? 'igual a' : year.text} <span className="delta-since">{year.dir === 0 ? year.since : `desde ${year.since}`}</span>
+        {word && <span className="visually-hidden"> ({word})</span>}
+      </span>
+    </span>
   );
 }
 

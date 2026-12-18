@@ -7,6 +7,43 @@ Formato de cada entrada: data · o que foi feito · decisões (com o porquê) ·
 
 ---
 
+## 2026-12-18 · Sessão 33: início em lista e páginas de assunto reorganizadas
+
+### O que foi feito
+- Pedido do autor: repensar o início e agrupar melhor os gráficos, primeiro em protótipos para conversar. Fiz três
+  protótipos em HTML com números reais (A: início em blocos com cartões; B: início em lista; C: página de assunto
+  com resumo, gráfico conjunto e gráficos lado a lado). O autor escolheu **B para o início e C para os assuntos**.
+  Versão 0.16.0.
+- **Início (B)**: "O Brasil em uma tela", uma linha por assunto em 4 blocos (No seu bolso; Vida e serviços básicos;
+  O país e o governo; Em Brasília), configurados em `config/inicio.ts`. Renda e desigualdade têm duas linhas (renda
+  e Gini); comida e água/esgoto também. As 11 frases do topo e os 11 cartões (que repetiam a mesma coisa) saíram:
+  as frases ficam num "Prefere ler em frases?" no fim.
+- **Variação em um ano**: etiqueta "▲ 0,3 ponto desde 2023" no início e no resumo de cada assunto, comparando com o
+  mesmo período um ano antes (mesmo mês, mesmo trimestre, ano anterior ou edição anterior no IDEB).
+- **Assuntos (C)**: resumo no topo (um cartão por indicador; clicar desce até ele), menu dos grupos preso no alto,
+  grupos `juntos` (um gráfico só: IDEB, trabalho, água e esgoto, fatia dos 10% e 40%, IDHM e componentes,
+  déficits) e `lado-a-lado` (creche e 15–17, comida, juros e dólar, dívida e juros, PIB por pessoa). O aviso dos
+  presidentes aparece uma vez, no fim.
+- Linha tracejada onde não houve pesquisa (2020 e 2021 na PNAD), em vez de ligar 2019 a 2022.
+
+### Decisões
+- **Cor em todo número que tem um lado pior**, inclusive inflação (IPCA 12 meses e do mês, inflação esperada),
+  Selic e dólar, que passaram de `neutro` para `menor-melhor`. Eu tinha proposto deixá-los cinza para não tomar
+  partido; o autor discordou: são números, e dólar, juros e inflação subindo é pior. O efeito de longo prazo de uma
+  decisão vale para qualquer indicador, não só para esses. Continuam `neutro` só população e PIB por pessoa em reais
+  (sem descontar a inflação). O texto "Como este site organiza" avisa que a cor diz só se o número melhorou em um ano.
+- Gráfico conjunto só para dados na mesma unidade e escala parecida; o botão "Um por vez" volta aos gráficos
+  separados, que têm a comparação com estados.
+- Política continua com as abas Câmara/Senado/Vetos (são listas, não séries).
+
+### Problemas em aberto / próximos passos
+- No celular, o gráfico conjunto fica estreito por causa dos nomes no fim das linhas; dá para pôr os nomes embaixo
+  em telas pequenas.
+- Ideias do protótipo A que não entraram: "Saiu agora" (dados novos dos últimos dias) e as últimas decisões do
+  Congresso no início.
+- Print de celular: o `--window-size` do Chrome headless não desce abaixo de ~500px; para print de celular de
+  verdade, usar emulação pelo protocolo de depuração (Emulation.setDeviceMetricsOverride).
+
 ## 2026-12-18 · Sessão 32: educação, renda e contas públicas
 
 ### O que foi feito

@@ -71,7 +71,7 @@ export const SERIES: SidraSeries[] = [
       unit: '%',
       decimals: 2,
       frequency: 'mensal',
-      polarity: 'neutro',
+      polarity: 'menor-melhor',
       explanation: {
         simple:
           'Mostra quanto os preços subiram, em média, nos últimos 12 meses. Se o número é 4,5%, algo que custava R$ 100 há um ano hoje custa por volta de R$ 104,50.',
@@ -121,7 +121,7 @@ export const SERIES: SidraSeries[] = [
       unit: '%',
       decimals: 2,
       frequency: 'mensal',
-      polarity: 'neutro',
+      polarity: 'menor-melhor',
       explanation: {
         simple:
           'Quanto os preços mudaram de um mês para o outro. Número negativo quer dizer que, em média, as coisas ficaram mais baratas naquele mês.',

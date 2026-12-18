@@ -16,7 +16,25 @@ export const observations = (records: SbRecord[]) =>
 
 /** O ponto fica no início do período: assim o ano 2024 cai na marca "2024" do eixo, e o mês, na do mês. */
 export const toPoints = (rows: Observation[]): ChartPoint[] =>
-  rows.map((r) => ({ x: new Date(`${r.period.start}T12:00:00`).getTime(), y: r.value, label: r.period.label }));
+  withGaps(rows.map((r) => ({ x: new Date(`${r.period.start}T12:00:00`).getTime(), y: r.value, label: r.period.label })));
+
+const DAY = 86_400_000;
+
+/**
+ * Série anual ou bienal com edição faltando (ex.: a pesquisa não foi feita em 2020 e 2021, na pandemia): um ponto
+ * vazio no meio quebra a linha ali, e o gráfico liga as pontas tracejado, em vez de fingir que houve dado.
+ * Séries mensais e diárias ficam como estão (fim de semana e feriado não são falta de dado).
+ */
+export function withGaps(points: ChartPoint[]): ChartPoint[] {
+  if (points.length < 3) return points;
+  const steps = points.slice(1).map((p, i) => p.x - points[i]!.x).sort((a, b) => a - b);
+  const step = steps[Math.floor(steps.length / 2)]!;
+  if (step < 300 * DAY) return points;
+  return points.flatMap((p, i) => {
+    const prev = points[i - 1];
+    return prev && p.x - prev.x > step * 1.5 ? [{ x: (p.x + prev.x) / 2, y: null, label: 'sem dado' }, p] : [p];
+  });
+}
 
 export interface Change {
   text: string;
@@ -28,10 +46,39 @@ export interface Change {
 export function describeChange(last: Observation, prev: Observation | undefined, unit: string | undefined, decimals: number): Change | null {
   if (!prev || last.value === null || prev.value === null) return null;
   const diff = last.value - prev.value;
-  const abs = formatNumber(Math.abs(diff), decimals);
-  const what = unit === '%' ? `${abs} ponto${Math.abs(diff) >= 2 ? 's' : ''}` : formatValue(Math.abs(diff), unit, decimals);
+  const what = changeSize(diff, unit, decimals);
   if (Math.abs(diff) < 10 ** -decimals / 2) return { text: `Igual a ${prev.period.label}`, dir: 0 };
   return { text: `${diff > 0 ? 'Subiu' : 'Caiu'} ${what} em relação a ${prev.period.label}`, dir: Math.sign(diff) };
+}
+
+/** "0,3 ponto", "146 reais": o tamanho de uma variação, sem o sinal. */
+function changeSize(diff: number, unit: string | undefined, decimals: number): string {
+  const abs = formatNumber(Math.abs(diff), decimals);
+  return unit === '%' ? `${abs} ponto${Math.abs(diff) >= 2 ? 's' : ''}` : formatValue(Math.abs(diff), unit, decimals);
+}
+
+export interface YearChange extends Change {
+  /** Período comparado ("2023", "nov/2025") */
+  since: string;
+  tone: Tone;
+}
+
+/**
+ * O último valor contra o de um ano antes: o mesmo mês (mensal), o mesmo trimestre, o ano anterior (anual) ou a
+ * edição anterior (bienal). Assim toda série se compara na mesma régua, e a sazonalidade não engana.
+ * `null` se a série ainda não tem um ano de histórico.
+ */
+export function yearChange(d: DatasetDescriptor, rows: Observation[]): YearChange | null {
+  const withValue = rows.filter((r) => r.value !== null);
+  const last = withValue[withValue.length - 1];
+  if (!last) return null;
+  const target = `${Number(last.period.start.slice(0, 4)) - 1}${last.period.start.slice(4)}`;
+  const prev = [...withValue].reverse().find((r) => r.period.start <= target);
+  if (!prev) return null;
+  const diff = last.value! - prev.value!;
+  const flat = Math.abs(diff) < 10 ** -d.decimals / 2;
+  const change: Change = flat ? { text: 'igual', dir: 0 } : { text: changeSize(diff, d.unit, d.decimals), dir: Math.sign(diff) };
+  return { ...change, since: prev.period.label, tone: changeTone(change, d.polarity) };
 }
 
 /** Subir é bom ou ruim? Depende da polaridade do indicador (desemprego subir é ruim; renda subir é bom). */

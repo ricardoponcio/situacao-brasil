@@ -85,8 +85,9 @@ export const DatasetDescriptor = z.object({
     technical: z.string(),
   }),
   /**
-   * Direção "boa" do indicador. Usada no futuro pelas notas por camada.
-   * neutro = contexto, não se julga (ex.: número de votações).
+   * Direção "boa" do indicador: pinta de verde (melhorou) ou vermelho (piorou) a variação.
+   * Todo número que tem um lado pior leva cor, inclusive inflação, juros e dólar (decisão do autor, 18/12/2026).
+   * neutro = só o que não é bom nem ruim por si (ex.: tamanho da população, número de votações).
    */
   polarity: z.enum(['maior-melhor', 'menor-melhor', 'neutro']).default('neutro'),
   view: z.object({

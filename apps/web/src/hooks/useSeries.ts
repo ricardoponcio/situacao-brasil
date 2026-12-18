@@ -54,3 +54,20 @@ export function useLevelSnapshot(datasetId: string, level: string | undefined, p
     [datasetId, level, periodStart],
   );
 }
+
+/**
+ * Uma linha por dataset, todas do Brasil (o gráfico conjunto de um grupo, ex.: as três notas do IDEB). Mesma consulta
+ * da série de cada indicador: o cliente guarda em cache e o "um por vez" não busca de novo.
+ */
+export function useGroupSeries(list: DatasetDescriptor[], names: string[], colors: string[]): AsyncState<ChartSeries[]> {
+  return useAsync(
+    () =>
+      Promise.all(
+        list.map(async (d, i): Promise<ChartSeries> => {
+          const { records } = await api.records(d.id, { level: 'pais', territory: '1', order: 'desc', limit: 120 });
+          return { id: d.id, label: names[i]!, color: colors[i % colors.length]!, points: toPoints(observations(records)) };
+        }),
+      ),
+    [list.map((d) => d.id).join(',')],
+  );
+}

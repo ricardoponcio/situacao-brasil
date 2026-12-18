@@ -114,20 +114,29 @@ export function LineChart({ series, unit, decimals = 1, height = 220, referenceL
     const sx = (x: number) => M.left + ((x - x0) / Math.max(x1 - x0, 1)) * iw;
     const sy = (y: number) => top + (1 - (y - y0) / (y1 - y0)) * ih;
 
-    // Quebra a linha onde não há valor
-    const paths = series.map((s) => {
+    // Quebra a linha onde não há valor. A falta fica ligada por um tracejado (`bridges`): dá para seguir a linha
+    // sem fingir que houve dado ali.
+    const pt = (p: ChartPoint) => `${sx(p.x).toFixed(1)},${sy(p.y!).toFixed(1)}`;
+    const paths: string[] = [];
+    const bridges: string[] = [];
+    for (const s of series) {
       let d = '';
+      let gap = '';
       let pen = false;
+      let lastSeen: ChartPoint | null = null;
       for (const p of s.points) {
         if (p.y === null) {
           pen = false;
           continue;
         }
-        d += `${pen ? 'L' : 'M'}${sx(p.x).toFixed(1)},${sy(p.y).toFixed(1)}`;
+        if (!pen && lastSeen) gap += `M${pt(lastSeen)}L${pt(p)}`;
+        d += `${pen ? 'L' : 'M'}${pt(p)}`;
         pen = true;
+        lastSeen = p;
       }
-      return d;
-    });
+      paths.push(d);
+      bridges.push(gap);
+    }
 
     // Rótulos de fim de linha, afastados para não se sobrepor
     const ends = series
@@ -161,7 +170,7 @@ export function LineChart({ series, unit, decimals = 1, height = 220, referenceL
     }
 
     const allX = [...new Set(all.filter((p) => p.y !== null).map((p) => p.x))].sort((a, b) => a - b);
-    return { paths, ends, sx, sy, yTicks, tickDecimals, xTicks, iw, ih, right, allX };
+    return { paths, bridges, ends, sx, sy, yTicks, tickDecimals, xTicks, iw, ih, right, allX };
   }, [series, width, height, referenceLines, referenceBand, multi, decimals, top]);
 
   const onMove = (e: PointerEvent<SVGRectElement>) => {
@@ -247,6 +256,13 @@ export function LineChart({ series, unit, decimals = 1, height = 220, referenceL
             </text>
           </g>
         ))}
+        {series.map((s, i) =>
+          geo.bridges[i] ? (
+            <path key={`${s.id}-gap`} d={geo.bridges[i]} fill="none" stroke={s.color} strokeWidth={1.5} strokeDasharray="3 5" opacity={0.55}>
+              <title>Sem dado neste trecho</title>
+            </path>
+          ) : null,
+        )}
         {series.map((s, i) => (
           <path key={s.id} d={geo.paths[i]} fill="none" stroke={s.color} strokeWidth={2} strokeLinejoin="round" strokeLinecap="round" />
         ))}

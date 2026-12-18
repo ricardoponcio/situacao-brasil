@@ -5,6 +5,7 @@
 import type { DatasetDescriptor, Event, Observation, SbRecord } from '@sb/core';
 import type { RecordsParams } from '../lib/api.ts';
 import { formatNumber, formatValue } from '../lib/format.ts';
+import { yearChange, type YearChange } from './series.ts';
 
 const DAY = 86_400_000;
 
@@ -19,6 +20,8 @@ export interface Summary {
   caption?: string;
   /** Valores para mini-tendência (ordem cronológica). */
   trend?: number[];
+  /** Variação em relação a um ano antes, com o tom (melhorou, piorou ou neutro). */
+  year?: YearChange;
 }
 
 /** Que registros pedir para conseguir resumir este dataset. */
@@ -80,6 +83,7 @@ function summarizeObservations(d: DatasetDescriptor, records: SbRecord[]): Summa
     value: vars.value,
     caption: d.summary?.label ? fill(d.summary.label, vars) : d.title,
     trend: rows.slice(-36).map((r) => r.value as number),
+    year: yearChange(d, rows) ?? undefined,
   };
 }
 

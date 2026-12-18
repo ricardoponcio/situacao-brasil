@@ -97,7 +97,7 @@ export function ChartExplorer({ descriptor, national, latest }: { descriptor: Da
         />
       </div>
       {showGov && periods.length > 0 && (
-        <p className="stat-sub chart-note">
+        <p className="stat-sub chart-note gov-note">
           As faixas mostram quem era o presidente em cada período (
           <a href={FONTE_PRESIDENTES.url} target="_blank" rel="noreferrer">
             {FONTE_PRESIDENTES.nome}

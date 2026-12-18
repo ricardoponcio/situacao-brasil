@@ -102,8 +102,19 @@ Tabelas `datasus_arquivos` e `datasus_contagens`: ver a seção de ingestão.
   `view.options.ranking = { level, title, intro }` mostra o ranking (`components/series/Ranking.tsx`), um acordeão
   que só busca quando é aberto: o Brasil com 5 acima e 5 abaixo, mais em cada direção e "+ comparar" em cada linha.
 - **Leitura em camadas** (profundidade progressiva):
-  1. Início: "O Brasil hoje, em poucas frases" (uma frase por assunto) + cartões de assunto (pergunta, número, tendência)
-  2. Assunto (`#/assunto/:id`, definido em `config/topics.ts`, agrupado por `theme`): frase → número → gráfico → explicação
+  1. Início: "O Brasil em uma tela", uma linha por assunto em blocos (`config/inicio.ts` → `HOME_BLOCKS`,
+     `controllers/assuntos.ts` → `homeBlocks`, `components/assuntos/Inicio.tsx` → `HomeRow`): pergunta, número, o que
+     ele diz, tendência e variação em um ano. As frases de cada assunto (`BriefLine`) abrem num `<details>` no fim.
+  2. Assunto (`#/assunto/:id`, definido em `config/topics.ts`, agrupado por `theme`): resumo no topo com um cartão
+     por indicador (`components/assuntos/Resumo.tsx`), menu dos grupos preso no alto, e cada grupo conforme
+     `TopicGroup.mode`: `juntos` (um gráfico com todas as linhas, `components/assuntos/Juntos.tsx`, com botão "um por
+     vez"), `lado-a-lado` ou um embaixo do outro. Nomes curtos em `Topic.names`. O aviso dos presidentes aparece uma
+     vez no fim da página (o de cada gráfico some via `.topic-page .gov-note`). `#/assunto/:id/:dataset` desce até o
+     indicador (abas, quando o assunto tem `tabs`).
+  - Variação em um ano (`controllers/series.ts` → `yearChange`, em `Summary.year`, desenhada por `YearChip`): o último
+    valor contra o do mesmo período um ano antes (ou a edição anterior, no bienal); verde/vermelho pela `polarity`.
+  - Anos sem pesquisa: `withGaps` (em `toPoints`) põe um ponto vazio onde falta edição numa série anual/bienal, e o
+    `LineChart` liga as pontas tracejado.
   3. Dado (`#/dados/:id`): frase, gráfico, explicação e cuidados; ficha técnica e auditoria recolhidas
   - Proposta (`#/proposta/:ref`, `pages/PropostaPage.tsx`): situação atual, veto e linha do tempo juntando
      Câmara, Senado e vetos

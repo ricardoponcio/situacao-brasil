@@ -25,11 +25,20 @@ export interface Topic {
    * entra no fim, em "Outros dados", para fonte nova não sumir.
    */
   groups?: TopicGroup[];
+  /** Nome curto de cada dataset: no resumo do topo e no fim das linhas do gráfico conjunto. Sem nome, vale o título. */
+  names?: Record<string, string>;
 }
 
 export interface TopicGroup {
   title: string;
   datasets: string[];
+  /**
+   * Como o grupo aparece:
+   * - `juntos`: um gráfico só com todas as linhas (só para dados na mesma unidade e escala, ex.: as três notas do IDEB);
+   * - `lado-a-lado`: um gráfico ao lado do outro (dados que se leem juntos, mas em unidades diferentes);
+   * - sem nada: um embaixo do outro.
+   */
+  mode?: 'juntos' | 'lado-a-lado';
 }
 
 export const TOPICS: Topic[] = [
@@ -41,9 +50,16 @@ export const TOPICS: Topic[] = [
       'Se as pessoas têm comida na mesa, água chegando em casa e esgoto ligado à rede. É a base: sem isso, o resto fica difícil.',
     themes: ['condicoes-de-vida'],
     groups: [
-      { title: 'Comida', datasets: ['inseguranca-alimentar-grave', 'inseguranca-alimentar'] },
-      { title: 'Água e esgoto', datasets: ['agua-rede-geral', 'agua-todo-dia', 'esgoto-rede'] },
+      { title: 'Comida', datasets: ['inseguranca-alimentar-grave', 'inseguranca-alimentar'], mode: 'lado-a-lado' },
+      { title: 'Água e esgoto', datasets: ['agua-rede-geral', 'agua-todo-dia', 'esgoto-rede'], mode: 'juntos' },
     ],
+    names: {
+      'inseguranca-alimentar-grave': 'Faltou comida',
+      'inseguranca-alimentar': 'Comida não garantida',
+      'agua-rede-geral': 'Água da rede',
+      'agua-todo-dia': 'Água todo dia',
+      'esgoto-rede': 'Esgoto na rede',
+    },
   },
   {
     id: 'custo-de-vida',
@@ -54,8 +70,15 @@ export const TOPICS: Topic[] = [
     themes: ['economia'],
     groups: [
       { title: 'Inflação', datasets: ['ipca-12-meses', 'ipca-mensal', 'inflacao-esperada'] },
-      { title: 'Juros e dólar', datasets: ['selic', 'dolar'] },
+      { title: 'Juros e dólar', datasets: ['selic', 'dolar'], mode: 'lado-a-lado' },
     ],
+    names: {
+      'ipca-12-meses': 'Inflação em 12 meses',
+      'ipca-mensal': 'Inflação do mês',
+      'inflacao-esperada': 'Inflação esperada',
+      selic: 'Selic',
+      dolar: 'Dólar',
+    },
   },
   {
     id: 'trabalho',
@@ -63,7 +86,8 @@ export const TOPICS: Topic[] = [
     question: 'Está fácil arrumar emprego?',
     intro: 'Quantas pessoas procuram trabalho e não encontram, e como isso mudou com o tempo.',
     themes: ['trabalho'],
-    groups: [{ title: 'Emprego', datasets: ['desocupacao', 'subutilizacao', 'informalidade'] }],
+    groups: [{ title: 'Emprego', datasets: ['desocupacao', 'subutilizacao', 'informalidade'], mode: 'juntos' }],
+    names: { desocupacao: 'Desemprego', subutilizacao: 'Subutilização', informalidade: 'Informalidade' },
   },
   {
     id: 'renda',
@@ -74,8 +98,15 @@ export const TOPICS: Topic[] = [
     themes: ['renda'],
     groups: [
       { title: 'Quanto cada um recebe', datasets: ['renda-por-pessoa'] },
-      { title: 'Como a renda se divide', datasets: ['gini', 'renda-10-mais-ricos', 'renda-40-mais-pobres'] },
+      { title: 'Como a renda se divide', datasets: ['gini'] },
+      { title: 'A fatia de cada um', datasets: ['renda-10-mais-ricos', 'renda-40-mais-pobres'], mode: 'juntos' },
     ],
+    names: {
+      'renda-por-pessoa': 'Renda por pessoa',
+      gini: 'Gini',
+      'renda-10-mais-ricos': '10% mais ricos',
+      'renda-40-mais-pobres': '40% mais pobres',
+    },
   },
   {
     id: 'crescimento',
@@ -86,8 +117,14 @@ export const TOPICS: Topic[] = [
     themes: ['atividade-economica'],
     groups: [
       { title: 'O país inteiro', datasets: ['pib-crescimento'] },
-      { title: 'Por pessoa', datasets: ['pib-per-capita-crescimento', 'pib-per-capita', 'populacao'] },
+      { title: 'Por pessoa', datasets: ['pib-per-capita-crescimento', 'pib-per-capita', 'populacao'], mode: 'lado-a-lado' },
     ],
+    names: {
+      'pib-crescimento': 'PIB',
+      'pib-per-capita-crescimento': 'PIB por pessoa',
+      'pib-per-capita': 'PIB por pessoa (R$)',
+      populacao: 'População',
+    },
   },
   {
     id: 'desenvolvimento-humano',
@@ -98,8 +135,9 @@ export const TOPICS: Topic[] = [
     themes: ['desenvolvimento-humano'],
     groups: [
       { title: 'O Brasil no mundo (ONU)', datasets: ['idh-onu'] },
-      { title: 'Dentro do Brasil (Atlas Brasil)', datasets: ['idhm', 'idhm-longevidade', 'idhm-educacao', 'idhm-renda'] },
+      { title: 'Dentro do Brasil (Atlas Brasil)', datasets: ['idhm', 'idhm-longevidade', 'idhm-educacao', 'idhm-renda'], mode: 'juntos' },
     ],
+    names: { 'idh-onu': 'IDH (ONU)', idhm: 'IDHM', 'idhm-longevidade': 'Vida longa', 'idhm-educacao': 'Educação', 'idhm-renda': 'Renda' },
   },
   {
     id: 'politica',
@@ -118,6 +156,7 @@ export const TOPICS: Topic[] = [
     intro:
       'Quantos bebês morrem antes de fazer 1 ano e como anda a dengue, a partir dos registros do Ministério da Saúde: certidões de óbito, declarações de nascimento e casos notificados.',
     themes: ['saude'],
+    names: { 'mortalidade-infantil': 'Mortalidade infantil', dengue: 'Dengue' },
   },
   {
     id: 'educacao',
@@ -127,10 +166,18 @@ export const TOPICS: Topic[] = [
       'A nota que o governo dá a cada etapa da escola (o IDEB), quantas crianças e jovens estão estudando e quantos adultos ainda não sabem ler.',
     themes: ['educacao'],
     groups: [
-      { title: 'O que os alunos aprendem (IDEB)', datasets: ['ideb-anos-iniciais', 'ideb-anos-finais', 'ideb-ensino-medio'] },
-      { title: 'Quem está na escola', datasets: ['creche-0-3', 'escola-15-17'] },
+      { title: 'O que os alunos aprendem (IDEB)', datasets: ['ideb-anos-iniciais', 'ideb-anos-finais', 'ideb-ensino-medio'], mode: 'juntos' },
+      { title: 'Quem está na escola', datasets: ['creche-0-3', 'escola-15-17'], mode: 'lado-a-lado' },
       { title: 'Ler e escrever', datasets: ['analfabetismo'] },
     ],
+    names: {
+      'ideb-anos-iniciais': '1º ao 5º ano',
+      'ideb-anos-finais': '6º ao 9º ano',
+      'ideb-ensino-medio': 'Ensino médio',
+      'creche-0-3': 'Creche (até 3 anos)',
+      'escola-15-17': 'Escola (15 a 17)',
+      analfabetismo: 'Não sabem ler',
+    },
   },
   {
     id: 'seguranca',
@@ -139,6 +186,7 @@ export const TOPICS: Topic[] = [
     intro:
       'Quantas pessoas são assassinadas a cada ano, contadas pelas certidões de óbito do Ministério da Saúde, e não pelos boletins de ocorrência da polícia.',
     themes: ['seguranca'],
+    names: { homicidios: 'Assassinatos' },
   },
   {
     id: 'contas-publicas',
@@ -148,9 +196,15 @@ export const TOPICS: Topic[] = [
       'Quanto o governo deve, se ele gasta mais do que arrecada e quanto paga de juros, sempre comparado com tudo o que o país produz (o PIB).',
     themes: ['contas-publicas'],
     groups: [
-      { title: 'A dívida', datasets: ['divida-bruta', 'juros-divida'] },
-      { title: 'Gastos e arrecadação', datasets: ['deficit-primario', 'deficit-nominal'] },
+      { title: 'A dívida', datasets: ['divida-bruta', 'juros-divida'], mode: 'lado-a-lado' },
+      { title: 'Gastos e arrecadação', datasets: ['deficit-primario', 'deficit-nominal'], mode: 'juntos' },
     ],
+    names: {
+      'divida-bruta': 'Dívida',
+      'juros-divida': 'Juros da dívida',
+      'deficit-primario': 'Sem os juros',
+      'deficit-nominal': 'Com os juros',
+    },
   },
 ];
 

@@ -24,6 +24,18 @@ export interface Release {
 
 export const RELEASES: Release[] = [
   {
+    version: '0.16.0',
+    date: '2026-12-18',
+    title: 'O Brasil em uma tela',
+    changes: [
+      'A página inicial virou uma lista: um número por assunto, com a tendência dos últimos anos e a comparação com um ano antes, separada em blocos (no seu bolso, vida e serviços básicos, o país e o governo, Congresso). As frases de antes continuam lá, num botão para quem prefere ler.',
+      'A comparação com um ano antes vem em verde quando o número melhorou e em vermelho quando piorou. Inflação, juros e dólar também ganharam cor: subir é pior.',
+      'Cada assunto agora abre com um resumo de todos os seus números e um menu para pular direto para cada parte.',
+      'Números que usam a mesma medida aparecem no mesmo gráfico, como as três notas do IDEB, e os que se leem juntos ficam lado a lado. Ainda dá para ver um por vez e comparar com os estados.',
+      'Onde a pesquisa não foi feita, como em 2020 e 2021, a linha do gráfico aparece tracejada, em vez de ligar os anos como se houvesse dado.',
+    ],
+  },
+  {
     version: '0.15.0',
     date: '2026-12-18',
     title: 'Educação, renda e contas do governo',

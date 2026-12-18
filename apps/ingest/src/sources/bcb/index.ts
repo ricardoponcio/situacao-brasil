@@ -34,7 +34,7 @@ const DATASETS: Descriptor[] = [
     unit: '%',
     decimals: 2,
     frequency: 'irregular',
-    polarity: 'neutro',
+    polarity: 'menor-melhor',
     explanation: {
       simple:
         'É a taxa de juros que o Banco Central define para o país. Ela serve de base para os juros de empréstimos, financiamentos e cartão, e também para o que rende a poupança e outros investimentos. Juros altos seguram os preços, mas deixam o crédito mais caro.',
@@ -67,7 +67,7 @@ const DATASETS: Descriptor[] = [
     unit: 'reais',
     decimals: 2,
     frequency: 'diaria',
-    polarity: 'neutro',
+    polarity: 'menor-melhor',
     explanation: {
       simple:
         'Quantos reais custa um dólar americano. Quando o dólar sobe, ficam mais caros produtos importados e coisas que dependem dele, como combustível, trigo (pão, massas) e eletrônicos.',
@@ -95,7 +95,7 @@ const DATASETS: Descriptor[] = [
     unit: '%',
     decimals: 2,
     frequency: 'diaria',
-    polarity: 'neutro',
+    polarity: 'menor-melhor',
     explanation: {
       simple:
         'Quanto bancos, corretoras e consultorias acham que os preços vão subir nos próximos 12 meses. O Banco Central faz essa pergunta toda semana (pesquisa Focus). É uma aposta, não um fato: serve para ver se quem acompanha a economia espera preços subindo mais rápido ou mais devagar.',
